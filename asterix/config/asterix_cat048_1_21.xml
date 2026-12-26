@@ -3,7 +3,7 @@
 
 <!--  
 
-    Asterix Category 048 v1.21 definition 
+    Asterix Category 048 v1.21 definition, Reserved Expansion Field v1.13
     
     Author:   hubbiedihub
     Created:  30.03.2016.
@@ -16,6 +16,8 @@
     Modified:  06.07.2017. (dsalantic)   Fixed I260 ACAS definition
     Modified:  23.3.2018.  (dsalantic)   Issue #72 wrong repetitive fixed length on I048/120 
     Modified:  06.11.2019. (dslantic)    Issue #99 problem decoding I048/100 Mode-C Code and Code Confidence Indicator
+    Modified:  05.12.2026. (dtorres)     RE (Reserved Expansion Field) decoded as defined in Appendix A edition 1.13
+                                         (MD5, M5N, M4E, RPC, ERR, RTC, CPC, GEN48), generated from asterix-specs JSON
     
 -->  
 
@@ -1204,19 +1206,1310 @@
     </DataItem>     
 
     <!--
-        Reserved Expansion Field. Keep the field opaque; the explicit length
-        allows the decoder to skip it without interpreting Appendix A.
+        Reserved Expansion Field, Monoradar Target Reports Appendix A: Reserved Expansion Field
+        Edition 1.13 (2024-12-01). Generated from the asterix-specs JSON definition
+        (asterixcat048_annexA_v1.13_definition.json) by asterix-specs-converter/asterixexpansion2xml.py: do not edit by hand.
     -->
     <DataItem id="RE">
         <DataItemName>Reserved Expansion Field</DataItemName>
-        <DataItemDefinition>Opaque reserved expansion data.</DataItemDefinition>
-        <DataItemFormat desc="Explicit data item.">
+        <DataItemDefinition>Reserved Expansion Field of ASTERIX Cat 048, Monoradar Target Reports Appendix A: Reserved Expansion Field, edition 1.13</DataItemDefinition>
+        <DataItemFormat desc="One byte length field, followed by the items indicator and the encoded items.">
             <Explicit>
-                <Fixed length="1">
-                    <Bits from="8" to="1">
-                        <BitsShortName>VAL</BitsShortName>
-                    </Bits>
-                </Fixed>
+                <Compound>
+                    <Variable>
+                        <Fixed length="1">
+                            <Bits bit="8">
+                                <BitsShortName>MD5</BitsShortName>
+                                <BitsName>Mode 5 Reports</BitsName>
+                                <BitsPresence>1</BitsPresence>
+                            </Bits>
+                            <Bits bit="7">
+                                <BitsShortName>M5N</BitsShortName>
+                                <BitsName>Mode 5 Reports, New Format</BitsName>
+                                <BitsPresence>2</BitsPresence>
+                            </Bits>
+                            <Bits bit="6">
+                                <BitsShortName>M4E</BitsShortName>
+                                <BitsName>Extended Mode 4 Report</BitsName>
+                                <BitsPresence>3</BitsPresence>
+                            </Bits>
+                            <Bits bit="5">
+                                <BitsShortName>RPC</BitsShortName>
+                                <BitsName>Radar Plot Characteristics</BitsName>
+                                <BitsPresence>4</BitsPresence>
+                            </Bits>
+                            <Bits bit="4">
+                                <BitsShortName>ERR</BitsShortName>
+                                <BitsName>Extended Range Report</BitsName>
+                                <BitsPresence>5</BitsPresence>
+                            </Bits>
+                            <Bits bit="3">
+                                <BitsShortName>RTC</BitsShortName>
+                                <BitsName>Radar Track Characteristics</BitsName>
+                                <BitsPresence>6</BitsPresence>
+                            </Bits>
+                            <Bits bit="2">
+                                <BitsShortName>CPC</BitsShortName>
+                                <BitsName>Common and Plot Characteristics</BitsName>
+                                <BitsPresence>7</BitsPresence>
+                            </Bits>
+                            <Bits bit="1">
+                                <BitsShortName>GEN48</BitsShortName>
+                                <BitsName>Generic Category 048 Data</BitsName>
+                                <BitsPresence>8</BitsPresence>
+                            </Bits>
+                        </Fixed>
+                    </Variable>
+                    <Compound>
+                        <Variable>
+                            <Fixed length="1">
+                                <Bits bit="8">
+                                    <BitsShortName>SUM</BitsShortName>
+                                    <BitsName>Mode 5 Summary</BitsName>
+                                    <BitsPresence>1</BitsPresence>
+                                </Bits>
+                                <Bits bit="7">
+                                    <BitsShortName>PMN</BitsShortName>
+                                    <BitsName>PIN/ National Origin/Mission Code</BitsName>
+                                    <BitsPresence>2</BitsPresence>
+                                </Bits>
+                                <Bits bit="6">
+                                    <BitsShortName>POS</BitsShortName>
+                                    <BitsName>Mode 5 Reported Position</BitsName>
+                                    <BitsPresence>3</BitsPresence>
+                                </Bits>
+                                <Bits bit="5">
+                                    <BitsShortName>GA</BitsShortName>
+                                    <BitsName>Mode 5 GNSS-derived Altitude</BitsName>
+                                    <BitsPresence>4</BitsPresence>
+                                </Bits>
+                                <Bits bit="4">
+                                    <BitsShortName>EM1</BitsShortName>
+                                    <BitsName>Extended Mode 1 Code in Octal Representation</BitsName>
+                                    <BitsPresence>5</BitsPresence>
+                                </Bits>
+                                <Bits bit="3">
+                                    <BitsShortName>TOS</BitsShortName>
+                                    <BitsName>Time Offset for POS and GA</BitsName>
+                                    <BitsPresence>6</BitsPresence>
+                                </Bits>
+                                <Bits bit="2">
+                                    <BitsShortName>XP</BitsShortName>
+                                    <BitsName>X Pulse Presence</BitsName>
+                                    <BitsPresence>7</BitsPresence>
+                                </Bits>
+                                <Bits bit="1" fx="1">
+                                    <BitsShortName>FX</BitsShortName>
+                                    <BitsName>Extension indicator</BitsName>
+                                    <BitsValue val="0">no extension</BitsValue>
+                                    <BitsValue val="1">extension</BitsValue>
+                                </Bits>
+                            </Fixed>
+                        </Variable>
+                        <Fixed length="1">
+                            <Bits bit="8">
+                                <BitsShortName>M5</BitsShortName>
+                                <BitsName>M5</BitsName>
+                                <BitsValue val="0">No Mode 5 interrogation</BitsValue>
+                                <BitsValue val="1">Mode 5 interrogation</BitsValue>
+                            </Bits>
+                            <Bits bit="7">
+                                <BitsShortName>ID</BitsShortName>
+                                <BitsName>ID</BitsName>
+                                <BitsValue val="0">No authenticated Mode 5 ID reply/report</BitsValue>
+                                <BitsValue val="1">Authenticated Mode 5 ID reply/report</BitsValue>
+                            </Bits>
+                            <Bits bit="6">
+                                <BitsShortName>DA</BitsShortName>
+                                <BitsName>DA</BitsName>
+                                <BitsValue val="0">No authenticated Mode 5 Data reply/report</BitsValue>
+                                <BitsValue val="1">Authenticated Mode 5 Data reply/report (i.e any valid Mode 5 reply type other than ID)</BitsValue>
+                            </Bits>
+                            <Bits bit="5">
+                                <BitsShortName>M1</BitsShortName>
+                                <BitsName>M1</BitsName>
+                                <BitsValue val="0">Mode 1 code not present or not from Mode 5 reply/report</BitsValue>
+                                <BitsValue val="1">Mode 1 code from Mode 5 reply/report</BitsValue>
+                            </Bits>
+                            <Bits bit="4">
+                                <BitsShortName>M2</BitsShortName>
+                                <BitsName>M2</BitsName>
+                                <BitsValue val="0">Mode 2 code not present or not from Mode 5 reply/report</BitsValue>
+                                <BitsValue val="1">Mode 2 code from Mode 5 reply/report</BitsValue>
+                            </Bits>
+                            <Bits bit="3">
+                                <BitsShortName>M3</BitsShortName>
+                                <BitsName>M3</BitsName>
+                                <BitsValue val="0">Mode 3 code not present or not from Mode 5 reply/report</BitsValue>
+                                <BitsValue val="1">Mode 3 code from Mode 5 reply/report</BitsValue>
+                            </Bits>
+                            <Bits bit="2">
+                                <BitsShortName>MC</BitsShortName>
+                                <BitsName>MC</BitsName>
+                                <BitsValue val="0">Mode C altitude not present or not from Mode 5 reply/report</BitsValue>
+                                <BitsValue val="1">Mode C altitude from Mode 5 reply/report</BitsValue>
+                            </Bits>
+                            <Bits bit="1">
+                                <BitsShortName>spare</BitsShortName>
+                                <BitsName>Spare bits set to 0</BitsName>
+                                <BitsConst>0</BitsConst>
+                            </Bits>
+                        </Fixed>
+                        <Fixed length="4">
+                            <Bits from="32" to="31">
+                                <BitsShortName>spare</BitsShortName>
+                                <BitsName>Spare bits set to 0</BitsName>
+                                <BitsConst>0</BitsConst>
+                            </Bits>
+                            <Bits from="30" to="17">
+                                <BitsShortName>PIN</BitsShortName>
+                                <BitsName>PIN Code</BitsName>
+                            </Bits>
+                            <Bits from="16" to="15">
+                                <BitsShortName>spare</BitsShortName>
+                                <BitsName>Spare bits set to 0</BitsName>
+                                <BitsConst>0</BitsConst>
+                            </Bits>
+                            <Bits bit="14">
+                                <BitsShortName>NAV</BitsShortName>
+                                <BitsName>Validity of NAT</BitsName>
+                                <BitsValue val="0">National Origin is valid</BitsValue>
+                                <BitsValue val="1">National Origin is invalid</BitsValue>
+                            </Bits>
+                            <Bits from="13" to="9">
+                                <BitsShortName>NAT</BitsShortName>
+                                <BitsName>National Origin</BitsName>
+                            </Bits>
+                            <Bits from="8" to="7">
+                                <BitsShortName>spare</BitsShortName>
+                                <BitsName>Spare bits set to 0</BitsName>
+                                <BitsConst>0</BitsConst>
+                            </Bits>
+                            <Bits from="6" to="1">
+                                <BitsShortName>MIS</BitsShortName>
+                                <BitsName>Mission Code</BitsName>
+                            </Bits>
+                        </Fixed>
+                        <Fixed length="6">
+                            <Bits from="48" to="25" encode="signed">
+                                <BitsShortName>LAT</BitsShortName>
+                                <BitsName>Latitude in WGS 84</BitsName>
+                                <BitsUnit scale="0.000021457672119140625" min="-90" max="90">deg</BitsUnit>
+                            </Bits>
+                            <Bits from="24" to="1" encode="signed">
+                                <BitsShortName>LON</BitsShortName>
+                                <BitsName>Longitude in WGS 84</BitsName>
+                                <BitsUnit scale="0.000021457672119140625" min="-180" max="180">deg</BitsUnit>
+                            </Bits>
+                        </Fixed>
+                        <Fixed length="2">
+                            <Bits bit="16">
+                                <BitsShortName>spare</BitsShortName>
+                                <BitsName>Spare bits set to 0</BitsName>
+                                <BitsConst>0</BitsConst>
+                            </Bits>
+                            <Bits bit="15">
+                                <BitsShortName>RES</BitsShortName>
+                                <BitsName>Resolution with which the GNSS-derived Altitude (GA) is reported</BitsName>
+                                <BitsValue val="0">GA reported in 100 ft increments</BitsValue>
+                                <BitsValue val="1">GA reported in 25 ft increments</BitsValue>
+                            </Bits>
+                            <Bits from="14" to="1" encode="signed">
+                                <BitsShortName>GA</BitsShortName>
+                                <BitsName>GNSS-derived Altitude of target, expressed as height above WGS 84 ellipsoid</BitsName>
+                                <BitsUnit scale="25" min="-1000">ft</BitsUnit>
+                            </Bits>
+                        </Fixed>
+                        <Fixed length="2">
+                            <Bits bit="16">
+                                <BitsShortName>V</BitsShortName>
+                                <BitsName>V</BitsName>
+                                <BitsValue val="0">Code not validated</BitsValue>
+                                <BitsValue val="1">Code validated</BitsValue>
+                            </Bits>
+                            <Bits bit="15">
+                                <BitsShortName>G</BitsShortName>
+                                <BitsName>G</BitsName>
+                                <BitsValue val="0">Default</BitsValue>
+                                <BitsValue val="1">Garbled code</BitsValue>
+                            </Bits>
+                            <Bits bit="14">
+                                <BitsShortName>L</BitsShortName>
+                                <BitsName>L</BitsName>
+                                <BitsValue val="0">Mode 1 Code derived from the reply of the transponder</BitsValue>
+                                <BitsValue val="1">Mode 1 Code not extracted during the last scan</BitsValue>
+                            </Bits>
+                            <Bits bit="13">
+                                <BitsShortName>spare</BitsShortName>
+                                <BitsName>Spare bits set to 0</BitsName>
+                                <BitsConst>0</BitsConst>
+                            </Bits>
+                            <Bits from="12" to="1" encode="octal">
+                                <BitsShortName>EM1</BitsShortName>
+                                <BitsName>Extended Mode 1 Code in Octal Representation</BitsName>
+                            </Bits>
+                        </Fixed>
+                        <Fixed length="1">
+                            <Bits from="8" to="1" encode="signed">
+                                <BitsShortName>TOS</BitsShortName>
+                                <BitsName>Time Offset for POS and GA</BitsName>
+                                <BitsUnit scale="0.0078125">s</BitsUnit>
+                            </Bits>
+                        </Fixed>
+                        <Fixed length="1">
+                            <Bits from="8" to="7">
+                                <BitsShortName>spare</BitsShortName>
+                                <BitsName>Spare bits set to 0</BitsName>
+                                <BitsConst>0</BitsConst>
+                            </Bits>
+                            <Bits bit="6">
+                                <BitsShortName>XP</BitsShortName>
+                                <BitsName>X-pulse from Mode 5 PIN Reply/Report</BitsName>
+                                <BitsValue val="0">X-Pulse not present</BitsValue>
+                                <BitsValue val="1">X-pulse present</BitsValue>
+                            </Bits>
+                            <Bits bit="5">
+                                <BitsShortName>X5</BitsShortName>
+                                <BitsName>X-pulse from Mode 5 Data Reply or Report</BitsName>
+                                <BitsValue val="0">X-pulse set to zero or no authenticated Data reply or Report received</BitsValue>
+                                <BitsValue val="1">X-pulse set to one (present)</BitsValue>
+                            </Bits>
+                            <Bits bit="4">
+                                <BitsShortName>XC</BitsShortName>
+                                <BitsName>X-pulse from Mode C Reply</BitsName>
+                                <BitsValue val="0">X-pulse set to zero or no Mode C reply</BitsValue>
+                                <BitsValue val="1">X-pulse set to one (present)</BitsValue>
+                            </Bits>
+                            <Bits bit="3">
+                                <BitsShortName>X3</BitsShortName>
+                                <BitsName>X-pulse from Mode 3/A Reply</BitsName>
+                                <BitsValue val="0">X-pulse set to zero or no Mode 3/A reply</BitsValue>
+                                <BitsValue val="1">X-pulse set to one (present)</BitsValue>
+                            </Bits>
+                            <Bits bit="2">
+                                <BitsShortName>X2</BitsShortName>
+                                <BitsName>X-pulse from Mode 2 Reply</BitsName>
+                                <BitsValue val="0">X-pulse set to zero or no Mode 2 reply</BitsValue>
+                                <BitsValue val="1">X-pulse set to one (present)</BitsValue>
+                            </Bits>
+                            <Bits bit="1">
+                                <BitsShortName>X1</BitsShortName>
+                                <BitsName>X-pulse from Mode 1 Reply</BitsName>
+                                <BitsValue val="0">X-pulse set to zero or no Mode 1 reply</BitsValue>
+                                <BitsValue val="1">X-pulse set to one (present)</BitsValue>
+                            </Bits>
+                        </Fixed>
+                    </Compound>
+                    <Compound>
+                        <Variable>
+                            <Fixed length="1">
+                                <Bits bit="8">
+                                    <BitsShortName>SUM</BitsShortName>
+                                    <BitsName>Mode 5 Summary</BitsName>
+                                    <BitsPresence>1</BitsPresence>
+                                </Bits>
+                                <Bits bit="7">
+                                    <BitsShortName>PMN</BitsShortName>
+                                    <BitsName>PIN/ National Origin/Mission Code</BitsName>
+                                    <BitsPresence>2</BitsPresence>
+                                </Bits>
+                                <Bits bit="6">
+                                    <BitsShortName>POS</BitsShortName>
+                                    <BitsName>Mode 5 Reported Position</BitsName>
+                                    <BitsPresence>3</BitsPresence>
+                                </Bits>
+                                <Bits bit="5">
+                                    <BitsShortName>GA</BitsShortName>
+                                    <BitsName>Mode 5 GNSS-derived Altitude</BitsName>
+                                    <BitsPresence>4</BitsPresence>
+                                </Bits>
+                                <Bits bit="4">
+                                    <BitsShortName>EM1</BitsShortName>
+                                    <BitsName>Extended Mode 1 Code in Octal Representation</BitsName>
+                                    <BitsPresence>5</BitsPresence>
+                                </Bits>
+                                <Bits bit="3">
+                                    <BitsShortName>TOS</BitsShortName>
+                                    <BitsName>Time Offset for POS and GA</BitsName>
+                                    <BitsPresence>6</BitsPresence>
+                                </Bits>
+                                <Bits bit="2">
+                                    <BitsShortName>XP</BitsShortName>
+                                    <BitsName>X Pulse Presence</BitsName>
+                                    <BitsPresence>7</BitsPresence>
+                                </Bits>
+                                <Bits bit="1" fx="1">
+                                    <BitsShortName>FX</BitsShortName>
+                                    <BitsName>Extension indicator</BitsName>
+                                    <BitsValue val="0">no extension</BitsValue>
+                                    <BitsValue val="1">extension</BitsValue>
+                                </Bits>
+                            </Fixed>
+                            <Fixed length="1">
+                                <Bits bit="8">
+                                    <BitsShortName>FOM</BitsShortName>
+                                    <BitsName>Figure of Merit</BitsName>
+                                    <BitsPresence>8</BitsPresence>
+                                </Bits>
+                                <Bits bit="7">
+                                    <BitsShortName>spare</BitsShortName>
+                                    <BitsName>Spare bit set to 0</BitsName>
+                                    <BitsConst>0</BitsConst>
+                                </Bits>
+                                <Bits bit="6">
+                                    <BitsShortName>spare</BitsShortName>
+                                    <BitsName>Spare bit set to 0</BitsName>
+                                    <BitsConst>0</BitsConst>
+                                </Bits>
+                                <Bits bit="5">
+                                    <BitsShortName>spare</BitsShortName>
+                                    <BitsName>Spare bit set to 0</BitsName>
+                                    <BitsConst>0</BitsConst>
+                                </Bits>
+                                <Bits bit="4">
+                                    <BitsShortName>spare</BitsShortName>
+                                    <BitsName>Spare bit set to 0</BitsName>
+                                    <BitsConst>0</BitsConst>
+                                </Bits>
+                                <Bits bit="3">
+                                    <BitsShortName>spare</BitsShortName>
+                                    <BitsName>Spare bit set to 0</BitsName>
+                                    <BitsConst>0</BitsConst>
+                                </Bits>
+                                <Bits bit="2">
+                                    <BitsShortName>spare</BitsShortName>
+                                    <BitsName>Spare bit set to 0</BitsName>
+                                    <BitsConst>0</BitsConst>
+                                </Bits>
+                                <Bits bit="1" fx="1">
+                                    <BitsShortName>FX</BitsShortName>
+                                    <BitsName>Extension indicator</BitsName>
+                                    <BitsValue val="0">no extension</BitsValue>
+                                    <BitsValue val="1">extension</BitsValue>
+                                </Bits>
+                            </Fixed>
+                        </Variable>
+                        <Fixed length="1">
+                            <Bits bit="8">
+                                <BitsShortName>M5</BitsShortName>
+                                <BitsName>M5</BitsName>
+                                <BitsValue val="0">No Mode 5 interrogation</BitsValue>
+                                <BitsValue val="1">Mode 5 interrogation</BitsValue>
+                            </Bits>
+                            <Bits bit="7">
+                                <BitsShortName>ID</BitsShortName>
+                                <BitsName>ID</BitsName>
+                                <BitsValue val="0">No authenticated Mode 5 ID reply/report</BitsValue>
+                                <BitsValue val="1">Authenticated Mode 5 ID reply/report</BitsValue>
+                            </Bits>
+                            <Bits bit="6">
+                                <BitsShortName>DA</BitsShortName>
+                                <BitsName>DA</BitsName>
+                                <BitsValue val="0">No authenticated Mode 5 Data reply/report</BitsValue>
+                                <BitsValue val="1">Authenticated Mode 5 Data reply/report (i.e any valid Mode 5 reply type other than ID)</BitsValue>
+                            </Bits>
+                            <Bits bit="5">
+                                <BitsShortName>M1</BitsShortName>
+                                <BitsName>M1</BitsName>
+                                <BitsValue val="0">Mode 1 code not present or not from Mode 5 reply/report</BitsValue>
+                                <BitsValue val="1">Mode 1 code from Mode 5 reply/report</BitsValue>
+                            </Bits>
+                            <Bits bit="4">
+                                <BitsShortName>M2</BitsShortName>
+                                <BitsName>M2</BitsName>
+                                <BitsValue val="0">Mode 2 code not present or not from Mode 5 reply/report</BitsValue>
+                                <BitsValue val="1">Mode 2 code from Mode 5 reply/report</BitsValue>
+                            </Bits>
+                            <Bits bit="3">
+                                <BitsShortName>M3</BitsShortName>
+                                <BitsName>M3</BitsName>
+                                <BitsValue val="0">Mode 3 code not present or not from Mode 5 reply/report</BitsValue>
+                                <BitsValue val="1">Mode 3 code from Mode 5 reply/report</BitsValue>
+                            </Bits>
+                            <Bits bit="2">
+                                <BitsShortName>MC</BitsShortName>
+                                <BitsName>MC</BitsName>
+                                <BitsValue val="0">Mode C altitude not present or not from Mode 5 reply/report</BitsValue>
+                                <BitsValue val="1">Mode C altitude from Mode 5 reply/report</BitsValue>
+                            </Bits>
+                            <Bits bit="1">
+                                <BitsShortName>spare</BitsShortName>
+                                <BitsName>Spare bits set to 0</BitsName>
+                                <BitsConst>0</BitsConst>
+                            </Bits>
+                        </Fixed>
+                        <Fixed length="4">
+                            <Bits from="32" to="31">
+                                <BitsShortName>spare</BitsShortName>
+                                <BitsName>Spare bits set to 0</BitsName>
+                                <BitsConst>0</BitsConst>
+                            </Bits>
+                            <Bits from="30" to="17">
+                                <BitsShortName>PIN</BitsShortName>
+                                <BitsName>PIN Code</BitsName>
+                            </Bits>
+                            <Bits from="16" to="13">
+                                <BitsShortName>spare</BitsShortName>
+                                <BitsName>Spare bits set to 0</BitsName>
+                                <BitsConst>0</BitsConst>
+                            </Bits>
+                            <Bits bit="12">
+                                <BitsShortName>NOV</BitsShortName>
+                                <BitsName>Validity of NO</BitsName>
+                                <BitsValue val="0">National Origin is valid</BitsValue>
+                                <BitsValue val="1">National Origin is invalid</BitsValue>
+                            </Bits>
+                            <Bits from="11" to="1">
+                                <BitsShortName>NO</BitsShortName>
+                                <BitsName>National Origin</BitsName>
+                            </Bits>
+                        </Fixed>
+                        <Fixed length="6">
+                            <Bits from="48" to="25" encode="signed">
+                                <BitsShortName>LAT</BitsShortName>
+                                <BitsName>Latitude in WGS 84</BitsName>
+                                <BitsUnit scale="0.000021457672119140625" min="-90" max="90">deg</BitsUnit>
+                            </Bits>
+                            <Bits from="24" to="1" encode="signed">
+                                <BitsShortName>LON</BitsShortName>
+                                <BitsName>Longitude in WGS 84</BitsName>
+                                <BitsUnit scale="0.000021457672119140625" min="-180" max="180">deg</BitsUnit>
+                            </Bits>
+                        </Fixed>
+                        <Fixed length="2">
+                            <Bits bit="16">
+                                <BitsShortName>spare</BitsShortName>
+                                <BitsName>Spare bits set to 0</BitsName>
+                                <BitsConst>0</BitsConst>
+                            </Bits>
+                            <Bits bit="15">
+                                <BitsShortName>RES</BitsShortName>
+                                <BitsName>Resolution with which the GNSS-derived Altitude (GA) is reported</BitsName>
+                                <BitsValue val="0">GA reported in 100 ft increments</BitsValue>
+                                <BitsValue val="1">GA reported in 25 ft increments</BitsValue>
+                            </Bits>
+                            <Bits from="14" to="1" encode="signed">
+                                <BitsShortName>GA</BitsShortName>
+                                <BitsName>GNSS-derived Altitude of target, expressed as height above WGS 84 ellipsoid</BitsName>
+                                <BitsUnit scale="25" min="-1000">ft</BitsUnit>
+                            </Bits>
+                        </Fixed>
+                        <Fixed length="2">
+                            <Bits bit="16">
+                                <BitsShortName>V</BitsShortName>
+                                <BitsName>V</BitsName>
+                                <BitsValue val="0">Code not validated</BitsValue>
+                                <BitsValue val="1">Code validated</BitsValue>
+                            </Bits>
+                            <Bits bit="15">
+                                <BitsShortName>G</BitsShortName>
+                                <BitsName>G</BitsName>
+                                <BitsValue val="0">Default</BitsValue>
+                                <BitsValue val="1">Garbled code</BitsValue>
+                            </Bits>
+                            <Bits bit="14">
+                                <BitsShortName>L</BitsShortName>
+                                <BitsName>L</BitsName>
+                                <BitsValue val="0">Mode 1 Code derived from the reply of the transponder</BitsValue>
+                                <BitsValue val="1">Mode 1 Code not extracted during the last scan</BitsValue>
+                            </Bits>
+                            <Bits bit="13">
+                                <BitsShortName>spare</BitsShortName>
+                                <BitsName>Spare bits set to 0</BitsName>
+                                <BitsConst>0</BitsConst>
+                            </Bits>
+                            <Bits from="12" to="1" encode="octal">
+                                <BitsShortName>EM1</BitsShortName>
+                                <BitsName>Extended Mode 1 Code in Octal Representation</BitsName>
+                            </Bits>
+                        </Fixed>
+                        <Fixed length="1">
+                            <Bits from="8" to="1" encode="signed">
+                                <BitsShortName>TOS</BitsShortName>
+                                <BitsName>Time Offset for POS and GA</BitsName>
+                                <BitsUnit scale="0.0078125">s</BitsUnit>
+                            </Bits>
+                        </Fixed>
+                        <Fixed length="1">
+                            <Bits from="8" to="7">
+                                <BitsShortName>spare</BitsShortName>
+                                <BitsName>Spare bits set to 0</BitsName>
+                                <BitsConst>0</BitsConst>
+                            </Bits>
+                            <Bits bit="6">
+                                <BitsShortName>XP</BitsShortName>
+                                <BitsName>X-pulse from Mode 5 PIN Reply/Report</BitsName>
+                                <BitsValue val="0">X-Pulse not present</BitsValue>
+                                <BitsValue val="1">X-pulse present</BitsValue>
+                            </Bits>
+                            <Bits bit="5">
+                                <BitsShortName>X5</BitsShortName>
+                                <BitsName>X-pulse from Mode 5 Data Reply or Report</BitsName>
+                                <BitsValue val="0">X-pulse set to zero or no authenticated Data reply or Report received</BitsValue>
+                                <BitsValue val="1">X-pulse set to one (present)</BitsValue>
+                            </Bits>
+                            <Bits bit="4">
+                                <BitsShortName>XC</BitsShortName>
+                                <BitsName>X-pulse from Mode C Reply</BitsName>
+                                <BitsValue val="0">X-pulse set to zero or no Mode C reply</BitsValue>
+                                <BitsValue val="1">X-pulse set to one (present)</BitsValue>
+                            </Bits>
+                            <Bits bit="3">
+                                <BitsShortName>X3</BitsShortName>
+                                <BitsName>X-pulse from Mode 3/A Reply</BitsName>
+                                <BitsValue val="0">X-pulse set to zero or no Mode 3/A reply</BitsValue>
+                                <BitsValue val="1">X-pulse set to one (present)</BitsValue>
+                            </Bits>
+                            <Bits bit="2">
+                                <BitsShortName>X2</BitsShortName>
+                                <BitsName>X-pulse from Mode 2 Reply</BitsName>
+                                <BitsValue val="0">X-pulse set to zero or no Mode 2 reply</BitsValue>
+                                <BitsValue val="1">X-pulse set to one (present)</BitsValue>
+                            </Bits>
+                            <Bits bit="1">
+                                <BitsShortName>X1</BitsShortName>
+                                <BitsName>X-pulse from Mode 1 Reply</BitsName>
+                                <BitsValue val="0">X-pulse set to zero or no Mode 1 reply</BitsValue>
+                                <BitsValue val="1">X-pulse set to one (present)</BitsValue>
+                            </Bits>
+                        </Fixed>
+                        <Fixed length="1">
+                            <Bits from="8" to="6">
+                                <BitsShortName>spare</BitsShortName>
+                                <BitsName>Spare bits set to 0</BitsName>
+                                <BitsConst>0</BitsConst>
+                            </Bits>
+                            <Bits from="5" to="1">
+                                <BitsShortName>FOM</BitsShortName>
+                                <BitsName>Figure of Merit. Position Accuracy as extracted and provided by a Mode 5 transponder.</BitsName>
+                            </Bits>
+                        </Fixed>
+                    </Compound>
+                    <Variable>
+                        <Fixed length="1">
+                            <Bits from="8" to="4">
+                                <BitsShortName>spare</BitsShortName>
+                                <BitsName>Spare bits set to 0</BitsName>
+                                <BitsConst>0</BitsConst>
+                            </Bits>
+                            <Bits from="3" to="2">
+                                <BitsShortName>FOEFRI</BitsShortName>
+                                <BitsName>Indication Foe/Friend (Mode4)</BitsName>
+                                <BitsValue val="0">No Mode 4 identification</BitsValue>
+                                <BitsValue val="1">Possibly friendly target</BitsValue>
+                                <BitsValue val="2">Probably friendly target</BitsValue>
+                                <BitsValue val="3">Friendly target</BitsValue>
+                            </Bits>
+                            <Bits bit="1" fx="1">
+                                <BitsShortName>FX</BitsShortName>
+                                <BitsName>Extension indicator</BitsName>
+                                <BitsValue val="0">End of data item</BitsValue>
+                                <BitsValue val="1">Extension into next extent</BitsValue>
+                            </Bits>
+                        </Fixed>
+                    </Variable>
+                    <Compound>
+                        <Variable>
+                            <Fixed length="1">
+                                <Bits bit="8">
+                                    <BitsShortName>SCO</BitsShortName>
+                                    <BitsName>Score</BitsName>
+                                    <BitsPresence>1</BitsPresence>
+                                </Bits>
+                                <Bits bit="7">
+                                    <BitsShortName>SCR</BitsShortName>
+                                    <BitsName>Signal/Clutter Ratio</BitsName>
+                                    <BitsPresence>2</BitsPresence>
+                                </Bits>
+                                <Bits bit="6">
+                                    <BitsShortName>RW</BitsShortName>
+                                    <BitsName>Range Width</BitsName>
+                                    <BitsPresence>3</BitsPresence>
+                                </Bits>
+                                <Bits bit="5">
+                                    <BitsShortName>AR</BitsShortName>
+                                    <BitsName>Ambiguous Range</BitsName>
+                                    <BitsPresence>4</BitsPresence>
+                                </Bits>
+                                <Bits bit="4">
+                                    <BitsShortName>spare</BitsShortName>
+                                    <BitsName>Spare bit set to 0</BitsName>
+                                    <BitsConst>0</BitsConst>
+                                </Bits>
+                                <Bits bit="3">
+                                    <BitsShortName>spare</BitsShortName>
+                                    <BitsName>Spare bit set to 0</BitsName>
+                                    <BitsConst>0</BitsConst>
+                                </Bits>
+                                <Bits bit="2">
+                                    <BitsShortName>spare</BitsShortName>
+                                    <BitsName>Spare bit set to 0</BitsName>
+                                    <BitsConst>0</BitsConst>
+                                </Bits>
+                                <Bits bit="1" fx="1">
+                                    <BitsShortName>FX</BitsShortName>
+                                    <BitsName>Extension indicator</BitsName>
+                                    <BitsValue val="0">no extension</BitsValue>
+                                    <BitsValue val="1">extension</BitsValue>
+                                </Bits>
+                            </Fixed>
+                        </Variable>
+                        <Fixed length="1">
+                            <Bits from="8" to="1">
+                                <BitsShortName>SCO</BitsShortName>
+                                <BitsName>Score</BitsName>
+                            </Bits>
+                        </Fixed>
+                        <Fixed length="2">
+                            <Bits from="16" to="1">
+                                <BitsShortName>SCR</BitsShortName>
+                                <BitsName>Signal/Clutter Ratio</BitsName>
+                                <BitsUnit scale="0.1" min="0.1" max="2550">dB</BitsUnit>
+                            </Bits>
+                        </Fixed>
+                        <Fixed length="2">
+                            <Bits from="16" to="1">
+                                <BitsShortName>RW</BitsShortName>
+                                <BitsName>Range Width</BitsName>
+                                <BitsUnit scale="0.00390625" max="256">NM</BitsUnit>
+                            </Bits>
+                        </Fixed>
+                        <Fixed length="2">
+                            <Bits from="16" to="1">
+                                <BitsShortName>AR</BitsShortName>
+                                <BitsName>Ambiguous Range</BitsName>
+                                <BitsUnit scale="0.00390625" max="256">NM</BitsUnit>
+                            </Bits>
+                        </Fixed>
+                    </Compound>
+                    <Fixed length="3">
+                        <Bits from="24" to="1">
+                            <BitsShortName>ERR</BitsShortName>
+                            <BitsName>Extended Range Report</BitsName>
+                            <BitsUnit scale="0.00390625" max="65535">NM</BitsUnit>
+                        </Bits>
+                    </Fixed>
+                    <Compound>
+                        <Variable>
+                            <Fixed length="1">
+                                <Bits bit="8">
+                                    <BitsShortName>PTL</BitsShortName>
+                                    <BitsName>Plot/Track Link</BitsName>
+                                    <BitsPresence>1</BitsPresence>
+                                </Bits>
+                                <Bits bit="7">
+                                    <BitsShortName>ATL</BitsShortName>
+                                    <BitsName>ADS-B/Track Link</BitsName>
+                                    <BitsPresence>2</BitsPresence>
+                                </Bits>
+                                <Bits bit="6">
+                                    <BitsShortName>TRN</BitsShortName>
+                                    <BitsName>Turn State</BitsName>
+                                    <BitsPresence>3</BitsPresence>
+                                </Bits>
+                                <Bits bit="5">
+                                    <BitsShortName>NPP</BitsShortName>
+                                    <BitsName>Next Predicted Position</BitsName>
+                                    <BitsPresence>4</BitsPresence>
+                                </Bits>
+                                <Bits bit="4">
+                                    <BitsShortName>DLK</BitsShortName>
+                                    <BitsName>Data Link Characteristics</BitsName>
+                                    <BitsPresence>5</BitsPresence>
+                                </Bits>
+                                <Bits bit="3">
+                                    <BitsShortName>LCK</BitsShortName>
+                                    <BitsName>Lockout Characteristics</BitsName>
+                                    <BitsPresence>6</BitsPresence>
+                                </Bits>
+                                <Bits bit="2">
+                                    <BitsShortName>TC</BitsShortName>
+                                    <BitsName>Transition Code</BitsName>
+                                    <BitsPresence>7</BitsPresence>
+                                </Bits>
+                                <Bits bit="1" fx="1">
+                                    <BitsShortName>FX</BitsShortName>
+                                    <BitsName>Extension indicator</BitsName>
+                                    <BitsValue val="0">no extension</BitsValue>
+                                    <BitsValue val="1">extension</BitsValue>
+                                </Bits>
+                            </Fixed>
+                            <Fixed length="1">
+                                <Bits bit="8">
+                                    <BitsShortName>TLC</BitsShortName>
+                                    <BitsName>Track Life Cycle</BitsName>
+                                    <BitsPresence>8</BitsPresence>
+                                </Bits>
+                                <Bits bit="7">
+                                    <BitsShortName>ASI</BitsShortName>
+                                    <BitsName>Adjacent Sensor Information</BitsName>
+                                    <BitsPresence>9</BitsPresence>
+                                </Bits>
+                                <Bits bit="6">
+                                    <BitsShortName>TES</BitsShortName>
+                                    <BitsName>Track Extrapolation Source</BitsName>
+                                    <BitsPresence>10</BitsPresence>
+                                </Bits>
+                                <Bits bit="5">
+                                    <BitsShortName>IR</BitsShortName>
+                                    <BitsName>Identity Requested</BitsName>
+                                    <BitsPresence>11</BitsPresence>
+                                </Bits>
+                                <Bits bit="4">
+                                    <BitsShortName>spare</BitsShortName>
+                                    <BitsName>Spare bit set to 0</BitsName>
+                                    <BitsConst>0</BitsConst>
+                                </Bits>
+                                <Bits bit="3">
+                                    <BitsShortName>spare</BitsShortName>
+                                    <BitsName>Spare bit set to 0</BitsName>
+                                    <BitsConst>0</BitsConst>
+                                </Bits>
+                                <Bits bit="2">
+                                    <BitsShortName>spare</BitsShortName>
+                                    <BitsName>Spare bit set to 0</BitsName>
+                                    <BitsConst>0</BitsConst>
+                                </Bits>
+                                <Bits bit="1" fx="1">
+                                    <BitsShortName>FX</BitsShortName>
+                                    <BitsName>Extension indicator</BitsName>
+                                    <BitsValue val="0">no extension</BitsValue>
+                                    <BitsValue val="1">extension</BitsValue>
+                                </Bits>
+                            </Fixed>
+                        </Variable>
+                        <Fixed length="3">
+                            <Bits from="24" to="22">
+                                <BitsShortName>spare</BitsShortName>
+                                <BitsName>Spare bits set to 0</BitsName>
+                                <BitsConst>0</BitsConst>
+                            </Bits>
+                            <Bits bit="21">
+                                <BitsShortName>SCN</BitsShortName>
+                                <BitsName>Track / SCN Association</BitsName>
+                                <BitsValue val="0">Track is not associated with an SCN Plot</BitsValue>
+                                <BitsValue val="1">Track is associated with an SCN Plot</BitsValue>
+                            </Bits>
+                            <Bits bit="20">
+                                <BitsShortName>RC</BitsShortName>
+                                <BitsName>Roll Call Component</BitsName>
+                                <BitsValue val="0">Associated Plot does not contain a Roll Call component</BitsValue>
+                                <BitsValue val="1">Associated Plot contains at least a Roll Call component</BitsValue>
+                            </Bits>
+                            <Bits bit="19">
+                                <BitsShortName>AC</BitsShortName>
+                                <BitsName>All Call Component</BitsName>
+                                <BitsValue val="0">Associated Plot does not contain an All Call component</BitsValue>
+                                <BitsValue val="1">Associated Plot contains at least an All Call component</BitsValue>
+                            </Bits>
+                            <Bits bit="18">
+                                <BitsShortName>SSR</BitsShortName>
+                                <BitsName>SSR Component</BitsName>
+                                <BitsValue val="0">Associated Plot does not contain an SSR component</BitsValue>
+                                <BitsValue val="1">Associated Plot contains at least an SSR component</BitsValue>
+                            </Bits>
+                            <Bits bit="17">
+                                <BitsShortName>PSR</BitsShortName>
+                                <BitsName>PSR Component</BitsName>
+                                <BitsValue val="0">Associated Plot does not contain a PSR component</BitsValue>
+                                <BitsValue val="1">Associated Plot contains at least a PSR component</BitsValue>
+                            </Bits>
+                            <Bits from="16" to="1">
+                                <BitsShortName>PLOTNR</BitsShortName>
+                                <BitsName>Unique reference to the associated plot record</BitsName>
+                            </Bits>
+                        </Fixed>
+                        <Repetitive>
+                            <Fixed length="2">
+                                <Bits from="16" to="1">
+                                    <BitsShortName>ATL</BitsShortName>
+                                    <BitsName>ADS-B/Track Link</BitsName>
+                                </Bits>
+                            </Fixed>
+                        </Repetitive>
+                        <Fixed length="1">
+                            <Bits from="8" to="1">
+                                <BitsShortName>TRN</BitsShortName>
+                                <BitsName>Turn State</BitsName>
+                                <BitsUnit scale="1" max="100">%</BitsUnit>
+                            </Bits>
+                        </Fixed>
+                        <Fixed length="22">
+                            <Bits from="176" to="161">
+                                <BitsShortName>PREDRHO</BitsShortName>
+                                <BitsName>Predicted Range</BitsName>
+                                <BitsUnit scale="0.0078125">NM</BitsUnit>
+                            </Bits>
+                            <Bits from="160" to="145">
+                                <BitsShortName>PREDTHETA</BitsShortName>
+                                <BitsName>Predicted Azimuth</BitsName>
+                                <BitsUnit scale="0.0054931640625">deg</BitsUnit>
+                            </Bits>
+                            <Bits from="144" to="129">
+                                <BitsShortName>EVOLRHOSTART</BitsShortName>
+                                <BitsName>Predicted Closest Range</BitsName>
+                                <BitsUnit scale="0.0078125">NM</BitsUnit>
+                            </Bits>
+                            <Bits from="128" to="113">
+                                <BitsShortName>EVOLRHOEND</BitsShortName>
+                                <BitsName>Predicted Largest Range</BitsName>
+                                <BitsUnit scale="0.0078125">NM</BitsUnit>
+                            </Bits>
+                            <Bits from="112" to="97">
+                                <BitsShortName>EVOLTHETASTART</BitsShortName>
+                                <BitsName>Predicted Smallest Azimuth</BitsName>
+                                <BitsUnit scale="0.0054931640625">deg</BitsUnit>
+                            </Bits>
+                            <Bits from="96" to="81">
+                                <BitsShortName>EVOLTHETAEND</BitsShortName>
+                                <BitsName>Predicted Largest Azimuth</BitsName>
+                                <BitsUnit scale="0.0054931640625">deg</BitsUnit>
+                            </Bits>
+                            <Bits from="80" to="65">
+                                <BitsShortName>NOISERHOSTART</BitsShortName>
+                                <BitsName>Predicted Closest Range</BitsName>
+                                <BitsUnit scale="0.0078125">NM</BitsUnit>
+                            </Bits>
+                            <Bits from="64" to="49">
+                                <BitsShortName>NOISERHOEND</BitsShortName>
+                                <BitsName>Predicted Largest Range</BitsName>
+                                <BitsUnit scale="0.0078125">NM</BitsUnit>
+                            </Bits>
+                            <Bits from="48" to="33">
+                                <BitsShortName>NOISETHETASTART</BitsShortName>
+                                <BitsName>Predicted Smallest Azimuth</BitsName>
+                                <BitsUnit scale="0.0054931640625">deg</BitsUnit>
+                            </Bits>
+                            <Bits from="32" to="17">
+                                <BitsShortName>NOISETHETAEND</BitsShortName>
+                                <BitsName>Predicted Largest Azimuth</BitsName>
+                                <BitsUnit scale="0.0054931640625">deg</BitsUnit>
+                            </Bits>
+                            <Bits from="16" to="1">
+                                <BitsShortName>PREDTIME</BitsShortName>
+                                <BitsName>Predicted Detection Time</BitsName>
+                                <BitsUnit scale="0.0078125">s</BitsUnit>
+                            </Bits>
+                        </Fixed>
+                        <Repetitive>
+                            <Fixed length="1">
+                                <Bits from="8" to="5">
+                                    <BitsShortName>TYPE</BitsShortName>
+                                    <BitsName>Type of Message Protocol</BitsName>
+                                    <BitsValue val="0">Surveillance Mode A (alert bit or periodic)</BitsValue>
+                                    <BitsValue val="1">Comm-A</BitsValue>
+                                    <BitsValue val="2">Ground Initiated Comm-B</BitsValue>
+                                    <BitsValue val="3">Air Initiated Comm-B</BitsValue>
+                                    <BitsValue val="4">Broadcast Comm-B</BitsValue>
+                                    <BitsValue val="5">Comm-C</BitsValue>
+                                    <BitsValue val="6">Comm-D</BitsValue>
+                                    <BitsValue val="7">Reserved for future use</BitsValue>
+                                    <BitsValue val="8">Reserved for future use</BitsValue>
+                                    <BitsValue val="9">Reserved for future use</BitsValue>
+                                    <BitsValue val="10">Reserved for future use</BitsValue>
+                                    <BitsValue val="11">Reserved for future use</BitsValue>
+                                    <BitsValue val="12">Reserved for future use</BitsValue>
+                                    <BitsValue val="13">Reserved for future use</BitsValue>
+                                    <BitsValue val="14">Reserved for future use</BitsValue>
+                                    <BitsValue val="15">Reserved for future use</BitsValue>
+                                </Bits>
+                                <Bits from="4" to="3">
+                                    <BitsShortName>ORIGIN</BitsShortName>
+                                    <BitsName>Frame Detection</BitsName>
+                                    <BitsValue val="0">From previous scan</BitsValue>
+                                    <BitsValue val="1">New in current scan</BitsValue>
+                                    <BitsValue val="2">Requested in the beam by transponder</BitsValue>
+                                    <BitsValue val="3">Invalid ASTERIX value</BitsValue>
+                                </Bits>
+                                <Bits from="2" to="1">
+                                    <BitsShortName>STATE</BitsShortName>
+                                    <BitsName>Frame state at aircraft release</BitsName>
+                                    <BitsValue val="0">In progress</BitsValue>
+                                    <BitsValue val="1">Completed</BitsValue>
+                                    <BitsValue val="2">Cancelled</BitsValue>
+                                    <BitsValue val="3">Invalid ASTERIX value</BitsValue>
+                                </Bits>
+                            </Fixed>
+                        </Repetitive>
+                        <Fixed length="2">
+                            <Bits bit="16">
+                                <BitsShortName>LS</BitsShortName>
+                                <BitsName>Lockout State</BitsName>
+                                <BitsValue val="0">Target not locked out by this radar</BitsValue>
+                                <BitsValue val="1">Target locked out by this radar</BitsValue>
+                            </Bits>
+                            <Bits from="15" to="1">
+                                <BitsShortName>LOCTIM</BitsShortName>
+                                <BitsName>Lockout Time</BitsName>
+                                <BitsUnit scale="1">ms</BitsUnit>
+                            </Bits>
+                        </Fixed>
+                        <Fixed length="6">
+                            <Bits from="48" to="42">
+                                <BitsShortName>spare</BitsShortName>
+                                <BitsName>Spare bits set to 0</BitsName>
+                                <BitsConst>0</BitsConst>
+                            </Bits>
+                            <Bits from="41" to="38">
+                                <BitsShortName>TCOUNT1</BitsShortName>
+                                <BitsName>Number of scans with transient Mode 1 Code</BitsName>
+                            </Bits>
+                            <Bits from="37" to="33">
+                                <BitsShortName>TCODE1</BitsShortName>
+                                <BitsName>Transient Mode 1 Code</BitsName>
+                            </Bits>
+                            <Bits from="32" to="29">
+                                <BitsShortName>TCOUNT2</BitsShortName>
+                                <BitsName>Number of scans with transient Mode 2 Code</BitsName>
+                            </Bits>
+                            <Bits from="28" to="17" encode="octal">
+                                <BitsShortName>TCODE2</BitsShortName>
+                                <BitsName>Transient Mode 2 Code</BitsName>
+                            </Bits>
+                            <Bits from="16" to="13">
+                                <BitsShortName>TCOUNT3</BitsShortName>
+                                <BitsName>Number of scans with transient Mode 3 Code</BitsName>
+                            </Bits>
+                            <Bits from="12" to="1" encode="octal">
+                                <BitsShortName>TCODE3</BitsShortName>
+                                <BitsName>Transient Mode 3 Code</BitsName>
+                            </Bits>
+                        </Fixed>
+                        <Fixed length="4">
+                            <Bits from="32" to="31">
+                                <BitsShortName>ACQI</BitsShortName>
+                                <BitsName>Acquisition Status Indicator</BitsName>
+                                <BitsValue val="0">Tentative Track with One Plot</BitsValue>
+                                <BitsValue val="1">Tentative Track with at least Two Plots</BitsValue>
+                                <BitsValue val="2">Pre-Confirmed Track</BitsValue>
+                                <BitsValue val="3">Confirmed Track</BitsValue>
+                            </Bits>
+                            <Bits from="30" to="17">
+                                <BitsShortName>TRKUPDCTR</BitsShortName>
+                                <BitsName>Track Update Counter</BitsName>
+                            </Bits>
+                            <Bits from="16" to="1">
+                                <BitsShortName>LASTTRKUPD</BitsShortName>
+                                <BitsName>Time since last Track Update</BitsName>
+                                <BitsUnit scale="1">ms</BitsUnit>
+                            </Bits>
+                        </Fixed>
+                        <Repetitive>
+                            <Fixed length="8">
+                                <Bits from="64" to="57">
+                                    <BitsShortName>SACADJS</BitsShortName>
+                                    <BitsName>SAC of the Adjacent Sensor</BitsName>
+                                </Bits>
+                                <Bits from="56" to="49">
+                                    <BitsShortName>SICADJS</BitsShortName>
+                                    <BitsName>SIC of the Adjacent Sensor</BitsName>
+                                </Bits>
+                                <Bits from="48" to="25">
+                                    <BitsShortName>TIMEOFDAYSCN</BitsShortName>
+                                    <BitsName>Absolute Timestamp in UTC Provided by the SCN</BitsName>
+                                    <BitsUnit scale="0.0078125">s</BitsUnit>
+                                </Bits>
+                                <Bits from="24" to="18">
+                                    <BitsShortName>DATAUSE</BitsShortName>
+                                    <BitsName>Use of Adjacent Sensor Data</BitsName>
+                                    <BitsValue val="0">Data used by Tracker</BitsValue>
+                                    <BitsValue val="1">Data not used by Tracker</BitsValue>
+                                    <BitsValue val="2">2-127: Reserved for future use</BitsValue>
+                                </Bits>
+                                <Bits bit="17">
+                                    <BitsShortName>DRNA</BitsShortName>
+                                    <BitsName>DRN Availability</BitsName>
+                                    <BitsValue val="0">DRN not available</BitsValue>
+                                    <BitsValue val="1">DRN available</BitsValue>
+                                </Bits>
+                                <Bits from="16" to="1">
+                                    <BitsShortName>DRN</BitsShortName>
+                                    <BitsName>Duplicate Address Reference Number uniquely identifying</BitsName>
+                                </Bits>
+                            </Fixed>
+                        </Repetitive>
+                        <Fixed length="1">
+                            <Bits from="8" to="1">
+                                <BitsShortName>TES</BitsShortName>
+                                <BitsName>Track Extrapolation Source</BitsName>
+                                <BitsValue val="0">Radar tracker calculation</BitsValue>
+                                <BitsValue val="1">Integrated ADS-B</BitsValue>
+                                <BitsValue val="2">External ADS-B</BitsValue>
+                                <BitsValue val="3">SCN</BitsValue>
+                            </Bits>
+                        </Fixed>
+                        <Fixed length="1">
+                            <Bits bit="8">
+                                <BitsShortName>IR</BitsShortName>
+                                <BitsName>Identity Requested during latest scan</BitsName>
+                                <BitsValue val="0">Identity not requested</BitsValue>
+                                <BitsValue val="1">Identity requested</BitsValue>
+                            </Bits>
+                            <Bits from="7" to="1">
+                                <BitsShortName>M3A</BitsShortName>
+                                <BitsName>Age of Mode 3/A Code (I048/070)</BitsName>
+                                <BitsUnit scale="1">s</BitsUnit>
+                            </Bits>
+                        </Fixed>
+                    </Compound>
+                    <Compound>
+                        <Variable>
+                            <Fixed length="1">
+                                <Bits bit="8">
+                                    <BitsShortName>PNB</BitsShortName>
+                                    <BitsName>Plot Number</BitsName>
+                                    <BitsPresence>1</BitsPresence>
+                                </Bits>
+                                <Bits bit="7">
+                                    <BitsShortName>RPL</BitsShortName>
+                                    <BitsName>Replies/Plot Link</BitsName>
+                                    <BitsPresence>2</BitsPresence>
+                                </Bits>
+                                <Bits bit="6">
+                                    <BitsShortName>SNB</BitsShortName>
+                                    <BitsName>Scan Number</BitsName>
+                                    <BitsPresence>3</BitsPresence>
+                                </Bits>
+                                <Bits bit="5">
+                                    <BitsShortName>DATE</BitsShortName>
+                                    <BitsName>Common and Plot Characteristics Date</BitsName>
+                                    <BitsPresence>4</BitsPresence>
+                                </Bits>
+                                <Bits bit="4">
+                                    <BitsShortName>spare</BitsShortName>
+                                    <BitsName>Spare bit set to 0</BitsName>
+                                    <BitsConst>0</BitsConst>
+                                </Bits>
+                                <Bits bit="3">
+                                    <BitsShortName>spare</BitsShortName>
+                                    <BitsName>Spare bit set to 0</BitsName>
+                                    <BitsConst>0</BitsConst>
+                                </Bits>
+                                <Bits bit="2">
+                                    <BitsShortName>spare</BitsShortName>
+                                    <BitsName>Spare bit set to 0</BitsName>
+                                    <BitsConst>0</BitsConst>
+                                </Bits>
+                                <Bits bit="1" fx="1">
+                                    <BitsShortName>FX</BitsShortName>
+                                    <BitsName>Extension indicator</BitsName>
+                                    <BitsValue val="0">no extension</BitsValue>
+                                    <BitsValue val="1">extension</BitsValue>
+                                </Bits>
+                            </Fixed>
+                        </Variable>
+                        <Fixed length="2">
+                            <Bits from="16" to="1">
+                                <BitsShortName>PNB</BitsShortName>
+                                <BitsName>Plot Number</BitsName>
+                            </Bits>
+                        </Fixed>
+                        <Repetitive>
+                            <Fixed length="3">
+                                <Bits from="24" to="17">
+                                    <BitsShortName>TYPE</BitsShortName>
+                                    <BitsName>Reply Type</BitsName>
+                                    <BitsValue val="0">PSR Echo</BitsValue>
+                                    <BitsValue val="1">SSR Reply</BitsValue>
+                                    <BitsValue val="2">All Call Reply</BitsValue>
+                                    <BitsValue val="3">Roll Call Reply</BitsValue>
+                                </Bits>
+                                <Bits from="16" to="1">
+                                    <BitsShortName>REPLYNBR</BitsShortName>
+                                    <BitsName>Unique reference to a plot record</BitsName>
+                                </Bits>
+                            </Fixed>
+                        </Repetitive>
+                        <Fixed length="1">
+                            <Bits from="8" to="1">
+                                <BitsShortName>SNB</BitsShortName>
+                                <BitsName>Scan Number</BitsName>
+                            </Bits>
+                        </Fixed>
+                        <Fixed length="4">
+                            <Bits from="32" to="29">
+                                <BitsShortName>Y1</BitsShortName>
+                                <BitsName>First digit of year</BitsName>
+                            </Bits>
+                            <Bits from="28" to="25">
+                                <BitsShortName>Y2</BitsShortName>
+                                <BitsName>Second digit of year</BitsName>
+                            </Bits>
+                            <Bits from="24" to="21">
+                                <BitsShortName>Y3</BitsShortName>
+                                <BitsName>Third digit of year</BitsName>
+                            </Bits>
+                            <Bits from="20" to="17">
+                                <BitsShortName>Y4</BitsShortName>
+                                <BitsName>Fourth digit of year</BitsName>
+                            </Bits>
+                            <Bits from="16" to="13">
+                                <BitsShortName>M1</BitsShortName>
+                                <BitsName>First digit of month</BitsName>
+                            </Bits>
+                            <Bits from="12" to="9">
+                                <BitsShortName>M2</BitsShortName>
+                                <BitsName>Second digit of month</BitsName>
+                            </Bits>
+                            <Bits from="8" to="5">
+                                <BitsShortName>D1</BitsShortName>
+                                <BitsName>First digit of day</BitsName>
+                            </Bits>
+                            <Bits from="4" to="1">
+                                <BitsShortName>D2</BitsShortName>
+                                <BitsName>Second digit of day</BitsName>
+                            </Bits>
+                        </Fixed>
+                    </Compound>
+                    <Compound>
+                        <Variable>
+                            <Fixed length="1">
+                                <Bits bit="8">
+                                    <BitsShortName>ALTM2</BitsShortName>
+                                    <BitsName>Alternative Mode 2 Code</BitsName>
+                                    <BitsPresence>1</BitsPresence>
+                                </Bits>
+                                <Bits bit="7">
+                                    <BitsShortName>ALTM3</BitsShortName>
+                                    <BitsName>Alternative Mode 3/A</BitsName>
+                                    <BitsPresence>2</BitsPresence>
+                                </Bits>
+                                <Bits bit="6">
+                                    <BitsShortName>ALTFL</BitsShortName>
+                                    <BitsName>Alternative Flight Level</BitsName>
+                                    <BitsPresence>3</BitsPresence>
+                                </Bits>
+                                <Bits bit="5">
+                                    <BitsShortName>RCSDB</BitsShortName>
+                                    <BitsName>Radar Cross Section</BitsName>
+                                    <BitsPresence>4</BitsPresence>
+                                </Bits>
+                                <Bits bit="4">
+                                    <BitsShortName>RCSM</BitsShortName>
+                                    <BitsName>Radar Cross Section</BitsName>
+                                    <BitsPresence>5</BitsPresence>
+                                </Bits>
+                                <Bits bit="3">
+                                    <BitsShortName>spare</BitsShortName>
+                                    <BitsName>Spare bit set to 0</BitsName>
+                                    <BitsConst>0</BitsConst>
+                                </Bits>
+                                <Bits bit="2">
+                                    <BitsShortName>spare</BitsShortName>
+                                    <BitsName>Spare bit set to 0</BitsName>
+                                    <BitsConst>0</BitsConst>
+                                </Bits>
+                                <Bits bit="1" fx="1">
+                                    <BitsShortName>FX</BitsShortName>
+                                    <BitsName>Extension indicator</BitsName>
+                                    <BitsValue val="0">no extension</BitsValue>
+                                    <BitsValue val="1">extension</BitsValue>
+                                </Bits>
+                            </Fixed>
+                        </Variable>
+                        <Fixed length="2">
+                            <Bits bit="16">
+                                <BitsShortName>V</BitsShortName>
+                                <BitsName>V</BitsName>
+                                <BitsValue val="0">Code validated</BitsValue>
+                                <BitsValue val="1">Code not validated</BitsValue>
+                            </Bits>
+                            <Bits bit="15">
+                                <BitsShortName>G</BitsShortName>
+                                <BitsName>G</BitsName>
+                                <BitsValue val="0">Default</BitsValue>
+                                <BitsValue val="1">Garbled code</BitsValue>
+                            </Bits>
+                            <Bits bit="14">
+                                <BitsShortName>L</BitsShortName>
+                                <BitsName>L</BitsName>
+                                <BitsValue val="0">Mode-2 code as derived from reply of the transponder</BitsValue>
+                                <BitsValue val="1">Smoothed Mode-2 as provided by a local tracker</BitsValue>
+                            </Bits>
+                            <Bits bit="13">
+                                <BitsShortName>spare</BitsShortName>
+                                <BitsName>Spare bits set to 0</BitsName>
+                                <BitsConst>0</BitsConst>
+                            </Bits>
+                            <Bits from="12" to="1" encode="octal">
+                                <BitsShortName>ALTM2</BitsShortName>
+                                <BitsName>Mode-2 Code in Octal Representation</BitsName>
+                            </Bits>
+                        </Fixed>
+                        <Fixed length="2">
+                            <Bits bit="16">
+                                <BitsShortName>V</BitsShortName>
+                                <BitsName>V</BitsName>
+                                <BitsValue val="0">Code validated</BitsValue>
+                                <BitsValue val="1">Code not validated</BitsValue>
+                            </Bits>
+                            <Bits bit="15">
+                                <BitsShortName>G</BitsShortName>
+                                <BitsName>G</BitsName>
+                                <BitsValue val="0">Default</BitsValue>
+                                <BitsValue val="1">Garbled code</BitsValue>
+                            </Bits>
+                            <Bits bit="14">
+                                <BitsShortName>L</BitsShortName>
+                                <BitsName>L</BitsName>
+                                <BitsValue val="0">Mode-3/A code as derived from the reply of the transponder</BitsValue>
+                                <BitsValue val="1">Smoothed Mode-3/A code as provided by a local tracker</BitsValue>
+                            </Bits>
+                            <Bits bit="13">
+                                <BitsShortName>spare</BitsShortName>
+                                <BitsName>Spare bits set to 0</BitsName>
+                                <BitsConst>0</BitsConst>
+                            </Bits>
+                            <Bits from="12" to="1" encode="octal">
+                                <BitsShortName>ALTM3</BitsShortName>
+                                <BitsName>Mode-3/A Code in Octal Representation</BitsName>
+                            </Bits>
+                        </Fixed>
+                        <Fixed length="2">
+                            <Bits bit="16">
+                                <BitsShortName>V</BitsShortName>
+                                <BitsName>V</BitsName>
+                                <BitsValue val="0">Code validated</BitsValue>
+                                <BitsValue val="1">Code not validated</BitsValue>
+                            </Bits>
+                            <Bits bit="15">
+                                <BitsShortName>G</BitsShortName>
+                                <BitsName>G</BitsName>
+                                <BitsValue val="0">Default</BitsValue>
+                                <BitsValue val="1">Garbled code</BitsValue>
+                            </Bits>
+                            <Bits from="14" to="1" encode="signed">
+                                <BitsShortName>ALTFL</BitsShortName>
+                                <BitsName>Flight Level in Two's Complement Form</BitsName>
+                                <BitsUnit scale="0.25">FL</BitsUnit>
+                            </Bits>
+                        </Fixed>
+                        <Fixed length="2">
+                            <Bits from="16" to="15">
+                                <BitsShortName>spare</BitsShortName>
+                                <BitsName>Spare bits set to 0</BitsName>
+                                <BitsConst>0</BitsConst>
+                            </Bits>
+                            <Bits from="14" to="1" encode="signed">
+                                <BitsShortName>RCSDB</BitsShortName>
+                                <BitsName>Radar Cross Section in Two’s Complement.</BitsName>
+                                <BitsUnit scale="0.01" min="-60" max="30">dBm2</BitsUnit>
+                            </Bits>
+                        </Fixed>
+                        <Fixed length="4">
+                            <Bits from="32" to="31">
+                                <BitsShortName>spare</BitsShortName>
+                                <BitsName>Spare bits set to 0</BitsName>
+                                <BitsConst>0</BitsConst>
+                            </Bits>
+                            <Bits from="30" to="1">
+                                <BitsShortName>RCSM</BitsShortName>
+                                <BitsName>Radar Cross Section.</BitsName>
+                                <BitsUnit scale="0.000001" min="0.000001" max="1000">m2</BitsUnit>
+                            </Bits>
+                        </Fixed>
+                    </Compound>
+                </Compound>
             </Explicit>
         </DataItemFormat>
         <DataItemNote/>
