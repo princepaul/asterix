@@ -205,7 +205,7 @@ section_cli() {
     if echo "$out" | grep -q "(default)" && echo "$out" | grep -q -- "-xh,--xmlh" && echo "$out" | grep -q -- "-Q,--sql" && echo "$out" | grep -q "\[-l|-x|-xh|-j|-jh|-je|-jx|-Q\]"; then
         ok "-h documents the default output and every format"; else fail "-h text" "$out"; fi
     out=$("$BIN" -V 2>&1)
-    if echo "$out" | grep -qE "Asterix [0-9]+\.[0-9]+\.[0-9]+-ifsnop\.[0-9]+"; then ok "-V"; else fail "-V" "$out"; fi
+    if echo "$out" | grep -qE "Asterix [0-9]+\.[0-9]+\.[0-9]+-prince\.[0-9]+"; then ok "-V"; else fail "-V" "$out"; fi
     "$BIN" -d $DEFS -j -x -f install/sample_data/cat048.raw > /dev/null 2>&1; rc=$?
     if [ $rc -eq 1 ]; then ok "two output formats are rejected"; else fail "two output formats: exit $rc, expected 1"; fi
     "$BIN" -d "$TMP/missing.ini" -f install/sample_data/cat048.raw > /dev/null 2>&1; rc=$?

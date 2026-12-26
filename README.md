@@ -1,20 +1,21 @@
 asterix
 =======
 
-[![build](https://img.shields.io/github/actions/workflow/status/ifsnop/asterix/tests.yml?branch=master&label=build)](https://github.com/ifsnop/asterix/actions/workflows/tests.yml)
-[![coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fifsnop%2Fasterix%2Fbadges%2Fcoverage.json)](https://github.com/ifsnop/asterix/actions/workflows/tests.yml)
+[![build](https://img.shields.io/github/actions/workflow/status/princepaul/asterix/tests.yml?branch=master&label=build)](https://github.com/princepaul/asterix/actions/workflows/tests.yml)
+[![coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fprincepaul%2Fasterix%2Fbadges%2Fcoverage.json)](https://github.com/princepaul/asterix/actions/workflows/tests.yml)
 [![Build Status](https://travis-ci.org/CroatiaControlLtd/asterix.svg?branch=master)](https://travis-ci.org/CroatiaControlLtd/asterix)
 [![Documentation badge](https://readthedocs.org/projects/asterix/badge/?version=latest)](http://asterix.readthedocs.io/en/latest/)
 [![Upload Python Package](https://github.com/CroatiaControlLtd/asterix/actions/workflows/python-publish.yml/badge.svg)](https://github.com/CroatiaControlLtd/asterix/actions/workflows/python-publish.yml)
 [![PyPI](https://img.shields.io/pypi/v/asterix_decoder.svg)](https://pypi.python.org/pypi/asterix_decoder)
 
 > [!IMPORTANT]
-> **This is a fork of [CroatiaControlLtd/asterix](https://github.com/CroatiaControlLtd/asterix).**
-> The original project has not been updated since December 2025 (last commit for 2.8.11 on 2025-12-03, last release v2.8.10). Its decoder had memory-safety problems that needed to be fixed, and they are fixed here. ASTERIX data usually comes from the network, so malformed or truncated packets made the original code read past its buffers, which can crash it.
+> **This is a fork of [CroatiaControlLtd/asterix](https://github.com/CroatiaControlLtd/asterix), based on [ifsnop/asterix](https://github.com/ifsnop/asterix).**
+> The original project has not been updated since December 2025 (last commit for 2.8.11 on 2025-12-03, last release v2.8.10). Its decoder had memory-safety problems that needed to be fixed in the ifsnop fork, and they are fixed here too. ASTERIX data usually comes from the network, so malformed or truncated packets made the original code read past its buffers, which can crash it.
 >
-> Fork versions are numbered `<upstream version>-ifsnop.<n>`. The current one is **2.8.11-ifsnop.8**, based on upstream 2.8.11 (`asterix -V` shows both).
+> Fork versions are numbered `<upstream version>-prince.<n>`. The current one is **2.8.11-prince.1**, based on upstream 2.8.11 (`asterix -V` shows both).
 >
 > Changes in this fork (see [HISTORY](HISTORY)):
+> - **Java implementation**: a Java port of the ASTERIX parser/CLI is included under `src/main/java` (built with Maven: `mvn package`).
 > - **Security fixes**: out-of-bounds reads on truncated or malformed records (item lengths, PCAP and ORADIS headers), a stack overflow with `-LF` filters on BDS items, memory leaks with ORADIS input, invalid pointer casts, and string overflows in file naming. Found with AddressSanitizer/UBSan and fuzzing.
 > - **Source IP** of each record in the TXT, JSON and XML outputs (`srcip`), taken from UDP multicast input and GPS files.
 > - **New `-jx` / `--json-hex` output**: compact one-line-per-record JSON made to change a value and write it back to ASTERIX at minimal cost:
@@ -39,7 +40,7 @@ asterix
 > - **Test suite run on every push and pull request** (GitHub Actions, see [tests/README.md](tests/README.md)): golden outputs of every input format and output format, consistency and write-back checks of `-jx`, stdin/multicast input, malformed and mutated inputs under AddressSanitizer/UBSan, unit tests, libFuzzer and a line coverage floor (about 65%, from 48%).
 > - **Fixes found by the test suite**: HDLC files under 4 KB decoded nothing and longer ones lost their end; an HDLC block length of 0 looped forever; corrupt PCAP packet lengths and FINAL byte counts allocated up to 4 GB and could abort; a definitions file that failed to parse leaked memory.
 >
-> The **build** and **coverage** badges above are this fork's (GitHub Actions, `tests.yml`). The other badges and the `asterix_decoder` package on PyPI belong to the original project; the PyPI package does not include these changes.
+> The **build** and **coverage** badges above are this fork's (`princepaul/asterix`, GitHub Actions, `tests.yml`). The other badges and the `asterix_decoder` package on PyPI belong to the original project; the PyPI package does not include these changes.
 
 Asterix is Python module and standalone application used for reading and parsing of EUROCONTROL ASTERIX protocol data from stdin, file or network multicast stream.
 
@@ -92,6 +93,12 @@ make -C src && make -C src debug
 (cd install/test && bash test.sh)
 tests/run_tests.sh
 cmake -S . -B build -DASTERIX_TESTS=ON && cmake --build build && ctest --test-dir build --output-on-failure
+```
+
+To build and run the Java implementation (Maven):
+```console
+mvn package
+java -jar target/asterix-2.8.11-prince.1.jar
 ```
 
 If you are using Windows install it through Cygwin terminal.
