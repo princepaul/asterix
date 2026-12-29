@@ -8,13 +8,481 @@
     Author:   dsalantic
     Created:  5.5.2016.
     Modified: 2.2.2018. 	dmarkus		BDS4,4 and BDS4,5 added
+              29.12.2026.	ASTRA		Added all asterix-specs BDS registers and standardized naming
 --> 
 
 <Category id="BDS" name="BDS" ver="1.0">
 
+    <DataItem id="05">
+        <DataItemName>ADS-B airborne position</DataItemName>
+        <DataItemDefinition>ADS-B airborne position (BDS 0,5)</DataItemDefinition>
+        <DataItemFormat desc="Eight-octets fixed length data item.">
+            <Fixed length="8">
+                <Bits from="64" to="60" encode="unsigned">
+                    <BitsShortName>TC</BitsShortName>
+                    <BitsName>Type Code</BitsName>
+                </Bits>
+                <Bits from="59" to="58">
+                    <BitsShortName>SS</BitsShortName>
+                    <BitsName>Surveillance Status</BitsName>
+                    <BitsValue val="0">No condition</BitsValue>
+                    <BitsValue val="1">Permanent alert</BitsValue>
+                    <BitsValue val="2">Temporary alert</BitsValue>
+                    <BitsValue val="3">SPI condition</BitsValue>
+                </Bits>
+                <Bits bit="57">
+                    <BitsShortName>NIC_B_SAF</BitsShortName>
+                    <BitsName>NIC Supplement-B / Single Antenna Flag</BitsName>
+                    <BitsValue val="0">No</BitsValue>
+                    <BitsValue val="1">Yes</BitsValue>
+                </Bits>
+                <Bits from="56" to="45" encode="unsigned">
+                    <BitsShortName>AC</BitsShortName>
+                    <BitsName>Altitude Code (baro altcode TC 9-18 / GNSS meters TC 20-22)</BitsName>
+                </Bits>
+                <Bits bit="44">
+                    <BitsShortName>T</BitsShortName>
+                    <BitsName>Time Sync Bit</BitsName>
+                    <BitsValue val="0">Not synchronized</BitsValue>
+                    <BitsValue val="1">Synchronized</BitsValue>
+                </Bits>
+                <Bits bit="43">
+                    <BitsShortName>F</BitsShortName>
+                    <BitsName>CPR Format</BitsName>
+                    <BitsValue val="0">Even</BitsValue>
+                    <BitsValue val="1">Odd</BitsValue>
+                </Bits>
+                <Bits from="42" to="26" encode="unsigned">
+                    <BitsShortName>CPR_LAT</BitsShortName>
+                    <BitsName>CPR Latitude</BitsName>
+                </Bits>
+                <Bits from="25" to="9" encode="unsigned">
+                    <BitsShortName>CPR_LON</BitsShortName>
+                    <BitsName>CPR Longitude</BitsName>
+                </Bits>
+                <Bits from="8" to="1" encode="hex">
+                    <BitsShortName>BDS</BitsShortName>
+                    <BitsName>BDS register</BitsName>
+                </Bits>
+            </Fixed>
+        </DataItemFormat>
+    </DataItem>
+
+    <DataItem id="06">
+        <DataItemName>ADS-B surface position</DataItemName>
+        <DataItemDefinition>ADS-B surface position (BDS 0,6)</DataItemDefinition>
+        <DataItemFormat desc="Eight-octets fixed length data item.">
+            <Fixed length="8">
+                <Bits from="64" to="60" encode="unsigned">
+                    <BitsShortName>TC</BitsShortName>
+                    <BitsName>Type Code</BitsName>
+                </Bits>
+                <Bits from="59" to="53" encode="unsigned">
+                    <BitsShortName>MOV</BitsShortName>
+                    <BitsName>Movement</BitsName>
+                </Bits>
+                <Bits bit="52">
+                    <BitsShortName>TRACK_STATUS</BitsShortName>
+                    <BitsName>Track Status</BitsName>
+                    <BitsValue val="0">Not valid</BitsValue>
+                    <BitsValue val="1">Valid</BitsValue>
+                </Bits>
+                <Bits from="51" to="45" encode="unsigned">
+                    <BitsShortName>TRACK</BitsShortName>
+                    <BitsName>Track (valid when TRACK_STATUS=1)</BitsName>
+                    <BitsUnit scale="2.8125">deg</BitsUnit>
+                </Bits>
+                <Bits bit="44">
+                    <BitsShortName>T</BitsShortName>
+                    <BitsName>Time Sync Bit</BitsName>
+                    <BitsValue val="0">Not synchronized</BitsValue>
+                    <BitsValue val="1">Synchronized</BitsValue>
+                </Bits>
+                <Bits bit="43">
+                    <BitsShortName>F</BitsShortName>
+                    <BitsName>CPR Format</BitsName>
+                    <BitsValue val="0">Even</BitsValue>
+                    <BitsValue val="1">Odd</BitsValue>
+                </Bits>
+                <Bits from="42" to="26" encode="unsigned">
+                    <BitsShortName>CPR_LAT</BitsShortName>
+                    <BitsName>CPR Latitude</BitsName>
+                </Bits>
+                <Bits from="25" to="9" encode="unsigned">
+                    <BitsShortName>CPR_LON</BitsShortName>
+                    <BitsName>CPR Longitude</BitsName>
+                </Bits>
+                <Bits from="8" to="1" encode="hex">
+                    <BitsShortName>BDS</BitsShortName>
+                    <BitsName>BDS register</BitsName>
+                </Bits>
+            </Fixed>
+        </DataItemFormat>
+    </DataItem>
+
+    <DataItem id="08">
+        <DataItemName>ADS-B aircraft identification and category</DataItemName>
+        <DataItemDefinition>ADS-B aircraft identification and category (BDS 0,8)</DataItemDefinition>
+        <DataItemFormat desc="Eight-octets fixed length data item.">
+            <Fixed length="8">
+                <Bits from="64" to="60" encode="unsigned">
+                    <BitsShortName>TC</BitsShortName>
+                    <BitsName>Type Code</BitsName>
+                </Bits>
+                <Bits from="59" to="57" encode="unsigned">
+                    <BitsShortName>CAT</BitsShortName>
+                    <BitsName>Aircraft Category</BitsName>
+                </Bits>
+                <Bits from="56" to="9" encode="6bitschar">
+                    <BitsShortName>CS</BitsShortName>
+                    <BitsName>Callsign</BitsName>
+                </Bits>
+                <Bits from="8" to="1" encode="hex">
+                    <BitsShortName>BDS</BitsShortName>
+                    <BitsName>BDS register</BitsName>
+                </Bits>
+            </Fixed>
+        </DataItemFormat>
+    </DataItem>
+
+    <DataItem id="09">
+        <DataItemName>ADS-B airborne velocity</DataItemName>
+        <DataItemDefinition>ADS-B airborne velocity (BDS 0,9)</DataItemDefinition>
+        <DataItemFormat desc="Eight-octets fixed length data item.">
+            <Fixed length="8">
+                <Bits from="64" to="60" encode="unsigned">
+                    <BitsShortName>TC</BitsShortName>
+                    <BitsName>Type Code</BitsName>
+                </Bits>
+                <Bits from="59" to="57">
+                    <BitsShortName>SUBTYPE</BitsShortName>
+                    <BitsName>Subtype</BitsName>
+                    <BitsValue val="1">Subsonic ground speed</BitsValue>
+                    <BitsValue val="2">Supersonic ground speed</BitsValue>
+                    <BitsValue val="3">Subsonic airspeed</BitsValue>
+                    <BitsValue val="4">Supersonic airspeed</BitsValue>
+                </Bits>
+                <Bits bit="56">
+                    <BitsShortName>ICF</BitsShortName>
+                    <BitsName>Intent Change Flag</BitsName>
+                    <BitsValue val="0">No change in intent</BitsValue>
+                    <BitsValue val="1">Change in intent</BitsValue>
+                </Bits>
+                <Bits bit="55">
+                    <BitsShortName>IFR</BitsShortName>
+                    <BitsName>IFR Capability Flag</BitsName>
+                    <BitsValue val="0">No IFR capability</BitsValue>
+                    <BitsValue val="1">IFR capable</BitsValue>
+                </Bits>
+                <Bits from="54" to="52" encode="unsigned">
+                    <BitsShortName>NACV</BitsShortName>
+                    <BitsName>NAC for Velocity</BitsName>
+                </Bits>
+                <Bits from="51" to="30" encode="hex">
+                    <BitsShortName>VEL_DATA</BitsShortName>
+                    <BitsName>Velocity Variant (Subtypes 1-2: E-W/N-S velocity; Subtypes 3-4: Heading/Airspeed)</BitsName>
+                </Bits>
+                <Bits bit="29">
+                    <BitsShortName>VR_SOURCE</BitsShortName>
+                    <BitsName>Vertical Rate Source</BitsName>
+                    <BitsValue val="0">GNSS</BitsValue>
+                    <BitsValue val="1">Barometric</BitsValue>
+                </Bits>
+                <Bits bit="28">
+                    <BitsShortName>VR_SIGN</BitsShortName>
+                    <BitsName>Vertical Rate Sign</BitsName>
+                    <BitsValue val="0">Climb</BitsValue>
+                    <BitsValue val="1">Descent</BitsValue>
+                </Bits>
+                <Bits from="27" to="19" encode="unsigned">
+                    <BitsShortName>VR_MAG</BitsShortName>
+                    <BitsName>Vertical Rate Magnitude ((raw - 1) * 64 ft/min)</BitsName>
+                </Bits>
+                <Bits from="18" to="17" encode="unsigned">
+                    <BitsShortName>res1</BitsShortName>
+                    <BitsName>Reserved</BitsName>
+                </Bits>
+                <Bits bit="16">
+                    <BitsShortName>DIFF_SIGN</BitsShortName>
+                    <BitsName>GNSS-Baro Difference Sign</BitsName>
+                    <BitsValue val="0">Positive</BitsValue>
+                    <BitsValue val="1">Negative</BitsValue>
+                </Bits>
+                <Bits from="15" to="9" encode="unsigned">
+                    <BitsShortName>DIFF_MAG</BitsShortName>
+                    <BitsName>GNSS-Baro Difference Magnitude ((raw - 1) * 25 ft)</BitsName>
+                </Bits>
+                <Bits from="8" to="1" encode="hex">
+                    <BitsShortName>BDS</BitsShortName>
+                    <BitsName>BDS register</BitsName>
+                </Bits>
+            </Fixed>
+        </DataItemFormat>
+    </DataItem>
+
+    <DataItem id="10">
+        <DataItemName>Data link capability report</DataItemName>
+        <DataItemDefinition>Data link capability report (BDS 1,0)</DataItemDefinition>
+        <DataItemFormat desc="Eight-octets fixed length data item.">
+            <Fixed length="8">
+                <Bits from="64" to="57" encode="hex">
+                    <BitsShortName>BDS_CODE</BitsShortName>
+                    <BitsName>BDS Code</BitsName>
+                </Bits>
+                <Bits bit="56">
+                    <BitsShortName>CONT</BitsShortName>
+                    <BitsName>Continuation Flag</BitsName>
+                    <BitsValue val="0">No continuation</BitsValue>
+                    <BitsValue val="1">Continuation follows</BitsValue>
+                </Bits>
+                <Bits from="55" to="51" encode="unsigned">
+                    <BitsShortName>res1</BitsShortName>
+                    <BitsName>Reserved</BitsName>
+                </Bits>
+                <Bits bit="50">
+                    <BitsShortName>OVC</BitsShortName>
+                    <BitsName>Overlay Command Capability</BitsName>
+                    <BitsValue val="0">No overlay command capability</BitsValue>
+                    <BitsValue val="1">Overlay command capable</BitsValue>
+                </Bits>
+                <Bits bit="49">
+                    <BitsShortName>ACAS_OP</BitsShortName>
+                    <BitsName>ACAS Operational</BitsName>
+                    <BitsValue val="0">ACAS not operational</BitsValue>
+                    <BitsValue val="1">ACAS operational</BitsValue>
+                </Bits>
+                <Bits from="48" to="42" encode="unsigned">
+                    <BitsShortName>SUBNET</BitsShortName>
+                    <BitsName>Mode S Subnetwork Version</BitsName>
+                </Bits>
+                <Bits bit="41">
+                    <BitsShortName>LVL5</BitsShortName>
+                    <BitsName>Transponder Level 5</BitsName>
+                    <BitsValue val="0">Not level 5 capable</BitsValue>
+                    <BitsValue val="1">Level 5 capable</BitsValue>
+                </Bits>
+                <Bits bit="40">
+                    <BitsShortName>MSS</BitsShortName>
+                    <BitsName>Mode S Specific Services</BitsName>
+                    <BitsValue val="0">No specific services capability</BitsValue>
+                    <BitsValue val="1">Specific services capable</BitsValue>
+                </Bits>
+                <Bits from="39" to="37" encode="unsigned">
+                    <BitsShortName>ELM_UP</BitsShortName>
+                    <BitsName>Uplink ELM Throughput</BitsName>
+                </Bits>
+                <Bits from="36" to="33" encode="unsigned">
+                    <BitsShortName>ELM_DOWN</BitsShortName>
+                    <BitsName>Downlink ELM Throughput</BitsName>
+                </Bits>
+                <Bits bit="32">
+                    <BitsShortName>AID_CAP</BitsShortName>
+                    <BitsName>Aircraft Identification Capability</BitsName>
+                    <BitsValue val="0">No capability</BitsValue>
+                    <BitsValue val="1">Capable</BitsValue>
+                </Bits>
+                <Bits bit="31">
+                    <BitsShortName>SQ_CAP</BitsShortName>
+                    <BitsName>Squitter Capability</BitsName>
+                    <BitsValue val="0">No capability</BitsValue>
+                    <BitsValue val="1">Capable</BitsValue>
+                </Bits>
+                <Bits bit="30">
+                    <BitsShortName>SI_CAP</BitsShortName>
+                    <BitsName>Surveillance Identifier Code Capability</BitsName>
+                    <BitsValue val="0">No capability</BitsValue>
+                    <BitsValue val="1">Capable</BitsValue>
+                </Bits>
+                <Bits bit="29">
+                    <BitsShortName>GICB_CAP</BitsShortName>
+                    <BitsName>Common Usage GICB Capability</BitsName>
+                    <BitsValue val="0">No capability</BitsValue>
+                    <BitsValue val="1">Capable</BitsValue>
+                </Bits>
+                <Bits bit="28">
+                    <BitsShortName>HYB</BitsShortName>
+                    <BitsName>ACAS Hybrid Surveillance</BitsName>
+                    <BitsValue val="0">No capability</BitsValue>
+                    <BitsValue val="1">Capable</BitsValue>
+                </Bits>
+                <Bits bit="27">
+                    <BitsShortName>RA</BitsShortName>
+                    <BitsName>ACAS Resolution Advisory</BitsName>
+                    <BitsValue val="0">No capability</BitsValue>
+                    <BitsValue val="1">Capable</BitsValue>
+                </Bits>
+                <Bits from="26" to="25" encode="unsigned">
+                    <BitsShortName>RTCA_VER</BitsShortName>
+                    <BitsName>ACAS RTCA Version</BitsName>
+                </Bits>
+                <Bits from="24" to="9" encode="hex">
+                    <BitsShortName>DTE</BitsShortName>
+                    <BitsName>DTE Status</BitsName>
+                </Bits>
+                <Bits from="8" to="1" encode="hex">
+                    <BitsShortName>BDS</BitsShortName>
+                    <BitsName>BDS register</BitsName>
+                </Bits>
+            </Fixed>
+        </DataItemFormat>
+    </DataItem>
+
+    <DataItem id="17">
+        <DataItemName>Common usage GICB capability report</DataItemName>
+        <DataItemDefinition>Common usage GICB capability report (BDS 1,7)</DataItemDefinition>
+        <DataItemFormat desc="Eight-octets fixed length data item.">
+            <Fixed length="8">
+                <Bits from="64" to="41" encode="hex">
+                    <BitsShortName>CAP_MAP</BitsShortName>
+                    <BitsName>Capability Map</BitsName>
+                </Bits>
+                <Bits from="40" to="9" encode="hex">
+                    <BitsShortName>res1</BitsShortName>
+                    <BitsName>Reserved</BitsName>
+                </Bits>
+                <Bits from="8" to="1" encode="hex">
+                    <BitsShortName>BDS</BitsShortName>
+                    <BitsName>BDS register</BitsName>
+                </Bits>
+            </Fixed>
+        </DataItemFormat>
+    </DataItem>
+
+    <DataItem id="20">
+        <DataItemName>Aircraft identification</DataItemName>
+        <DataItemDefinition>Aircraft identification (BDS 2,0)</DataItemDefinition>
+        <DataItemFormat desc="Eight-octets fixed length data item.">
+            <Fixed length="8">
+                <Bits from="64" to="57" encode="hex">
+                    <BitsShortName>BDS_CODE</BitsShortName>
+                    <BitsName>BDS Code</BitsName>
+                </Bits>
+                <Bits from="56" to="9" encode="6bitschar">
+                    <BitsShortName>AIS</BitsShortName>
+                    <BitsName>Aircraft Identification</BitsName>
+                </Bits>
+                <Bits from="8" to="1" encode="hex">
+                    <BitsShortName>BDS</BitsShortName>
+                    <BitsName>BDS register</BitsName>
+                </Bits>
+            </Fixed>
+        </DataItemFormat>
+    </DataItem>
+
+    <DataItem id="30">
+        <DataItemName>ACAS active resolution advisory</DataItemName>
+        <DataItemDefinition>ACAS active resolution advisory (BDS 3,0)</DataItemDefinition>
+        <DataItemFormat desc="Eight-octets fixed length data item.">
+            <Fixed length="8">
+                <Bits from="64" to="57" encode="hex">
+                    <BitsShortName>BDS_CODE</BitsShortName>
+                    <BitsName>BDS Code</BitsName>
+                </Bits>
+                <Bits bit="56">
+                    <BitsShortName>ARA0</BitsShortName>
+                    <BitsName>RA Active</BitsName>
+                    <BitsValue val="0">No RA issued</BitsValue>
+                    <BitsValue val="1">RA issued</BitsValue>
+                </Bits>
+                <Bits bit="55">
+                    <BitsShortName>ARA1</BitsShortName>
+                    <BitsName>Corrective RA</BitsName>
+                    <BitsValue val="0">No</BitsValue>
+                    <BitsValue val="1">Yes</BitsValue>
+                </Bits>
+                <Bits bit="54">
+                    <BitsShortName>ARA2</BitsShortName>
+                    <BitsName>Downward Sense</BitsName>
+                    <BitsValue val="0">No</BitsValue>
+                    <BitsValue val="1">Yes</BitsValue>
+                </Bits>
+                <Bits bit="53">
+                    <BitsShortName>ARA3</BitsShortName>
+                    <BitsName>Increased Rate</BitsName>
+                    <BitsValue val="0">No</BitsValue>
+                    <BitsValue val="1">Yes</BitsValue>
+                </Bits>
+                <Bits bit="52">
+                    <BitsShortName>ARA4</BitsShortName>
+                    <BitsName>Sense Reversal</BitsName>
+                    <BitsValue val="0">No</BitsValue>
+                    <BitsValue val="1">Yes</BitsValue>
+                </Bits>
+                <Bits bit="51">
+                    <BitsShortName>ARA5</BitsShortName>
+                    <BitsName>Altitude Crossing</BitsName>
+                    <BitsValue val="0">No</BitsValue>
+                    <BitsValue val="1">Yes</BitsValue>
+                </Bits>
+                <Bits bit="50">
+                    <BitsShortName>ARA6</BitsShortName>
+                    <BitsName>Positive RA</BitsName>
+                    <BitsValue val="0">No</BitsValue>
+                    <BitsValue val="1">Yes</BitsValue>
+                </Bits>
+                <Bits from="49" to="43" encode="unsigned">
+                    <BitsShortName>res1</BitsShortName>
+                    <BitsName>Reserved</BitsName>
+                </Bits>
+                <Bits bit="42">
+                    <BitsShortName>RAC0</BitsShortName>
+                    <BitsName>No Below</BitsName>
+                    <BitsValue val="0">Allowed</BitsValue>
+                    <BitsValue val="1">Prohibited</BitsValue>
+                </Bits>
+                <Bits bit="41">
+                    <BitsShortName>RAC1</BitsShortName>
+                    <BitsName>No Above</BitsName>
+                    <BitsValue val="0">Allowed</BitsValue>
+                    <BitsValue val="1">Prohibited</BitsValue>
+                </Bits>
+                <Bits bit="40">
+                    <BitsShortName>RAC2</BitsShortName>
+                    <BitsName>No Left</BitsName>
+                    <BitsValue val="0">Allowed</BitsValue>
+                    <BitsValue val="1">Prohibited</BitsValue>
+                </Bits>
+                <Bits bit="39">
+                    <BitsShortName>RAC3</BitsShortName>
+                    <BitsName>No Right</BitsName>
+                    <BitsValue val="0">Allowed</BitsValue>
+                    <BitsValue val="1">Prohibited</BitsValue>
+                </Bits>
+                <Bits bit="38">
+                    <BitsShortName>RA_TERM</BitsShortName>
+                    <BitsName>RA Terminated</BitsName>
+                    <BitsValue val="0">No</BitsValue>
+                    <BitsValue val="1">Yes</BitsValue>
+                </Bits>
+                <Bits bit="37">
+                    <BitsShortName>MULTI_THREAT</BitsShortName>
+                    <BitsName>Multiple Threat Encounter</BitsName>
+                    <BitsValue val="0">No</BitsValue>
+                    <BitsValue val="1">Yes</BitsValue>
+                </Bits>
+                <Bits from="36" to="35">
+                    <BitsShortName>TTI</BitsShortName>
+                    <BitsName>Threat Type Indicator</BitsName>
+                    <BitsValue val="0">No identity</BitsValue>
+                    <BitsValue val="1">ICAO address</BitsValue>
+                    <BitsValue val="2">Altitude, range and bearing</BitsValue>
+                    <BitsValue val="3">Reserved</BitsValue>
+                </Bits>
+                <Bits from="34" to="9" encode="hex">
+                    <BitsShortName>TID</BitsShortName>
+                    <BitsName>Threat Identity Data (TTI=1: ICAO address; TTI=2: Alt/Range/Bearing)</BitsName>
+                </Bits>
+                <Bits from="8" to="1" encode="hex">
+                    <BitsShortName>BDS</BitsShortName>
+                    <BitsName>BDS register</BitsName>
+                </Bits>
+            </Fixed>
+        </DataItemFormat>
+    </DataItem>
+
     <DataItem id="40">
         <DataItemName>Selected vertical intention</DataItemName>
-        <DataItemDefinition>Selected vertical intention</DataItemDefinition>
+        <DataItemDefinition>Selected vertical intention (BDS 4,0)</DataItemDefinition>
         <DataItemFormat desc="Eight-octets fixed length data item.">
             <Fixed length="8">
                 <Bits bit="64">
@@ -98,11 +566,11 @@
 
     <DataItem id="44">
         <DataItemName>Meteorological routine air report</DataItemName>
-        <DataItemDefinition>To allow meteorological data to be collected by ground system</DataItemDefinition>
+        <DataItemDefinition>Meteorological routine air report (BDS 4,4)</DataItemDefinition>
         <DataItemFormat desc="Eight-octets fixed length data item.">
             <Fixed length="8">
                 <Bits from="64" to="61">
-                    <BitsShortName>FOM_SOURCE</BitsShortName>
+                    <BitsShortName>FOM</BitsShortName>
                     <BitsName>Figure of Merit</BitsName>
                     <BitsValue val="0">Invalid</BitsValue>
                     <BitsValue val="1">INS</BitsValue>
@@ -121,14 +589,12 @@
                     <BitsValue val="14">Reserved</BitsValue>
                     <BitsValue val="15">Reserved</BitsValue>
                 </Bits>
-
                 <Bits bit="60">
-                    <BitsShortName>STATUS_WIND</BitsShortName>
+                    <BitsShortName>WIND_STATUS</BitsShortName>
                     <BitsName>Status Wind speed and Direction</BitsName>
                     <BitsValue val="0">Invalid</BitsValue>
                     <BitsValue val="1">Valid</BitsValue>
                 </Bits>
-
                 <Bits from="59" to="51" encode="unsigned">
                     <BitsShortName>WIND_SPEED</BitsShortName>
                     <BitsName>Wind speed</BitsName>
@@ -139,38 +605,28 @@
                     <BitsName>Wind direction (True)</BitsName>
                     <BitsUnit scale="0.703125">deg</BitsUnit>
                 </Bits>
-                <Bits bit="41">
-                    <BitsShortName>STATUS_STATIC_AIR_TEMPERATURE</BitsShortName>
-                    <BitsName>Status Static Air Temperature</BitsName>
-                    <BitsValue val="0">Invalid</BitsValue>
-                    <BitsValue val="1">Valid</BitsValue>
-                </Bits>
-				
-                <Bits from="40" to="31" encode="signed">
+                <Bits from="41" to="31" encode="signed">
                     <BitsShortName>STATIC_AIR_TEMPERATURE</BitsShortName>
                     <BitsName>Static Air Temperature</BitsName>
                     <BitsUnit scale="0.25">deg_C</BitsUnit>
                 </Bits>
                 <Bits bit="30">
-                    <BitsShortName>STATUS_AVERAGE_STATIC_PRESSURE</BitsShortName>
+                    <BitsShortName>AVERAGE_STATIC_PRESSURE_STATUS</BitsShortName>
                     <BitsName>Status Average Static Pressure</BitsName>
                     <BitsValue val="0">Invalid</BitsValue>
                     <BitsValue val="1">Valid</BitsValue>
                 </Bits>
-				
                 <Bits from="29" to="19" encode="unsigned">
                     <BitsShortName>AVERAGE_STATIC_PRESSURE</BitsShortName>
-                    <BitsName>Status Average Static Pressure</BitsName>
+                    <BitsName>Average Static Pressure</BitsName>
                     <BitsUnit scale="1">hPa</BitsUnit>
                 </Bits>
-				
                 <Bits bit="18">
-                    <BitsShortName>STATUS_TURBULENCE</BitsShortName>
+                    <BitsShortName>TURBULENCE_STATUS</BitsShortName>
                     <BitsName>Status Turbulence</BitsName>
                     <BitsValue val="0">Invalid</BitsValue>
                     <BitsValue val="1">Valid</BitsValue>
                 </Bits>
-				
                 <Bits from="17" to="16" encode="unsigned">
                     <BitsShortName>TURBULENCE</BitsShortName>
                     <BitsName>Turbulence</BitsName>
@@ -179,20 +635,17 @@
                     <BitsValue val="2">Moderate</BitsValue>
                     <BitsValue val="3">Severe</BitsValue>
                 </Bits>
-				
                 <Bits bit="15">
-                    <BitsShortName>STATUS_HUMIDITY</BitsShortName>
+                    <BitsShortName>HUMIDITY_STATUS</BitsShortName>
                     <BitsName>Status Humidity</BitsName>
                     <BitsValue val="0">Invalid</BitsValue>
                     <BitsValue val="1">Valid</BitsValue>
                 </Bits>
-				
                 <Bits from="14" to="9" encode="unsigned">
                     <BitsShortName>HUMIDITY</BitsShortName>
                     <BitsName>Humidity</BitsName>
                     <BitsUnit scale="1.5625">%</BitsUnit>
                 </Bits>
-				
                 <Bits from="8" to="1" encode="hex">
                     <BitsShortName>BDS</BitsShortName>
                     <BitsName>BDS register</BitsName>
@@ -200,15 +653,14 @@
             </Fixed>
         </DataItemFormat>
     </DataItem>
-	
 
     <DataItem id="45">
         <DataItemName>Meteorological hazard report</DataItemName>
-        <DataItemDefinition>To provide reports on the severity of meteorological hazards, in particular for low flight.</DataItemDefinition>
+        <DataItemDefinition>Meteorological hazard report (BDS 4,5)</DataItemDefinition>
         <DataItemFormat desc="Eight-octets fixed length data item.">
             <Fixed length="8">
                 <Bits bit="64">
-                    <BitsShortName>STATUS_TURBULENCE</BitsShortName>
+                    <BitsShortName>TURBULENCE_STATUS</BitsShortName>
                     <BitsName>Status Turbulence</BitsName>
                     <BitsValue val="0">Invalid</BitsValue>
                     <BitsValue val="1">Valid</BitsValue>
@@ -220,9 +672,9 @@
                     <BitsValue val="1">LIGHT</BitsValue>
                     <BitsValue val="2">MODERATE</BitsValue>
                     <BitsValue val="3">SEVERE</BitsValue>
-                </Bits>								
+                </Bits>
                 <Bits bit="61">
-                    <BitsShortName>STATUS_WIND_SHEAR</BitsShortName>
+                    <BitsShortName>WIND_SHEAR_STATUS</BitsShortName>
                     <BitsName>Status Wind Shear</BitsName>
                     <BitsValue val="0">Invalid</BitsValue>
                     <BitsValue val="1">Valid</BitsValue>
@@ -234,9 +686,9 @@
                     <BitsValue val="1">LIGHT</BitsValue>
                     <BitsValue val="2">MODERATE</BitsValue>
                     <BitsValue val="3">SEVERE</BitsValue>
-                </Bits>								
+                </Bits>
                 <Bits bit="58">
-                    <BitsShortName>STATUS_MICROBURST</BitsShortName>
+                    <BitsShortName>MICROBURST_STATUS</BitsShortName>
                     <BitsName>Status Microburst</BitsName>
                     <BitsValue val="0">Invalid</BitsValue>
                     <BitsValue val="1">Valid</BitsValue>
@@ -248,9 +700,9 @@
                     <BitsValue val="1">LIGHT</BitsValue>
                     <BitsValue val="2">MODERATE</BitsValue>
                     <BitsValue val="3">SEVERE</BitsValue>
-                </Bits>		
+                </Bits>
                 <Bits bit="55">
-                    <BitsShortName>STATUS_ICING</BitsShortName>
+                    <BitsShortName>ICING_STATUS</BitsShortName>
                     <BitsName>Status Icing</BitsName>
                     <BitsValue val="0">Invalid</BitsValue>
                     <BitsValue val="1">Valid</BitsValue>
@@ -262,9 +714,9 @@
                     <BitsValue val="1">LIGHT</BitsValue>
                     <BitsValue val="2">MODERATE</BitsValue>
                     <BitsValue val="3">SEVERE</BitsValue>
-                </Bits>									
+                </Bits>
                 <Bits bit="52">
-                    <BitsShortName>STATUS_WAKE_VORTEX</BitsShortName>
+                    <BitsShortName>WAKE_VORTEX_STATUS</BitsShortName>
                     <BitsName>Status Wake Vortex</BitsName>
                     <BitsValue val="0">Invalid</BitsValue>
                     <BitsValue val="1">Valid</BitsValue>
@@ -276,58 +728,55 @@
                     <BitsValue val="1">LIGHT</BitsValue>
                     <BitsValue val="2">MODERATE</BitsValue>
                     <BitsValue val="3">SEVERE</BitsValue>
-                </Bits>	
+                </Bits>
                 <Bits bit="49">
-                    <BitsShortName>STATUS_STATIC_AIR_TEMPERATURE</BitsShortName>
+                    <BitsShortName>STATIC_AIR_TEMPERATURE_STATUS</BitsShortName>
                     <BitsName>Status Static Air Temperature</BitsName>
                     <BitsValue val="0">Invalid</BitsValue>
                     <BitsValue val="1">Valid</BitsValue>
-                </Bits>				
+                </Bits>
                 <Bits from="48" to="39" encode="signed">
                     <BitsShortName>STATIC_AIR_TEMPERATURE</BitsShortName>
                     <BitsName>Static Air Temperature</BitsName>
                     <BitsUnit scale="0.25">deg_C</BitsUnit>
                 </Bits>
                 <Bits bit="38">
-                    <BitsShortName>STATUS_AVERAGE_STATIC_PRESSURE</BitsShortName>
+                    <BitsShortName>AVERAGE_STATIC_PRESSURE_STATUS</BitsShortName>
                     <BitsName>Status Average Static Pressure</BitsName>
                     <BitsValue val="0">Invalid</BitsValue>
                     <BitsValue val="1">Valid</BitsValue>
-                </Bits>				
+                </Bits>
                 <Bits from="37" to="27" encode="unsigned">
                     <BitsShortName>AVERAGE_STATIC_PRESSURE</BitsShortName>
                     <BitsName>Status Average Static Pressure</BitsName>
                     <BitsUnit scale="1">hPa</BitsUnit>
-                </Bits>				
+                </Bits>
                 <Bits bit="26">
-                    <BitsShortName>STATUS_RADIO_HEIGHT</BitsShortName>
+                    <BitsShortName>RADIO_HEIGHT_STATUS</BitsShortName>
                     <BitsName>Status Radio Height</BitsName>
                     <BitsValue val="0">Invalid</BitsValue>
                     <BitsValue val="1">Valid</BitsValue>
-                </Bits>				
+                </Bits>
                 <Bits from="25" to="14" encode="unsigned">
                     <BitsShortName>RADIO_HEIGHT</BitsShortName>
                     <BitsName>Radio Height</BitsName>
                     <BitsUnit scale="16">ft</BitsUnit>
                 </Bits>
                 <Bits from="13" to="9">
-                    <BitsShortName>RESERVED</BitsShortName>
+                    <BitsShortName>res1</BitsShortName>
                     <BitsName>Reserved</BitsName>
-                </Bits>				
+                </Bits>
                 <Bits from="8" to="1" encode="hex">
                     <BitsShortName>BDS</BitsShortName>
                     <BitsName>BDS register</BitsName>
                 </Bits>
             </Fixed>
         </DataItemFormat>
-    </DataItem>	
-	
-	
-	
-	
+    </DataItem>
+
     <DataItem id="50">
         <DataItemName>Track and turn report</DataItemName>
-        <DataItemDefinition>Track and turn report</DataItemDefinition>
+        <DataItemDefinition>Track and turn report (BDS 5,0)</DataItemDefinition>
         <DataItemFormat desc="Eight-octets fixed length data item.">
             <Fixed length="8">
                 <Bits bit="64">
@@ -370,7 +819,7 @@
                     <BitsShortName>TAS_STATUS</BitsShortName>
                     <BitsName>True Airspeed Status</BitsName>
                 </Bits>
-                <Bits from="18" to="9" encode="signed">
+                <Bits from="18" to="9" encode="unsigned">
                     <BitsShortName>TAS</BitsShortName>
                     <BitsName>True Airspeed</BitsName>
                     <BitsUnit scale="2">kt</BitsUnit>
@@ -383,9 +832,121 @@
         </DataItemFormat>
     </DataItem>
 
+    <DataItem id="51">
+        <DataItemName>Position report coarse</DataItemName>
+        <DataItemDefinition>Position report coarse (BDS 5,1)</DataItemDefinition>
+        <DataItemFormat desc="Eight-octets fixed length data item.">
+            <Fixed length="8">
+                <Bits bit="64">
+                    <BitsShortName>STATUS</BitsShortName>
+                    <BitsName>Status</BitsName>
+                    <BitsValue val="0">Invalid</BitsValue>
+                    <BitsValue val="1">Valid</BitsValue>
+                </Bits>
+                <Bits bit="63">
+                    <BitsShortName>LAT_SIGN</BitsShortName>
+                    <BitsName>Latitude Sign</BitsName>
+                    <BitsValue val="0">North</BitsValue>
+                    <BitsValue val="1">South</BitsValue>
+                </Bits>
+                <Bits from="62" to="44" encode="unsigned">
+                    <BitsShortName>LAT</BitsShortName>
+                    <BitsName>Latitude</BitsName>
+                    <BitsUnit scale="0.00034332275390625">deg</BitsUnit>
+                </Bits>
+                <Bits bit="43">
+                    <BitsShortName>LON_SIGN</BitsShortName>
+                    <BitsName>Longitude Sign</BitsName>
+                    <BitsValue val="0">East</BitsValue>
+                    <BitsValue val="1">West</BitsValue>
+                </Bits>
+                <Bits from="42" to="24" encode="unsigned">
+                    <BitsShortName>LON</BitsShortName>
+                    <BitsName>Longitude</BitsName>
+                    <BitsUnit scale="0.00034332275390625">deg</BitsUnit>
+                </Bits>
+                <Bits bit="23">
+                    <BitsShortName>ALT_SIGN</BitsShortName>
+                    <BitsName>Altitude Sign</BitsName>
+                    <BitsValue val="0">Positive</BitsValue>
+                    <BitsValue val="1">Negative</BitsValue>
+                </Bits>
+                <Bits from="22" to="9" encode="unsigned">
+                    <BitsShortName>ALT</BitsShortName>
+                    <BitsName>Pressure Altitude</BitsName>
+                    <BitsUnit scale="8">ft</BitsUnit>
+                </Bits>
+                <Bits from="8" to="1" encode="hex">
+                    <BitsShortName>BDS</BitsShortName>
+                    <BitsName>BDS register</BitsName>
+                </Bits>
+            </Fixed>
+        </DataItemFormat>
+    </DataItem>
+
+    <DataItem id="52">
+        <DataItemName>Position report fine</DataItemName>
+        <DataItemDefinition>Position report fine (BDS 5,2)</DataItemDefinition>
+        <DataItemFormat desc="Eight-octets fixed length data item.">
+            <Fixed length="8">
+                <Bits bit="64">
+                    <BitsShortName>STATUS</BitsShortName>
+                    <BitsName>Status</BitsName>
+                    <BitsValue val="0">Invalid</BitsValue>
+                    <BitsValue val="1">Valid</BitsValue>
+                </Bits>
+                <Bits from="63" to="60">
+                    <BitsShortName>FOM</BitsShortName>
+                    <BitsName>Figure of Merit and Source</BitsName>
+                    <BitsValue val="0">Loss of navigational capability</BitsValue>
+                    <BitsValue val="1">RNP 20, pressure altitude</BitsValue>
+                    <BitsValue val="2">RNP 5, pressure altitude</BitsValue>
+                    <BitsValue val="3">RNP 1, pressure altitude</BitsValue>
+                    <BitsValue val="4">Differential GNSS (10 m), pressure altitude</BitsValue>
+                    <BitsValue val="5">Differential GNSS (2.5 m), pressure altitude</BitsValue>
+                    <BitsValue val="6">Unassigned</BitsValue>
+                    <BitsValue val="7">Unassigned</BitsValue>
+                    <BitsValue val="8">Unassigned</BitsValue>
+                    <BitsValue val="9">Unassigned</BitsValue>
+                    <BitsValue val="10">Unassigned</BitsValue>
+                    <BitsValue val="11">RNP 1, GNSS height</BitsValue>
+                    <BitsValue val="12">Differential GNSS (10 m), height</BitsValue>
+                    <BitsValue val="13">Differential GNSS (2.5 m), height</BitsValue>
+                    <BitsValue val="14">Unassigned</BitsValue>
+                    <BitsValue val="15">Unassigned</BitsValue>
+                </Bits>
+                <Bits from="59" to="42" encode="signed">
+                    <BitsShortName>LAT_FINE</BitsShortName>
+                    <BitsName>Latitude Fine</BitsName>
+                    <BitsUnit scale="0.00000536441802978515625">deg</BitsUnit>
+                </Bits>
+                <Bits from="41" to="24" encode="signed">
+                    <BitsShortName>LON_FINE</BitsShortName>
+                    <BitsName>Longitude Fine</BitsName>
+                    <BitsUnit scale="0.00000536441802978515625">deg</BitsUnit>
+                </Bits>
+                <Bits bit="23">
+                    <BitsShortName>ALT_SIGN</BitsShortName>
+                    <BitsName>Altitude Sign</BitsName>
+                    <BitsValue val="0">Positive</BitsValue>
+                    <BitsValue val="1">Negative</BitsValue>
+                </Bits>
+                <Bits from="22" to="9" encode="unsigned">
+                    <BitsShortName>ALT</BitsShortName>
+                    <BitsName>Altitude</BitsName>
+                    <BitsUnit scale="8">ft</BitsUnit>
+                </Bits>
+                <Bits from="8" to="1" encode="hex">
+                    <BitsShortName>BDS</BitsShortName>
+                    <BitsName>BDS register</BitsName>
+                </Bits>
+            </Fixed>
+        </DataItemFormat>
+    </DataItem>
+
     <DataItem id="60">
-        <DataItemName>Heading and Speed Report</DataItemName>
-        <DataItemDefinition>Heading and Speed Report</DataItemDefinition>
+        <DataItemName>Heading and speed report</DataItemName>
+        <DataItemDefinition>Heading and speed report (BDS 6,0)</DataItemDefinition>
         <DataItemFormat desc="Eight-octets fixed length data item.">
             <Fixed length="8">
                 <Bits bit="64">
@@ -398,7 +959,7 @@
                     <BitsUnit scale="0.17578125">deg</BitsUnit>
                 </Bits>
                 <Bits bit="52">
-                    <BitsShortName>IAS_STAT</BitsShortName>
+                    <BitsShortName>IAS_STATUS</BitsShortName>
                     <BitsName>Indicated Airspeed Status</BitsName>
                 </Bits>
                 <Bits from="51" to="42">
@@ -432,6 +993,224 @@
                     <BitsShortName>IVV</BitsShortName>
                     <BitsName>Inertial Vertical Velocity</BitsName>
                     <BitsUnit scale="32">ft/min</BitsUnit>
+                </Bits>
+                <Bits from="8" to="1" encode="hex">
+                    <BitsShortName>BDS</BitsShortName>
+                    <BitsName>BDS register</BitsName>
+                </Bits>
+            </Fixed>
+        </DataItemFormat>
+    </DataItem>
+
+    <DataItem id="61">
+        <DataItemName>ADS-B aircraft status</DataItemName>
+        <DataItemDefinition>ADS-B aircraft status (BDS 6,1)</DataItemDefinition>
+        <DataItemFormat desc="Eight-octets fixed length data item.">
+            <Fixed length="8">
+                <Bits from="64" to="60" encode="unsigned">
+                    <BitsShortName>TC</BitsShortName>
+                    <BitsName>Type Code</BitsName>
+                </Bits>
+                <Bits from="59" to="57">
+                    <BitsShortName>SUBTYPE</BitsShortName>
+                    <BitsName>Subtype</BitsName>
+                    <BitsValue val="1">Emergency and priority status</BitsValue>
+                    <BitsValue val="2">ACAS RA broadcast</BitsValue>
+                </Bits>
+                <Bits from="56" to="9" encode="hex">
+                    <BitsShortName>STATUS_DATA</BitsShortName>
+                    <BitsName>Status Variant (Subtype 1: Emergency/Squawk; Subtype 2: ACAS RA broadcast)</BitsName>
+                </Bits>
+                <Bits from="8" to="1" encode="hex">
+                    <BitsShortName>BDS</BitsShortName>
+                    <BitsName>BDS register</BitsName>
+                </Bits>
+            </Fixed>
+        </DataItemFormat>
+    </DataItem>
+
+    <DataItem id="62">
+        <DataItemName>ADS-B target state and status</DataItemName>
+        <DataItemDefinition>ADS-B target state and status (BDS 6,2)</DataItemDefinition>
+        <DataItemFormat desc="Eight-octets fixed length data item.">
+            <Fixed length="8">
+                <Bits from="64" to="60" encode="unsigned">
+                    <BitsShortName>TC</BitsShortName>
+                    <BitsName>Type Code</BitsName>
+                </Bits>
+                <Bits from="59" to="58" encode="unsigned">
+                    <BitsShortName>SUBTYPE</BitsShortName>
+                    <BitsName>Subtype</BitsName>
+                </Bits>
+                <Bits bit="57">
+                    <BitsShortName>SIL_SUP</BitsShortName>
+                    <BitsName>SIL Supplement</BitsName>
+                    <BitsValue val="0">Not set</BitsValue>
+                    <BitsValue val="1">Set</BitsValue>
+                </Bits>
+                <Bits bit="56">
+                    <BitsShortName>SAL_SOURCE</BitsShortName>
+                    <BitsName>Selected Altitude Source</BitsName>
+                    <BitsValue val="0">MCP/FCU</BitsValue>
+                    <BitsValue val="1">FMS</BitsValue>
+                </Bits>
+                <Bits from="55" to="45" encode="unsigned">
+                    <BitsShortName>SAL</BitsShortName>
+                    <BitsName>Selected Altitude ((raw - 1) * 32 ft; 0 = N/A)</BitsName>
+                </Bits>
+                <Bits from="44" to="36" encode="unsigned">
+                    <BitsShortName>QNH</BitsShortName>
+                    <BitsName>Barometric Pressure Setting (800 + (raw - 1) * 0.8 mb; 0 = N/A)</BitsName>
+                </Bits>
+                <Bits bit="35">
+                    <BitsShortName>HDG_STATUS</BitsShortName>
+                    <BitsName>Selected Heading Status</BitsName>
+                    <BitsValue val="0">Not valid</BitsValue>
+                    <BitsValue val="1">Valid</BitsValue>
+                </Bits>
+                <Bits from="34" to="26" encode="unsigned">
+                    <BitsShortName>SEL_HDG</BitsShortName>
+                    <BitsName>Selected Heading</BitsName>
+                    <BitsUnit scale="0.703125">deg</BitsUnit>
+                </Bits>
+                <Bits from="25" to="22" encode="unsigned">
+                    <BitsShortName>NACP</BitsShortName>
+                    <BitsName>NACp</BitsName>
+                </Bits>
+                <Bits bit="21">
+                    <BitsShortName>NIC_BARO</BitsShortName>
+                    <BitsName>NIC Baro</BitsName>
+                    <BitsValue val="0">Not set</BitsValue>
+                    <BitsValue val="1">Set</BitsValue>
+                </Bits>
+                <Bits from="20" to="19" encode="unsigned">
+                    <BitsShortName>SIL</BitsShortName>
+                    <BitsName>SIL</BitsName>
+                </Bits>
+                <Bits bit="18">
+                    <BitsShortName>MODE_STATUS</BitsShortName>
+                    <BitsName>Mode Status</BitsName>
+                    <BitsValue val="0">Not valid</BitsValue>
+                    <BitsValue val="1">Valid</BitsValue>
+                </Bits>
+                <Bits bit="17">
+                    <BitsShortName>AUTOPILOT</BitsShortName>
+                    <BitsName>Autopilot Engaged (valid when MODE_STATUS=1)</BitsName>
+                    <BitsValue val="0">Not engaged</BitsValue>
+                    <BitsValue val="1">Engaged</BitsValue>
+                </Bits>
+                <Bits bit="16">
+                    <BitsShortName>VNAV</BitsShortName>
+                    <BitsName>VNAV Mode (valid when MODE_STATUS=1)</BitsName>
+                    <BitsValue val="0">Not active</BitsValue>
+                    <BitsValue val="1">Active</BitsValue>
+                </Bits>
+                <Bits bit="15">
+                    <BitsShortName>ALT_HOLD</BitsShortName>
+                    <BitsName>Altitude Hold Mode (valid when MODE_STATUS=1)</BitsName>
+                    <BitsValue val="0">Not active</BitsValue>
+                    <BitsValue val="1">Active</BitsValue>
+                </Bits>
+                <Bits bit="14">
+                    <BitsShortName>res1</BitsShortName>
+                    <BitsName>Reserved</BitsName>
+                </Bits>
+                <Bits bit="13">
+                    <BitsShortName>APP</BitsShortName>
+                    <BitsName>Approach Mode (valid when MODE_STATUS=1)</BitsName>
+                    <BitsValue val="0">Not active</BitsValue>
+                    <BitsValue val="1">Active</BitsValue>
+                </Bits>
+                <Bits bit="12">
+                    <BitsShortName>TCAS</BitsShortName>
+                    <BitsName>TCAS Operational</BitsName>
+                    <BitsValue val="0">Not operational</BitsValue>
+                    <BitsValue val="1">Operational</BitsValue>
+                </Bits>
+                <Bits bit="11">
+                    <BitsShortName>LNAV</BitsShortName>
+                    <BitsName>LNAV Mode (valid when MODE_STATUS=1)</BitsName>
+                    <BitsValue val="0">Not active</BitsValue>
+                    <BitsValue val="1">Active</BitsValue>
+                </Bits>
+                <Bits from="10" to="9" encode="unsigned">
+                    <BitsShortName>res2</BitsShortName>
+                    <BitsName>Reserved</BitsName>
+                </Bits>
+                <Bits from="8" to="1" encode="hex">
+                    <BitsShortName>BDS</BitsShortName>
+                    <BitsName>BDS register</BitsName>
+                </Bits>
+            </Fixed>
+        </DataItemFormat>
+    </DataItem>
+
+    <DataItem id="65">
+        <DataItemName>ADS-B aircraft operational status</DataItemName>
+        <DataItemDefinition>ADS-B aircraft operational status (BDS 6,5)</DataItemDefinition>
+        <DataItemFormat desc="Eight-octets fixed length data item.">
+            <Fixed length="8">
+                <Bits from="64" to="60" encode="unsigned">
+                    <BitsShortName>TC</BitsShortName>
+                    <BitsName>Type Code</BitsName>
+                </Bits>
+                <Bits from="59" to="57">
+                    <BitsShortName>SUBTYPE</BitsShortName>
+                    <BitsName>Subtype</BitsName>
+                    <BitsValue val="0">Airborne</BitsValue>
+                    <BitsValue val="1">Surface</BitsValue>
+                </Bits>
+                <Bits from="56" to="41" encode="hex">
+                    <BitsShortName>CC</BitsShortName>
+                    <BitsName>Capability Class Codes</BitsName>
+                </Bits>
+                <Bits from="40" to="25" encode="hex">
+                    <BitsShortName>OM</BitsShortName>
+                    <BitsName>Operational Mode Codes</BitsName>
+                </Bits>
+                <Bits from="24" to="22" encode="unsigned">
+                    <BitsShortName>VERSION</BitsShortName>
+                    <BitsName>ADS-B Version</BitsName>
+                </Bits>
+                <Bits bit="21">
+                    <BitsShortName>NIC_A</BitsShortName>
+                    <BitsName>NIC Supplement A</BitsName>
+                    <BitsValue val="0">Not set</BitsValue>
+                    <BitsValue val="1">Set</BitsValue>
+                </Bits>
+                <Bits from="20" to="17" encode="unsigned">
+                    <BitsShortName>NACP</BitsShortName>
+                    <BitsName>NACp</BitsName>
+                </Bits>
+                <Bits from="16" to="15" encode="unsigned">
+                    <BitsShortName>res1</BitsShortName>
+                    <BitsName>Reserved</BitsName>
+                </Bits>
+                <Bits from="14" to="13" encode="unsigned">
+                    <BitsShortName>SIL</BitsShortName>
+                    <BitsName>SIL</BitsName>
+                </Bits>
+                <Bits bit="12">
+                    <BitsShortName>NIC_BARO</BitsShortName>
+                    <BitsName>NIC Baro</BitsName>
+                    <BitsValue val="0">Not set</BitsValue>
+                    <BitsValue val="1">Set</BitsValue>
+                </Bits>
+                <Bits bit="11">
+                    <BitsShortName>HRD</BitsShortName>
+                    <BitsName>Heading Reference Direction</BitsName>
+                    <BitsValue val="0">True north</BitsValue>
+                    <BitsValue val="1">Magnetic north</BitsValue>
+                </Bits>
+                <Bits bit="10">
+                    <BitsShortName>SIL_SUP</BitsShortName>
+                    <BitsName>SIL Supplement</BitsName>
+                    <BitsValue val="0">Not set</BitsValue>
+                    <BitsValue val="1">Set</BitsValue>
+                </Bits>
+                <Bits bit="9">
+                    <BitsShortName>res2</BitsShortName>
+                    <BitsName>Reserved</BitsName>
                 </Bits>
                 <Bits from="8" to="1" encode="hex">
                     <BitsShortName>BDS</BitsShortName>
