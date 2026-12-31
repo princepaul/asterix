@@ -61,7 +61,7 @@
 		"BDS":"40"},{
 		"HDG_STATUS":1,
 		"HDG":-145.7226562,
-		"IAS_STAT":1,
+		"IAS_STATUS":1,
 		"IAS":303.0000000,
 		"MACH_STATUS":1,
 		"MACH":0.8280000,
@@ -321,7 +321,7 @@
 		"BDS":"40"},{
 		"HDG_STATUS":1,
 		"HDG":-135.7031250,
-		"IAS_STAT":1,
+		"IAS_STATUS":1,
 		"IAS":261.0000000,
 		"MACH_STATUS":1,
 		"MACH":0.4720000,
@@ -1119,7 +1119,24 @@
 	"I240":{
 		"TId":"RYR2WA  "},
 	"I250":[{
-		"VAL":"10010680ED0000",
+		"BDS_CODE":"10",
+		"CONT":0,
+		"res1":0,
+		"OVC":0,
+		"ACAS_OP":1,
+		"SUBNET":3,
+		"LVL5":0,
+		"MSS":1,
+		"ELM_UP":0,
+		"ELM_DOWN":0,
+		"AID_CAP":1,
+		"SQ_CAP":1,
+		"SI_CAP":1,
+		"GICB_CAP":0,
+		"HYB":1,
+		"RA":1,
+		"RTCA_VER":1,
+		"DTE":"0000",
 		"BDS":"10"},{
 		"MCP_ALT_STATUS":1,
 		"MCP_ALT":2304.0000000,

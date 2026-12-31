@@ -1438,7 +1438,7 @@
         <BDS>40</BDS>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>-45.0000000</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>251.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.7600000</MACH>
@@ -1616,7 +1616,7 @@
     <I250>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>-42.0117188</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>244.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.8040000</MACH>
@@ -1834,7 +1834,7 @@
         <BDS>40</BDS>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>-45.0000000</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>251.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.7600000</MACH>
@@ -2012,7 +2012,7 @@
     <I250>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>-42.0117188</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>244.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.8040000</MACH>
@@ -2234,7 +2234,7 @@
     <I250>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>-71.1914062</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>255.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.8400000</MACH>
@@ -2337,7 +2337,7 @@
     <I250>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>-71.1914062</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>255.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.8400000</MACH>
@@ -2845,7 +2845,7 @@
     <I250>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>124.6289062</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>260.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.7680000</MACH>
@@ -3572,7 +3572,7 @@
     <I250>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>124.6289062</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>260.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.7680000</MACH>

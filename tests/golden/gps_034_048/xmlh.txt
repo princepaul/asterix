@@ -59,7 +59,7 @@
         <BDS>40</BDS>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>-145.7226562</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>303.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.8280000</MACH>
@@ -319,7 +319,7 @@
         <BDS>40</BDS>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>-135.7031250</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>261.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.4720000</MACH>
@@ -1121,7 +1121,24 @@
         <TId>RYR2WA  </TId>
     </I240>
     <I250>
-        <VAL>10010680ED0000</VAL>
+        <BDS_CODE>10</BDS_CODE>
+        <CONT>0</CONT>
+        <res1>0</res1>
+        <OVC>0</OVC>
+        <ACAS_OP>1</ACAS_OP>
+        <SUBNET>3</SUBNET>
+        <LVL5>0</LVL5>
+        <MSS>1</MSS>
+        <ELM_UP>0</ELM_UP>
+        <ELM_DOWN>0</ELM_DOWN>
+        <AID_CAP>1</AID_CAP>
+        <SQ_CAP>1</SQ_CAP>
+        <SI_CAP>1</SI_CAP>
+        <GICB_CAP>0</GICB_CAP>
+        <HYB>1</HYB>
+        <RA>1</RA>
+        <RTCA_VER>1</RTCA_VER>
+        <DTE>0000</DTE>
         <BDS>10</BDS>
         <MCP_ALT_STATUS>1</MCP_ALT_STATUS>
         <MCP_ALT>2304.0000000</MCP_ALT>

@@ -495,7 +495,7 @@
         <BDS>40</BDS>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>-45.0000000</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>251.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.7600000</MACH>
@@ -673,7 +673,7 @@
     <I250>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>-42.0117188</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>244.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.8040000</MACH>
@@ -838,7 +838,7 @@
         <BDS>40</BDS>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>-45.0000000</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>251.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.7600000</MACH>
@@ -1016,7 +1016,7 @@
     <I250>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>-42.0117188</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>244.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.8040000</MACH>
@@ -1113,7 +1113,7 @@
     <I250>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>-71.1914062</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>255.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.8400000</MACH>
@@ -1216,7 +1216,7 @@
     <I250>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>-71.1914062</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>255.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.8400000</MACH>
@@ -1724,7 +1724,7 @@
     <I250>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>124.6289062</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>260.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.7680000</MACH>
@@ -2451,7 +2451,7 @@
     <I250>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>124.6289062</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>260.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.7680000</MACH>
@@ -3119,7 +3119,7 @@
         <BDS>40</BDS>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>110.9179688</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>272.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.7680000</MACH>
@@ -3236,7 +3236,7 @@
         <BDS>40</BDS>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>110.9179688</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>272.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.7680000</MACH>
@@ -4187,7 +4187,7 @@
     <I250>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>176.3085938</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>250.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.7720000</MACH>
@@ -4290,7 +4290,7 @@
     <I250>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>176.3085938</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>250.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.7720000</MACH>
@@ -4834,7 +4834,7 @@
     <I250>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>132.7148438</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>252.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.6200000</MACH>
@@ -5051,7 +5051,7 @@
     <I250>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>132.7148438</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>252.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.6200000</MACH>
@@ -5294,7 +5294,7 @@
         <BDS>50</BDS>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>-113.7304688</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>250.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.7880000</MACH>
@@ -5407,7 +5407,7 @@
         <BDS>50</BDS>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>-113.7304688</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>250.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.7880000</MACH>
@@ -5664,7 +5664,7 @@
         <BDS>50</BDS>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>-52.9101562</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>284.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.7360000</MACH>
@@ -5777,7 +5777,7 @@
         <BDS>50</BDS>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>-52.9101562</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>284.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.7360000</MACH>
@@ -5859,7 +5859,7 @@
     <I250>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>144.8437500</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>248.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.7360000</MACH>
@@ -5962,7 +5962,7 @@
     <I250>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>144.8437500</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>248.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.7360000</MACH>
@@ -6249,7 +6249,7 @@
     <I250>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>-74.5312500</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>248.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.7840000</MACH>
@@ -6352,7 +6352,7 @@
     <I250>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>-74.5312500</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>248.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.7840000</MACH>
@@ -6605,7 +6605,7 @@
     <I250>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>-61.6992188</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>256.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.8080000</MACH>
@@ -6708,7 +6708,7 @@
     <I250>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>-61.6992188</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>256.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.8080000</MACH>
@@ -6811,7 +6811,7 @@
     <I250>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>-34.8046875</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>256.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.7920000</MACH>
@@ -6914,7 +6914,7 @@
     <I250>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>-34.8046875</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>256.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.7920000</MACH>
@@ -7570,7 +7570,7 @@
     <I250>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>142.5585938</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>243.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.7680000</MACH>
@@ -7672,7 +7672,7 @@
     <I250>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>142.5585938</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>243.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.7680000</MACH>
@@ -7769,7 +7769,7 @@
     <I250>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>-49.2187500</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>249.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.7880000</MACH>
@@ -7872,7 +7872,7 @@
     <I250>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>-49.2187500</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>249.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.7880000</MACH>
@@ -8335,7 +8335,7 @@
     <I250>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>-67.1484375</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>251.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.7920000</MACH>
@@ -8438,7 +8438,7 @@
     <I250>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>-67.1484375</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>251.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.7920000</MACH>
@@ -9071,7 +9071,7 @@
         <BDS>40</BDS>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>-135.7031250</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>261.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.7680000</MACH>
@@ -9702,7 +9702,7 @@
         <BDS>40</BDS>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>-135.7031250</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>261.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.7680000</MACH>
@@ -11209,7 +11209,7 @@
     <I250>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>161.3671875</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>251.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.7760000</MACH>
@@ -11312,7 +11312,7 @@
     <I250>
         <HDG_STATUS>1</HDG_STATUS>
         <HDG>161.3671875</HDG>
-        <IAS_STAT>1</IAS_STAT>
+        <IAS_STATUS>1</IAS_STATUS>
         <IAS>251.0000000</IAS>
         <MACH_STATUS>1</MACH_STATUS>
         <MACH>0.7760000</MACH>

@@ -445,6 +445,84 @@ CAT010:I220:TAddr                                            24-bits Target Addr
 CAT010:I245:STI                                              
 CAT010:I245:spare                                            Spare bits set to zero
 CAT010:I245:TId                                              Characters 1-8 (coded on 6 bits each) defining target identification
+CAT010:I250:BDS5:TC                                          Type Code
+CAT010:I250:BDS5:SS                                          Surveillance Status
+CAT010:I250:BDS5:NIC_B_SAF                                   NIC Supplement-B / Single Antenna Flag
+CAT010:I250:BDS5:AC                                          Altitude Code (baro altcode TC 9-18 / GNSS meters TC 20-22)
+CAT010:I250:BDS5:T                                           Time Sync Bit
+CAT010:I250:BDS5:F                                           CPR Format
+CAT010:I250:BDS5:CPR_LAT                                     CPR Latitude
+CAT010:I250:BDS5:CPR_LON                                     CPR Longitude
+CAT010:I250:BDS5:BDS                                         BDS register
+CAT010:I250:BDS6:TC                                          Type Code
+CAT010:I250:BDS6:MOV                                         Movement
+CAT010:I250:BDS6:TRACK_STATUS                                Track Status
+CAT010:I250:BDS6:TRACK                                       Track (valid when TRACK_STATUS=1)
+CAT010:I250:BDS6:T                                           Time Sync Bit
+CAT010:I250:BDS6:F                                           CPR Format
+CAT010:I250:BDS6:CPR_LAT                                     CPR Latitude
+CAT010:I250:BDS6:CPR_LON                                     CPR Longitude
+CAT010:I250:BDS6:BDS                                         BDS register
+CAT010:I250:BDS8:TC                                          Type Code
+CAT010:I250:BDS8:CAT                                         Aircraft Category
+CAT010:I250:BDS8:CS                                          Callsign
+CAT010:I250:BDS8:BDS                                         BDS register
+CAT010:I250:BDS9:TC                                          Type Code
+CAT010:I250:BDS9:SUBTYPE                                     Subtype
+CAT010:I250:BDS9:ICF                                         Intent Change Flag
+CAT010:I250:BDS9:IFR                                         IFR Capability Flag
+CAT010:I250:BDS9:NACV                                        NAC for Velocity
+CAT010:I250:BDS9:VEL_DATA                                    Velocity Variant (Subtypes 1-2: E-W/N-S velocity; Subtypes 3-4: Heading/Airspeed)
+CAT010:I250:BDS9:VR_SOURCE                                   Vertical Rate Source
+CAT010:I250:BDS9:VR_SIGN                                     Vertical Rate Sign
+CAT010:I250:BDS9:VR_MAG                                      Vertical Rate Magnitude ((raw - 1) * 64 ft/min)
+CAT010:I250:BDS9:res1                                        Reserved
+CAT010:I250:BDS9:DIFF_SIGN                                   GNSS-Baro Difference Sign
+CAT010:I250:BDS9:DIFF_MAG                                    GNSS-Baro Difference Magnitude ((raw - 1) * 25 ft)
+CAT010:I250:BDS9:BDS                                         BDS register
+CAT010:I250:BDS10:BDS_CODE                                   BDS Code
+CAT010:I250:BDS10:CONT                                       Continuation Flag
+CAT010:I250:BDS10:res1                                       Reserved
+CAT010:I250:BDS10:OVC                                        Overlay Command Capability
+CAT010:I250:BDS10:ACAS_OP                                    ACAS Operational
+CAT010:I250:BDS10:SUBNET                                     Mode S Subnetwork Version
+CAT010:I250:BDS10:LVL5                                       Transponder Level 5
+CAT010:I250:BDS10:MSS                                        Mode S Specific Services
+CAT010:I250:BDS10:ELM_UP                                     Uplink ELM Throughput
+CAT010:I250:BDS10:ELM_DOWN                                   Downlink ELM Throughput
+CAT010:I250:BDS10:AID_CAP                                    Aircraft Identification Capability
+CAT010:I250:BDS10:SQ_CAP                                     Squitter Capability
+CAT010:I250:BDS10:SI_CAP                                     Surveillance Identifier Code Capability
+CAT010:I250:BDS10:GICB_CAP                                   Common Usage GICB Capability
+CAT010:I250:BDS10:HYB                                        ACAS Hybrid Surveillance
+CAT010:I250:BDS10:RA                                         ACAS Resolution Advisory
+CAT010:I250:BDS10:RTCA_VER                                   ACAS RTCA Version
+CAT010:I250:BDS10:DTE                                        DTE Status
+CAT010:I250:BDS10:BDS                                        BDS register
+CAT010:I250:BDS17:CAP_MAP                                    Capability Map
+CAT010:I250:BDS17:res1                                       Reserved
+CAT010:I250:BDS17:BDS                                        BDS register
+CAT010:I250:BDS20:BDS_CODE                                   BDS Code
+CAT010:I250:BDS20:AIS                                        Aircraft Identification
+CAT010:I250:BDS20:BDS                                        BDS register
+CAT010:I250:BDS30:BDS_CODE                                   BDS Code
+CAT010:I250:BDS30:ARA0                                       RA Active
+CAT010:I250:BDS30:ARA1                                       Corrective RA
+CAT010:I250:BDS30:ARA2                                       Downward Sense
+CAT010:I250:BDS30:ARA3                                       Increased Rate
+CAT010:I250:BDS30:ARA4                                       Sense Reversal
+CAT010:I250:BDS30:ARA5                                       Altitude Crossing
+CAT010:I250:BDS30:ARA6                                       Positive RA
+CAT010:I250:BDS30:res1                                       Reserved
+CAT010:I250:BDS30:RAC0                                       No Below
+CAT010:I250:BDS30:RAC1                                       No Above
+CAT010:I250:BDS30:RAC2                                       No Left
+CAT010:I250:BDS30:RAC3                                       No Right
+CAT010:I250:BDS30:RA_TERM                                    RA Terminated
+CAT010:I250:BDS30:MULTI_THREAT                               Multiple Threat Encounter
+CAT010:I250:BDS30:TTI                                        Threat Type Indicator
+CAT010:I250:BDS30:TID                                        Threat Identity Data (TTI=1: ICAO address; TTI=2: Alt/Range/Bearing)
+CAT010:I250:BDS30:BDS                                        BDS register
 CAT010:I250:BDS40:MCP_ALT_STATUS                             MCP Altitude Status
 CAT010:I250:BDS40:MCP_ALT                                    MCP/FCU Selected Altitude
 CAT010:I250:BDS40:FMS_ALT_STATUS                             FMS Altitude Status
@@ -460,36 +538,35 @@ CAT010:I250:BDS40:res2                                       Reserved 2
 CAT010:I250:BDS40:TARGET_ALT_STATUS                          Status of Target ALT source bits
 CAT010:I250:BDS40:TARGET_ALT_SOURCE                          Target ALT source
 CAT010:I250:BDS40:BDS                                        BDS register
-CAT010:I250:BDS44:FOM_SOURCE                                 Figure of Merit
-CAT010:I250:BDS44:STATUS_WIND                                Status Wind speed and Direction
+CAT010:I250:BDS44:FOM                                        Figure of Merit
+CAT010:I250:BDS44:WIND_STATUS                                Status Wind speed and Direction
 CAT010:I250:BDS44:WIND_SPEED                                 Wind speed
 CAT010:I250:BDS44:WIND_DIRECTION                             Wind direction (True)
-CAT010:I250:BDS44:STATUS_STATIC_AIR_TEMPERATURE              Status Static Air Temperature
 CAT010:I250:BDS44:STATIC_AIR_TEMPERATURE                     Static Air Temperature
-CAT010:I250:BDS44:STATUS_AVERAGE_STATIC_PRESSURE             Status Average Static Pressure
-CAT010:I250:BDS44:AVERAGE_STATIC_PRESSURE                    Status Average Static Pressure
-CAT010:I250:BDS44:STATUS_TURBULENCE                          Status Turbulence
+CAT010:I250:BDS44:AVERAGE_STATIC_PRESSURE_STATUS             Status Average Static Pressure
+CAT010:I250:BDS44:AVERAGE_STATIC_PRESSURE                    Average Static Pressure
+CAT010:I250:BDS44:TURBULENCE_STATUS                          Status Turbulence
 CAT010:I250:BDS44:TURBULENCE                                 Turbulence
-CAT010:I250:BDS44:STATUS_HUMIDITY                            Status Humidity
+CAT010:I250:BDS44:HUMIDITY_STATUS                            Status Humidity
 CAT010:I250:BDS44:HUMIDITY                                   Humidity
 CAT010:I250:BDS44:BDS                                        BDS register
-CAT010:I250:BDS45:STATUS_TURBULENCE                          Status Turbulence
+CAT010:I250:BDS45:TURBULENCE_STATUS                          Status Turbulence
 CAT010:I250:BDS45:TURBULENCE                                 Turbulence
-CAT010:I250:BDS45:STATUS_WIND_SHEAR                          Status Wind Shear
+CAT010:I250:BDS45:WIND_SHEAR_STATUS                          Status Wind Shear
 CAT010:I250:BDS45:WIND_SHEAR                                 Wind Shear
-CAT010:I250:BDS45:STATUS_MICROBURST                          Status Microburst
+CAT010:I250:BDS45:MICROBURST_STATUS                          Status Microburst
 CAT010:I250:BDS45:MICROBURST                                 Microburst
-CAT010:I250:BDS45:STATUS_ICING                               Status Icing
+CAT010:I250:BDS45:ICING_STATUS                               Status Icing
 CAT010:I250:BDS45:ICING                                      Icing
-CAT010:I250:BDS45:STATUS_WAKE_VORTEX                         Status Wake Vortex
+CAT010:I250:BDS45:WAKE_VORTEX_STATUS                         Status Wake Vortex
 CAT010:I250:BDS45:WAKE_VORTEX                                Wake Vortex
-CAT010:I250:BDS45:STATUS_STATIC_AIR_TEMPERATURE              Status Static Air Temperature
+CAT010:I250:BDS45:STATIC_AIR_TEMPERATURE_STATUS              Status Static Air Temperature
 CAT010:I250:BDS45:STATIC_AIR_TEMPERATURE                     Static Air Temperature
-CAT010:I250:BDS45:STATUS_AVERAGE_STATIC_PRESSURE             Status Average Static Pressure
+CAT010:I250:BDS45:AVERAGE_STATIC_PRESSURE_STATUS             Status Average Static Pressure
 CAT010:I250:BDS45:AVERAGE_STATIC_PRESSURE                    Status Average Static Pressure
-CAT010:I250:BDS45:STATUS_RADIO_HEIGHT                        Status Radio Height
+CAT010:I250:BDS45:RADIO_HEIGHT_STATUS                        Status Radio Height
 CAT010:I250:BDS45:RADIO_HEIGHT                               Radio Height
-CAT010:I250:BDS45:RESERVED                                   Reserved
+CAT010:I250:BDS45:res1                                       Reserved
 CAT010:I250:BDS45:BDS                                        BDS register
 CAT010:I250:BDS50:RA_STATUS                                  Roll Angle Status
 CAT010:I250:BDS50:RA                                         Roll Angle
@@ -502,9 +579,24 @@ CAT010:I250:BDS50:TAR                                        Track Angle Rate
 CAT010:I250:BDS50:TAS_STATUS                                 True Airspeed Status
 CAT010:I250:BDS50:TAS                                        True Airspeed
 CAT010:I250:BDS50:BDS                                        BDS register
+CAT010:I250:BDS51:STATUS                                     Status
+CAT010:I250:BDS51:LAT_SIGN                                   Latitude Sign
+CAT010:I250:BDS51:LAT                                        Latitude
+CAT010:I250:BDS51:LON_SIGN                                   Longitude Sign
+CAT010:I250:BDS51:LON                                        Longitude
+CAT010:I250:BDS51:ALT_SIGN                                   Altitude Sign
+CAT010:I250:BDS51:ALT                                        Pressure Altitude
+CAT010:I250:BDS51:BDS                                        BDS register
+CAT010:I250:BDS52:STATUS                                     Status
+CAT010:I250:BDS52:FOM                                        Figure of Merit and Source
+CAT010:I250:BDS52:LAT_FINE                                   Latitude Fine
+CAT010:I250:BDS52:LON_FINE                                   Longitude Fine
+CAT010:I250:BDS52:ALT_SIGN                                   Altitude Sign
+CAT010:I250:BDS52:ALT                                        Altitude
+CAT010:I250:BDS52:BDS                                        BDS register
 CAT010:I250:BDS60:HDG_STATUS                                 Heading Status
 CAT010:I250:BDS60:HDG                                        Magnetic Heading
-CAT010:I250:BDS60:IAS_STAT                                   Indicated Airspeed Status
+CAT010:I250:BDS60:IAS_STATUS                                 Indicated Airspeed Status
 CAT010:I250:BDS60:IAS                                        Indicated Airspeed
 CAT010:I250:BDS60:MACH_STATUS                                Mach Speed Status
 CAT010:I250:BDS60:MACH                                       Mach Speed
@@ -513,6 +605,45 @@ CAT010:I250:BDS60:BAR                                        Barometric Altitude
 CAT010:I250:BDS60:IVV_STATUS                                 Inertial Vertical Velocity Status
 CAT010:I250:BDS60:IVV                                        Inertial Vertical Velocity
 CAT010:I250:BDS60:BDS                                        BDS register
+CAT010:I250:BDS61:TC                                         Type Code
+CAT010:I250:BDS61:SUBTYPE                                    Subtype
+CAT010:I250:BDS61:STATUS_DATA                                Status Variant (Subtype 1: Emergency/Squawk; Subtype 2: ACAS RA broadcast)
+CAT010:I250:BDS61:BDS                                        BDS register
+CAT010:I250:BDS62:TC                                         Type Code
+CAT010:I250:BDS62:SUBTYPE                                    Subtype
+CAT010:I250:BDS62:SIL_SUP                                    SIL Supplement
+CAT010:I250:BDS62:SAL_SOURCE                                 Selected Altitude Source
+CAT010:I250:BDS62:SAL                                        Selected Altitude ((raw - 1) * 32 ft; 0 = N/A)
+CAT010:I250:BDS62:QNH                                        Barometric Pressure Setting (800 + (raw - 1) * 0.8 mb; 0 = N/A)
+CAT010:I250:BDS62:HDG_STATUS                                 Selected Heading Status
+CAT010:I250:BDS62:SEL_HDG                                    Selected Heading
+CAT010:I250:BDS62:NACP                                       NACp
+CAT010:I250:BDS62:NIC_BARO                                   NIC Baro
+CAT010:I250:BDS62:SIL                                        SIL
+CAT010:I250:BDS62:MODE_STATUS                                Mode Status
+CAT010:I250:BDS62:AUTOPILOT                                  Autopilot Engaged (valid when MODE_STATUS=1)
+CAT010:I250:BDS62:VNAV                                       VNAV Mode (valid when MODE_STATUS=1)
+CAT010:I250:BDS62:ALT_HOLD                                   Altitude Hold Mode (valid when MODE_STATUS=1)
+CAT010:I250:BDS62:res1                                       Reserved
+CAT010:I250:BDS62:APP                                        Approach Mode (valid when MODE_STATUS=1)
+CAT010:I250:BDS62:TCAS                                       TCAS Operational
+CAT010:I250:BDS62:LNAV                                       LNAV Mode (valid when MODE_STATUS=1)
+CAT010:I250:BDS62:res2                                       Reserved
+CAT010:I250:BDS62:BDS                                        BDS register
+CAT010:I250:BDS65:TC                                         Type Code
+CAT010:I250:BDS65:SUBTYPE                                    Subtype
+CAT010:I250:BDS65:CC                                         Capability Class Codes
+CAT010:I250:BDS65:OM                                         Operational Mode Codes
+CAT010:I250:BDS65:VERSION                                    ADS-B Version
+CAT010:I250:BDS65:NIC_A                                      NIC Supplement A
+CAT010:I250:BDS65:NACP                                       NACp
+CAT010:I250:BDS65:res1                                       Reserved
+CAT010:I250:BDS65:SIL                                        SIL
+CAT010:I250:BDS65:NIC_BARO                                   NIC Baro
+CAT010:I250:BDS65:HRD                                        Heading Reference Direction
+CAT010:I250:BDS65:SIL_SUP                                    SIL Supplement
+CAT010:I250:BDS65:res2                                       Reserved
+CAT010:I250:BDS65:BDS                                        BDS register
 CAT010:I250:BDS0:VAL                                         BDS value
 CAT010:I250:BDS0:BDS                                         BDS register
 CAT010:I270:Length                                           Length
@@ -611,6 +742,84 @@ CAT011:I290:MUL                                              Age of the last mul
 CAT011:I300:VFI                                              Vehicle Fleet Identification
 CAT011:I310:TRB                                              In trouble
 CAT011:I310:MSG                                              Message
+CAT011:I380:BDS5:TC                                          Type Code
+CAT011:I380:BDS5:SS                                          Surveillance Status
+CAT011:I380:BDS5:NIC_B_SAF                                   NIC Supplement-B / Single Antenna Flag
+CAT011:I380:BDS5:AC                                          Altitude Code (baro altcode TC 9-18 / GNSS meters TC 20-22)
+CAT011:I380:BDS5:T                                           Time Sync Bit
+CAT011:I380:BDS5:F                                           CPR Format
+CAT011:I380:BDS5:CPR_LAT                                     CPR Latitude
+CAT011:I380:BDS5:CPR_LON                                     CPR Longitude
+CAT011:I380:BDS5:BDS                                         BDS register
+CAT011:I380:BDS6:TC                                          Type Code
+CAT011:I380:BDS6:MOV                                         Movement
+CAT011:I380:BDS6:TRACK_STATUS                                Track Status
+CAT011:I380:BDS6:TRACK                                       Track (valid when TRACK_STATUS=1)
+CAT011:I380:BDS6:T                                           Time Sync Bit
+CAT011:I380:BDS6:F                                           CPR Format
+CAT011:I380:BDS6:CPR_LAT                                     CPR Latitude
+CAT011:I380:BDS6:CPR_LON                                     CPR Longitude
+CAT011:I380:BDS6:BDS                                         BDS register
+CAT011:I380:BDS8:TC                                          Type Code
+CAT011:I380:BDS8:CAT                                         Aircraft Category
+CAT011:I380:BDS8:CS                                          Callsign
+CAT011:I380:BDS8:BDS                                         BDS register
+CAT011:I380:BDS9:TC                                          Type Code
+CAT011:I380:BDS9:SUBTYPE                                     Subtype
+CAT011:I380:BDS9:ICF                                         Intent Change Flag
+CAT011:I380:BDS9:IFR                                         IFR Capability Flag
+CAT011:I380:BDS9:NACV                                        NAC for Velocity
+CAT011:I380:BDS9:VEL_DATA                                    Velocity Variant (Subtypes 1-2: E-W/N-S velocity; Subtypes 3-4: Heading/Airspeed)
+CAT011:I380:BDS9:VR_SOURCE                                   Vertical Rate Source
+CAT011:I380:BDS9:VR_SIGN                                     Vertical Rate Sign
+CAT011:I380:BDS9:VR_MAG                                      Vertical Rate Magnitude ((raw - 1) * 64 ft/min)
+CAT011:I380:BDS9:res1                                        Reserved
+CAT011:I380:BDS9:DIFF_SIGN                                   GNSS-Baro Difference Sign
+CAT011:I380:BDS9:DIFF_MAG                                    GNSS-Baro Difference Magnitude ((raw - 1) * 25 ft)
+CAT011:I380:BDS9:BDS                                         BDS register
+CAT011:I380:BDS10:BDS_CODE                                   BDS Code
+CAT011:I380:BDS10:CONT                                       Continuation Flag
+CAT011:I380:BDS10:res1                                       Reserved
+CAT011:I380:BDS10:OVC                                        Overlay Command Capability
+CAT011:I380:BDS10:ACAS_OP                                    ACAS Operational
+CAT011:I380:BDS10:SUBNET                                     Mode S Subnetwork Version
+CAT011:I380:BDS10:LVL5                                       Transponder Level 5
+CAT011:I380:BDS10:MSS                                        Mode S Specific Services
+CAT011:I380:BDS10:ELM_UP                                     Uplink ELM Throughput
+CAT011:I380:BDS10:ELM_DOWN                                   Downlink ELM Throughput
+CAT011:I380:BDS10:AID_CAP                                    Aircraft Identification Capability
+CAT011:I380:BDS10:SQ_CAP                                     Squitter Capability
+CAT011:I380:BDS10:SI_CAP                                     Surveillance Identifier Code Capability
+CAT011:I380:BDS10:GICB_CAP                                   Common Usage GICB Capability
+CAT011:I380:BDS10:HYB                                        ACAS Hybrid Surveillance
+CAT011:I380:BDS10:RA                                         ACAS Resolution Advisory
+CAT011:I380:BDS10:RTCA_VER                                   ACAS RTCA Version
+CAT011:I380:BDS10:DTE                                        DTE Status
+CAT011:I380:BDS10:BDS                                        BDS register
+CAT011:I380:BDS17:CAP_MAP                                    Capability Map
+CAT011:I380:BDS17:res1                                       Reserved
+CAT011:I380:BDS17:BDS                                        BDS register
+CAT011:I380:BDS20:BDS_CODE                                   BDS Code
+CAT011:I380:BDS20:AIS                                        Aircraft Identification
+CAT011:I380:BDS20:BDS                                        BDS register
+CAT011:I380:BDS30:BDS_CODE                                   BDS Code
+CAT011:I380:BDS30:ARA0                                       RA Active
+CAT011:I380:BDS30:ARA1                                       Corrective RA
+CAT011:I380:BDS30:ARA2                                       Downward Sense
+CAT011:I380:BDS30:ARA3                                       Increased Rate
+CAT011:I380:BDS30:ARA4                                       Sense Reversal
+CAT011:I380:BDS30:ARA5                                       Altitude Crossing
+CAT011:I380:BDS30:ARA6                                       Positive RA
+CAT011:I380:BDS30:res1                                       Reserved
+CAT011:I380:BDS30:RAC0                                       No Below
+CAT011:I380:BDS30:RAC1                                       No Above
+CAT011:I380:BDS30:RAC2                                       No Left
+CAT011:I380:BDS30:RAC3                                       No Right
+CAT011:I380:BDS30:RA_TERM                                    RA Terminated
+CAT011:I380:BDS30:MULTI_THREAT                               Multiple Threat Encounter
+CAT011:I380:BDS30:TTI                                        Threat Type Indicator
+CAT011:I380:BDS30:TID                                        Threat Identity Data (TTI=1: ICAO address; TTI=2: Alt/Range/Bearing)
+CAT011:I380:BDS30:BDS                                        BDS register
 CAT011:I380:BDS40:MCP_ALT_STATUS                             MCP Altitude Status
 CAT011:I380:BDS40:MCP_ALT                                    MCP/FCU Selected Altitude
 CAT011:I380:BDS40:FMS_ALT_STATUS                             FMS Altitude Status
@@ -626,36 +835,35 @@ CAT011:I380:BDS40:res2                                       Reserved 2
 CAT011:I380:BDS40:TARGET_ALT_STATUS                          Status of Target ALT source bits
 CAT011:I380:BDS40:TARGET_ALT_SOURCE                          Target ALT source
 CAT011:I380:BDS40:BDS                                        BDS register
-CAT011:I380:BDS44:FOM_SOURCE                                 Figure of Merit
-CAT011:I380:BDS44:STATUS_WIND                                Status Wind speed and Direction
+CAT011:I380:BDS44:FOM                                        Figure of Merit
+CAT011:I380:BDS44:WIND_STATUS                                Status Wind speed and Direction
 CAT011:I380:BDS44:WIND_SPEED                                 Wind speed
 CAT011:I380:BDS44:WIND_DIRECTION                             Wind direction (True)
-CAT011:I380:BDS44:STATUS_STATIC_AIR_TEMPERATURE              Status Static Air Temperature
 CAT011:I380:BDS44:STATIC_AIR_TEMPERATURE                     Static Air Temperature
-CAT011:I380:BDS44:STATUS_AVERAGE_STATIC_PRESSURE             Status Average Static Pressure
-CAT011:I380:BDS44:AVERAGE_STATIC_PRESSURE                    Status Average Static Pressure
-CAT011:I380:BDS44:STATUS_TURBULENCE                          Status Turbulence
+CAT011:I380:BDS44:AVERAGE_STATIC_PRESSURE_STATUS             Status Average Static Pressure
+CAT011:I380:BDS44:AVERAGE_STATIC_PRESSURE                    Average Static Pressure
+CAT011:I380:BDS44:TURBULENCE_STATUS                          Status Turbulence
 CAT011:I380:BDS44:TURBULENCE                                 Turbulence
-CAT011:I380:BDS44:STATUS_HUMIDITY                            Status Humidity
+CAT011:I380:BDS44:HUMIDITY_STATUS                            Status Humidity
 CAT011:I380:BDS44:HUMIDITY                                   Humidity
 CAT011:I380:BDS44:BDS                                        BDS register
-CAT011:I380:BDS45:STATUS_TURBULENCE                          Status Turbulence
+CAT011:I380:BDS45:TURBULENCE_STATUS                          Status Turbulence
 CAT011:I380:BDS45:TURBULENCE                                 Turbulence
-CAT011:I380:BDS45:STATUS_WIND_SHEAR                          Status Wind Shear
+CAT011:I380:BDS45:WIND_SHEAR_STATUS                          Status Wind Shear
 CAT011:I380:BDS45:WIND_SHEAR                                 Wind Shear
-CAT011:I380:BDS45:STATUS_MICROBURST                          Status Microburst
+CAT011:I380:BDS45:MICROBURST_STATUS                          Status Microburst
 CAT011:I380:BDS45:MICROBURST                                 Microburst
-CAT011:I380:BDS45:STATUS_ICING                               Status Icing
+CAT011:I380:BDS45:ICING_STATUS                               Status Icing
 CAT011:I380:BDS45:ICING                                      Icing
-CAT011:I380:BDS45:STATUS_WAKE_VORTEX                         Status Wake Vortex
+CAT011:I380:BDS45:WAKE_VORTEX_STATUS                         Status Wake Vortex
 CAT011:I380:BDS45:WAKE_VORTEX                                Wake Vortex
-CAT011:I380:BDS45:STATUS_STATIC_AIR_TEMPERATURE              Status Static Air Temperature
+CAT011:I380:BDS45:STATIC_AIR_TEMPERATURE_STATUS              Status Static Air Temperature
 CAT011:I380:BDS45:STATIC_AIR_TEMPERATURE                     Static Air Temperature
-CAT011:I380:BDS45:STATUS_AVERAGE_STATIC_PRESSURE             Status Average Static Pressure
+CAT011:I380:BDS45:AVERAGE_STATIC_PRESSURE_STATUS             Status Average Static Pressure
 CAT011:I380:BDS45:AVERAGE_STATIC_PRESSURE                    Status Average Static Pressure
-CAT011:I380:BDS45:STATUS_RADIO_HEIGHT                        Status Radio Height
+CAT011:I380:BDS45:RADIO_HEIGHT_STATUS                        Status Radio Height
 CAT011:I380:BDS45:RADIO_HEIGHT                               Radio Height
-CAT011:I380:BDS45:RESERVED                                   Reserved
+CAT011:I380:BDS45:res1                                       Reserved
 CAT011:I380:BDS45:BDS                                        BDS register
 CAT011:I380:BDS50:RA_STATUS                                  Roll Angle Status
 CAT011:I380:BDS50:RA                                         Roll Angle
@@ -668,9 +876,24 @@ CAT011:I380:BDS50:TAR                                        Track Angle Rate
 CAT011:I380:BDS50:TAS_STATUS                                 True Airspeed Status
 CAT011:I380:BDS50:TAS                                        True Airspeed
 CAT011:I380:BDS50:BDS                                        BDS register
+CAT011:I380:BDS51:STATUS                                     Status
+CAT011:I380:BDS51:LAT_SIGN                                   Latitude Sign
+CAT011:I380:BDS51:LAT                                        Latitude
+CAT011:I380:BDS51:LON_SIGN                                   Longitude Sign
+CAT011:I380:BDS51:LON                                        Longitude
+CAT011:I380:BDS51:ALT_SIGN                                   Altitude Sign
+CAT011:I380:BDS51:ALT                                        Pressure Altitude
+CAT011:I380:BDS51:BDS                                        BDS register
+CAT011:I380:BDS52:STATUS                                     Status
+CAT011:I380:BDS52:FOM                                        Figure of Merit and Source
+CAT011:I380:BDS52:LAT_FINE                                   Latitude Fine
+CAT011:I380:BDS52:LON_FINE                                   Longitude Fine
+CAT011:I380:BDS52:ALT_SIGN                                   Altitude Sign
+CAT011:I380:BDS52:ALT                                        Altitude
+CAT011:I380:BDS52:BDS                                        BDS register
 CAT011:I380:BDS60:HDG_STATUS                                 Heading Status
 CAT011:I380:BDS60:HDG                                        Magnetic Heading
-CAT011:I380:BDS60:IAS_STAT                                   Indicated Airspeed Status
+CAT011:I380:BDS60:IAS_STATUS                                 Indicated Airspeed Status
 CAT011:I380:BDS60:IAS                                        Indicated Airspeed
 CAT011:I380:BDS60:MACH_STATUS                                Mach Speed Status
 CAT011:I380:BDS60:MACH                                       Mach Speed
@@ -679,6 +902,45 @@ CAT011:I380:BDS60:BAR                                        Barometric Altitude
 CAT011:I380:BDS60:IVV_STATUS                                 Inertial Vertical Velocity Status
 CAT011:I380:BDS60:IVV                                        Inertial Vertical Velocity
 CAT011:I380:BDS60:BDS                                        BDS register
+CAT011:I380:BDS61:TC                                         Type Code
+CAT011:I380:BDS61:SUBTYPE                                    Subtype
+CAT011:I380:BDS61:STATUS_DATA                                Status Variant (Subtype 1: Emergency/Squawk; Subtype 2: ACAS RA broadcast)
+CAT011:I380:BDS61:BDS                                        BDS register
+CAT011:I380:BDS62:TC                                         Type Code
+CAT011:I380:BDS62:SUBTYPE                                    Subtype
+CAT011:I380:BDS62:SIL_SUP                                    SIL Supplement
+CAT011:I380:BDS62:SAL_SOURCE                                 Selected Altitude Source
+CAT011:I380:BDS62:SAL                                        Selected Altitude ((raw - 1) * 32 ft; 0 = N/A)
+CAT011:I380:BDS62:QNH                                        Barometric Pressure Setting (800 + (raw - 1) * 0.8 mb; 0 = N/A)
+CAT011:I380:BDS62:HDG_STATUS                                 Selected Heading Status
+CAT011:I380:BDS62:SEL_HDG                                    Selected Heading
+CAT011:I380:BDS62:NACP                                       NACp
+CAT011:I380:BDS62:NIC_BARO                                   NIC Baro
+CAT011:I380:BDS62:SIL                                        SIL
+CAT011:I380:BDS62:MODE_STATUS                                Mode Status
+CAT011:I380:BDS62:AUTOPILOT                                  Autopilot Engaged (valid when MODE_STATUS=1)
+CAT011:I380:BDS62:VNAV                                       VNAV Mode (valid when MODE_STATUS=1)
+CAT011:I380:BDS62:ALT_HOLD                                   Altitude Hold Mode (valid when MODE_STATUS=1)
+CAT011:I380:BDS62:res1                                       Reserved
+CAT011:I380:BDS62:APP                                        Approach Mode (valid when MODE_STATUS=1)
+CAT011:I380:BDS62:TCAS                                       TCAS Operational
+CAT011:I380:BDS62:LNAV                                       LNAV Mode (valid when MODE_STATUS=1)
+CAT011:I380:BDS62:res2                                       Reserved
+CAT011:I380:BDS62:BDS                                        BDS register
+CAT011:I380:BDS65:TC                                         Type Code
+CAT011:I380:BDS65:SUBTYPE                                    Subtype
+CAT011:I380:BDS65:CC                                         Capability Class Codes
+CAT011:I380:BDS65:OM                                         Operational Mode Codes
+CAT011:I380:BDS65:VERSION                                    ADS-B Version
+CAT011:I380:BDS65:NIC_A                                      NIC Supplement A
+CAT011:I380:BDS65:NACP                                       NACp
+CAT011:I380:BDS65:res1                                       Reserved
+CAT011:I380:BDS65:SIL                                        SIL
+CAT011:I380:BDS65:NIC_BARO                                   NIC Baro
+CAT011:I380:BDS65:HRD                                        Heading Reference Direction
+CAT011:I380:BDS65:SIL_SUP                                    SIL Supplement
+CAT011:I380:BDS65:res2                                       Reserved
+CAT011:I380:BDS65:BDS                                        BDS register
 CAT011:I380:BDS0:VAL                                         BDS value
 CAT011:I380:BDS0:BDS                                         BDS register
 CAT011:I380:ADR                                              24 bits Aircraft address
@@ -1169,6 +1431,84 @@ CAT020:I230:B1B                                              BDS 1,0 bits 37/40
 CAT020:I245:STI                                              
 CAT020:I245:spare                                            Spare bits set to zero
 CAT020:I245:TId                                              Characters 1-8 (coded on 6 bits each) defining target identification
+CAT020:I250:BDS5:TC                                          Type Code
+CAT020:I250:BDS5:SS                                          Surveillance Status
+CAT020:I250:BDS5:NIC_B_SAF                                   NIC Supplement-B / Single Antenna Flag
+CAT020:I250:BDS5:AC                                          Altitude Code (baro altcode TC 9-18 / GNSS meters TC 20-22)
+CAT020:I250:BDS5:T                                           Time Sync Bit
+CAT020:I250:BDS5:F                                           CPR Format
+CAT020:I250:BDS5:CPR_LAT                                     CPR Latitude
+CAT020:I250:BDS5:CPR_LON                                     CPR Longitude
+CAT020:I250:BDS5:BDS                                         BDS register
+CAT020:I250:BDS6:TC                                          Type Code
+CAT020:I250:BDS6:MOV                                         Movement
+CAT020:I250:BDS6:TRACK_STATUS                                Track Status
+CAT020:I250:BDS6:TRACK                                       Track (valid when TRACK_STATUS=1)
+CAT020:I250:BDS6:T                                           Time Sync Bit
+CAT020:I250:BDS6:F                                           CPR Format
+CAT020:I250:BDS6:CPR_LAT                                     CPR Latitude
+CAT020:I250:BDS6:CPR_LON                                     CPR Longitude
+CAT020:I250:BDS6:BDS                                         BDS register
+CAT020:I250:BDS8:TC                                          Type Code
+CAT020:I250:BDS8:CAT                                         Aircraft Category
+CAT020:I250:BDS8:CS                                          Callsign
+CAT020:I250:BDS8:BDS                                         BDS register
+CAT020:I250:BDS9:TC                                          Type Code
+CAT020:I250:BDS9:SUBTYPE                                     Subtype
+CAT020:I250:BDS9:ICF                                         Intent Change Flag
+CAT020:I250:BDS9:IFR                                         IFR Capability Flag
+CAT020:I250:BDS9:NACV                                        NAC for Velocity
+CAT020:I250:BDS9:VEL_DATA                                    Velocity Variant (Subtypes 1-2: E-W/N-S velocity; Subtypes 3-4: Heading/Airspeed)
+CAT020:I250:BDS9:VR_SOURCE                                   Vertical Rate Source
+CAT020:I250:BDS9:VR_SIGN                                     Vertical Rate Sign
+CAT020:I250:BDS9:VR_MAG                                      Vertical Rate Magnitude ((raw - 1) * 64 ft/min)
+CAT020:I250:BDS9:res1                                        Reserved
+CAT020:I250:BDS9:DIFF_SIGN                                   GNSS-Baro Difference Sign
+CAT020:I250:BDS9:DIFF_MAG                                    GNSS-Baro Difference Magnitude ((raw - 1) * 25 ft)
+CAT020:I250:BDS9:BDS                                         BDS register
+CAT020:I250:BDS10:BDS_CODE                                   BDS Code
+CAT020:I250:BDS10:CONT                                       Continuation Flag
+CAT020:I250:BDS10:res1                                       Reserved
+CAT020:I250:BDS10:OVC                                        Overlay Command Capability
+CAT020:I250:BDS10:ACAS_OP                                    ACAS Operational
+CAT020:I250:BDS10:SUBNET                                     Mode S Subnetwork Version
+CAT020:I250:BDS10:LVL5                                       Transponder Level 5
+CAT020:I250:BDS10:MSS                                        Mode S Specific Services
+CAT020:I250:BDS10:ELM_UP                                     Uplink ELM Throughput
+CAT020:I250:BDS10:ELM_DOWN                                   Downlink ELM Throughput
+CAT020:I250:BDS10:AID_CAP                                    Aircraft Identification Capability
+CAT020:I250:BDS10:SQ_CAP                                     Squitter Capability
+CAT020:I250:BDS10:SI_CAP                                     Surveillance Identifier Code Capability
+CAT020:I250:BDS10:GICB_CAP                                   Common Usage GICB Capability
+CAT020:I250:BDS10:HYB                                        ACAS Hybrid Surveillance
+CAT020:I250:BDS10:RA                                         ACAS Resolution Advisory
+CAT020:I250:BDS10:RTCA_VER                                   ACAS RTCA Version
+CAT020:I250:BDS10:DTE                                        DTE Status
+CAT020:I250:BDS10:BDS                                        BDS register
+CAT020:I250:BDS17:CAP_MAP                                    Capability Map
+CAT020:I250:BDS17:res1                                       Reserved
+CAT020:I250:BDS17:BDS                                        BDS register
+CAT020:I250:BDS20:BDS_CODE                                   BDS Code
+CAT020:I250:BDS20:AIS                                        Aircraft Identification
+CAT020:I250:BDS20:BDS                                        BDS register
+CAT020:I250:BDS30:BDS_CODE                                   BDS Code
+CAT020:I250:BDS30:ARA0                                       RA Active
+CAT020:I250:BDS30:ARA1                                       Corrective RA
+CAT020:I250:BDS30:ARA2                                       Downward Sense
+CAT020:I250:BDS30:ARA3                                       Increased Rate
+CAT020:I250:BDS30:ARA4                                       Sense Reversal
+CAT020:I250:BDS30:ARA5                                       Altitude Crossing
+CAT020:I250:BDS30:ARA6                                       Positive RA
+CAT020:I250:BDS30:res1                                       Reserved
+CAT020:I250:BDS30:RAC0                                       No Below
+CAT020:I250:BDS30:RAC1                                       No Above
+CAT020:I250:BDS30:RAC2                                       No Left
+CAT020:I250:BDS30:RAC3                                       No Right
+CAT020:I250:BDS30:RA_TERM                                    RA Terminated
+CAT020:I250:BDS30:MULTI_THREAT                               Multiple Threat Encounter
+CAT020:I250:BDS30:TTI                                        Threat Type Indicator
+CAT020:I250:BDS30:TID                                        Threat Identity Data (TTI=1: ICAO address; TTI=2: Alt/Range/Bearing)
+CAT020:I250:BDS30:BDS                                        BDS register
 CAT020:I250:BDS40:MCP_ALT_STATUS                             MCP Altitude Status
 CAT020:I250:BDS40:MCP_ALT                                    MCP/FCU Selected Altitude
 CAT020:I250:BDS40:FMS_ALT_STATUS                             FMS Altitude Status
@@ -1184,36 +1524,35 @@ CAT020:I250:BDS40:res2                                       Reserved 2
 CAT020:I250:BDS40:TARGET_ALT_STATUS                          Status of Target ALT source bits
 CAT020:I250:BDS40:TARGET_ALT_SOURCE                          Target ALT source
 CAT020:I250:BDS40:BDS                                        BDS register
-CAT020:I250:BDS44:FOM_SOURCE                                 Figure of Merit
-CAT020:I250:BDS44:STATUS_WIND                                Status Wind speed and Direction
+CAT020:I250:BDS44:FOM                                        Figure of Merit
+CAT020:I250:BDS44:WIND_STATUS                                Status Wind speed and Direction
 CAT020:I250:BDS44:WIND_SPEED                                 Wind speed
 CAT020:I250:BDS44:WIND_DIRECTION                             Wind direction (True)
-CAT020:I250:BDS44:STATUS_STATIC_AIR_TEMPERATURE              Status Static Air Temperature
 CAT020:I250:BDS44:STATIC_AIR_TEMPERATURE                     Static Air Temperature
-CAT020:I250:BDS44:STATUS_AVERAGE_STATIC_PRESSURE             Status Average Static Pressure
-CAT020:I250:BDS44:AVERAGE_STATIC_PRESSURE                    Status Average Static Pressure
-CAT020:I250:BDS44:STATUS_TURBULENCE                          Status Turbulence
+CAT020:I250:BDS44:AVERAGE_STATIC_PRESSURE_STATUS             Status Average Static Pressure
+CAT020:I250:BDS44:AVERAGE_STATIC_PRESSURE                    Average Static Pressure
+CAT020:I250:BDS44:TURBULENCE_STATUS                          Status Turbulence
 CAT020:I250:BDS44:TURBULENCE                                 Turbulence
-CAT020:I250:BDS44:STATUS_HUMIDITY                            Status Humidity
+CAT020:I250:BDS44:HUMIDITY_STATUS                            Status Humidity
 CAT020:I250:BDS44:HUMIDITY                                   Humidity
 CAT020:I250:BDS44:BDS                                        BDS register
-CAT020:I250:BDS45:STATUS_TURBULENCE                          Status Turbulence
+CAT020:I250:BDS45:TURBULENCE_STATUS                          Status Turbulence
 CAT020:I250:BDS45:TURBULENCE                                 Turbulence
-CAT020:I250:BDS45:STATUS_WIND_SHEAR                          Status Wind Shear
+CAT020:I250:BDS45:WIND_SHEAR_STATUS                          Status Wind Shear
 CAT020:I250:BDS45:WIND_SHEAR                                 Wind Shear
-CAT020:I250:BDS45:STATUS_MICROBURST                          Status Microburst
+CAT020:I250:BDS45:MICROBURST_STATUS                          Status Microburst
 CAT020:I250:BDS45:MICROBURST                                 Microburst
-CAT020:I250:BDS45:STATUS_ICING                               Status Icing
+CAT020:I250:BDS45:ICING_STATUS                               Status Icing
 CAT020:I250:BDS45:ICING                                      Icing
-CAT020:I250:BDS45:STATUS_WAKE_VORTEX                         Status Wake Vortex
+CAT020:I250:BDS45:WAKE_VORTEX_STATUS                         Status Wake Vortex
 CAT020:I250:BDS45:WAKE_VORTEX                                Wake Vortex
-CAT020:I250:BDS45:STATUS_STATIC_AIR_TEMPERATURE              Status Static Air Temperature
+CAT020:I250:BDS45:STATIC_AIR_TEMPERATURE_STATUS              Status Static Air Temperature
 CAT020:I250:BDS45:STATIC_AIR_TEMPERATURE                     Static Air Temperature
-CAT020:I250:BDS45:STATUS_AVERAGE_STATIC_PRESSURE             Status Average Static Pressure
+CAT020:I250:BDS45:AVERAGE_STATIC_PRESSURE_STATUS             Status Average Static Pressure
 CAT020:I250:BDS45:AVERAGE_STATIC_PRESSURE                    Status Average Static Pressure
-CAT020:I250:BDS45:STATUS_RADIO_HEIGHT                        Status Radio Height
+CAT020:I250:BDS45:RADIO_HEIGHT_STATUS                        Status Radio Height
 CAT020:I250:BDS45:RADIO_HEIGHT                               Radio Height
-CAT020:I250:BDS45:RESERVED                                   Reserved
+CAT020:I250:BDS45:res1                                       Reserved
 CAT020:I250:BDS45:BDS                                        BDS register
 CAT020:I250:BDS50:RA_STATUS                                  Roll Angle Status
 CAT020:I250:BDS50:RA                                         Roll Angle
@@ -1226,9 +1565,24 @@ CAT020:I250:BDS50:TAR                                        Track Angle Rate
 CAT020:I250:BDS50:TAS_STATUS                                 True Airspeed Status
 CAT020:I250:BDS50:TAS                                        True Airspeed
 CAT020:I250:BDS50:BDS                                        BDS register
+CAT020:I250:BDS51:STATUS                                     Status
+CAT020:I250:BDS51:LAT_SIGN                                   Latitude Sign
+CAT020:I250:BDS51:LAT                                        Latitude
+CAT020:I250:BDS51:LON_SIGN                                   Longitude Sign
+CAT020:I250:BDS51:LON                                        Longitude
+CAT020:I250:BDS51:ALT_SIGN                                   Altitude Sign
+CAT020:I250:BDS51:ALT                                        Pressure Altitude
+CAT020:I250:BDS51:BDS                                        BDS register
+CAT020:I250:BDS52:STATUS                                     Status
+CAT020:I250:BDS52:FOM                                        Figure of Merit and Source
+CAT020:I250:BDS52:LAT_FINE                                   Latitude Fine
+CAT020:I250:BDS52:LON_FINE                                   Longitude Fine
+CAT020:I250:BDS52:ALT_SIGN                                   Altitude Sign
+CAT020:I250:BDS52:ALT                                        Altitude
+CAT020:I250:BDS52:BDS                                        BDS register
 CAT020:I250:BDS60:HDG_STATUS                                 Heading Status
 CAT020:I250:BDS60:HDG                                        Magnetic Heading
-CAT020:I250:BDS60:IAS_STAT                                   Indicated Airspeed Status
+CAT020:I250:BDS60:IAS_STATUS                                 Indicated Airspeed Status
 CAT020:I250:BDS60:IAS                                        Indicated Airspeed
 CAT020:I250:BDS60:MACH_STATUS                                Mach Speed Status
 CAT020:I250:BDS60:MACH                                       Mach Speed
@@ -1237,6 +1591,45 @@ CAT020:I250:BDS60:BAR                                        Barometric Altitude
 CAT020:I250:BDS60:IVV_STATUS                                 Inertial Vertical Velocity Status
 CAT020:I250:BDS60:IVV                                        Inertial Vertical Velocity
 CAT020:I250:BDS60:BDS                                        BDS register
+CAT020:I250:BDS61:TC                                         Type Code
+CAT020:I250:BDS61:SUBTYPE                                    Subtype
+CAT020:I250:BDS61:STATUS_DATA                                Status Variant (Subtype 1: Emergency/Squawk; Subtype 2: ACAS RA broadcast)
+CAT020:I250:BDS61:BDS                                        BDS register
+CAT020:I250:BDS62:TC                                         Type Code
+CAT020:I250:BDS62:SUBTYPE                                    Subtype
+CAT020:I250:BDS62:SIL_SUP                                    SIL Supplement
+CAT020:I250:BDS62:SAL_SOURCE                                 Selected Altitude Source
+CAT020:I250:BDS62:SAL                                        Selected Altitude ((raw - 1) * 32 ft; 0 = N/A)
+CAT020:I250:BDS62:QNH                                        Barometric Pressure Setting (800 + (raw - 1) * 0.8 mb; 0 = N/A)
+CAT020:I250:BDS62:HDG_STATUS                                 Selected Heading Status
+CAT020:I250:BDS62:SEL_HDG                                    Selected Heading
+CAT020:I250:BDS62:NACP                                       NACp
+CAT020:I250:BDS62:NIC_BARO                                   NIC Baro
+CAT020:I250:BDS62:SIL                                        SIL
+CAT020:I250:BDS62:MODE_STATUS                                Mode Status
+CAT020:I250:BDS62:AUTOPILOT                                  Autopilot Engaged (valid when MODE_STATUS=1)
+CAT020:I250:BDS62:VNAV                                       VNAV Mode (valid when MODE_STATUS=1)
+CAT020:I250:BDS62:ALT_HOLD                                   Altitude Hold Mode (valid when MODE_STATUS=1)
+CAT020:I250:BDS62:res1                                       Reserved
+CAT020:I250:BDS62:APP                                        Approach Mode (valid when MODE_STATUS=1)
+CAT020:I250:BDS62:TCAS                                       TCAS Operational
+CAT020:I250:BDS62:LNAV                                       LNAV Mode (valid when MODE_STATUS=1)
+CAT020:I250:BDS62:res2                                       Reserved
+CAT020:I250:BDS62:BDS                                        BDS register
+CAT020:I250:BDS65:TC                                         Type Code
+CAT020:I250:BDS65:SUBTYPE                                    Subtype
+CAT020:I250:BDS65:CC                                         Capability Class Codes
+CAT020:I250:BDS65:OM                                         Operational Mode Codes
+CAT020:I250:BDS65:VERSION                                    ADS-B Version
+CAT020:I250:BDS65:NIC_A                                      NIC Supplement A
+CAT020:I250:BDS65:NACP                                       NACp
+CAT020:I250:BDS65:res1                                       Reserved
+CAT020:I250:BDS65:SIL                                        SIL
+CAT020:I250:BDS65:NIC_BARO                                   NIC Baro
+CAT020:I250:BDS65:HRD                                        Heading Reference Direction
+CAT020:I250:BDS65:SIL_SUP                                    SIL Supplement
+CAT020:I250:BDS65:res2                                       Reserved
+CAT020:I250:BDS65:BDS                                        BDS register
 CAT020:I250:BDS0:VAL                                         BDS value
 CAT020:I250:BDS0:BDS                                         BDS register
 CAT020:I260:BDS30                                            BDS code 3,0
@@ -1440,6 +1833,84 @@ CAT021:I220:WindD                                            Wind Direction
 CAT021:I220:Temp                                             Temperature
 CAT021:I220:Turb                                             Turbulence
 CAT021:I230:RollA                                            Roll Angle
+CAT021:I250:BDS5:TC                                          Type Code
+CAT021:I250:BDS5:SS                                          Surveillance Status
+CAT021:I250:BDS5:NIC_B_SAF                                   NIC Supplement-B / Single Antenna Flag
+CAT021:I250:BDS5:AC                                          Altitude Code (baro altcode TC 9-18 / GNSS meters TC 20-22)
+CAT021:I250:BDS5:T                                           Time Sync Bit
+CAT021:I250:BDS5:F                                           CPR Format
+CAT021:I250:BDS5:CPR_LAT                                     CPR Latitude
+CAT021:I250:BDS5:CPR_LON                                     CPR Longitude
+CAT021:I250:BDS5:BDS                                         BDS register
+CAT021:I250:BDS6:TC                                          Type Code
+CAT021:I250:BDS6:MOV                                         Movement
+CAT021:I250:BDS6:TRACK_STATUS                                Track Status
+CAT021:I250:BDS6:TRACK                                       Track (valid when TRACK_STATUS=1)
+CAT021:I250:BDS6:T                                           Time Sync Bit
+CAT021:I250:BDS6:F                                           CPR Format
+CAT021:I250:BDS6:CPR_LAT                                     CPR Latitude
+CAT021:I250:BDS6:CPR_LON                                     CPR Longitude
+CAT021:I250:BDS6:BDS                                         BDS register
+CAT021:I250:BDS8:TC                                          Type Code
+CAT021:I250:BDS8:CAT                                         Aircraft Category
+CAT021:I250:BDS8:CS                                          Callsign
+CAT021:I250:BDS8:BDS                                         BDS register
+CAT021:I250:BDS9:TC                                          Type Code
+CAT021:I250:BDS9:SUBTYPE                                     Subtype
+CAT021:I250:BDS9:ICF                                         Intent Change Flag
+CAT021:I250:BDS9:IFR                                         IFR Capability Flag
+CAT021:I250:BDS9:NACV                                        NAC for Velocity
+CAT021:I250:BDS9:VEL_DATA                                    Velocity Variant (Subtypes 1-2: E-W/N-S velocity; Subtypes 3-4: Heading/Airspeed)
+CAT021:I250:BDS9:VR_SOURCE                                   Vertical Rate Source
+CAT021:I250:BDS9:VR_SIGN                                     Vertical Rate Sign
+CAT021:I250:BDS9:VR_MAG                                      Vertical Rate Magnitude ((raw - 1) * 64 ft/min)
+CAT021:I250:BDS9:res1                                        Reserved
+CAT021:I250:BDS9:DIFF_SIGN                                   GNSS-Baro Difference Sign
+CAT021:I250:BDS9:DIFF_MAG                                    GNSS-Baro Difference Magnitude ((raw - 1) * 25 ft)
+CAT021:I250:BDS9:BDS                                         BDS register
+CAT021:I250:BDS10:BDS_CODE                                   BDS Code
+CAT021:I250:BDS10:CONT                                       Continuation Flag
+CAT021:I250:BDS10:res1                                       Reserved
+CAT021:I250:BDS10:OVC                                        Overlay Command Capability
+CAT021:I250:BDS10:ACAS_OP                                    ACAS Operational
+CAT021:I250:BDS10:SUBNET                                     Mode S Subnetwork Version
+CAT021:I250:BDS10:LVL5                                       Transponder Level 5
+CAT021:I250:BDS10:MSS                                        Mode S Specific Services
+CAT021:I250:BDS10:ELM_UP                                     Uplink ELM Throughput
+CAT021:I250:BDS10:ELM_DOWN                                   Downlink ELM Throughput
+CAT021:I250:BDS10:AID_CAP                                    Aircraft Identification Capability
+CAT021:I250:BDS10:SQ_CAP                                     Squitter Capability
+CAT021:I250:BDS10:SI_CAP                                     Surveillance Identifier Code Capability
+CAT021:I250:BDS10:GICB_CAP                                   Common Usage GICB Capability
+CAT021:I250:BDS10:HYB                                        ACAS Hybrid Surveillance
+CAT021:I250:BDS10:RA                                         ACAS Resolution Advisory
+CAT021:I250:BDS10:RTCA_VER                                   ACAS RTCA Version
+CAT021:I250:BDS10:DTE                                        DTE Status
+CAT021:I250:BDS10:BDS                                        BDS register
+CAT021:I250:BDS17:CAP_MAP                                    Capability Map
+CAT021:I250:BDS17:res1                                       Reserved
+CAT021:I250:BDS17:BDS                                        BDS register
+CAT021:I250:BDS20:BDS_CODE                                   BDS Code
+CAT021:I250:BDS20:AIS                                        Aircraft Identification
+CAT021:I250:BDS20:BDS                                        BDS register
+CAT021:I250:BDS30:BDS_CODE                                   BDS Code
+CAT021:I250:BDS30:ARA0                                       RA Active
+CAT021:I250:BDS30:ARA1                                       Corrective RA
+CAT021:I250:BDS30:ARA2                                       Downward Sense
+CAT021:I250:BDS30:ARA3                                       Increased Rate
+CAT021:I250:BDS30:ARA4                                       Sense Reversal
+CAT021:I250:BDS30:ARA5                                       Altitude Crossing
+CAT021:I250:BDS30:ARA6                                       Positive RA
+CAT021:I250:BDS30:res1                                       Reserved
+CAT021:I250:BDS30:RAC0                                       No Below
+CAT021:I250:BDS30:RAC1                                       No Above
+CAT021:I250:BDS30:RAC2                                       No Left
+CAT021:I250:BDS30:RAC3                                       No Right
+CAT021:I250:BDS30:RA_TERM                                    RA Terminated
+CAT021:I250:BDS30:MULTI_THREAT                               Multiple Threat Encounter
+CAT021:I250:BDS30:TTI                                        Threat Type Indicator
+CAT021:I250:BDS30:TID                                        Threat Identity Data (TTI=1: ICAO address; TTI=2: Alt/Range/Bearing)
+CAT021:I250:BDS30:BDS                                        BDS register
 CAT021:I250:BDS40:MCP_ALT_STATUS                             MCP Altitude Status
 CAT021:I250:BDS40:MCP_ALT                                    MCP/FCU Selected Altitude
 CAT021:I250:BDS40:FMS_ALT_STATUS                             FMS Altitude Status
@@ -1455,36 +1926,35 @@ CAT021:I250:BDS40:res2                                       Reserved 2
 CAT021:I250:BDS40:TARGET_ALT_STATUS                          Status of Target ALT source bits
 CAT021:I250:BDS40:TARGET_ALT_SOURCE                          Target ALT source
 CAT021:I250:BDS40:BDS                                        BDS register
-CAT021:I250:BDS44:FOM_SOURCE                                 Figure of Merit
-CAT021:I250:BDS44:STATUS_WIND                                Status Wind speed and Direction
+CAT021:I250:BDS44:FOM                                        Figure of Merit
+CAT021:I250:BDS44:WIND_STATUS                                Status Wind speed and Direction
 CAT021:I250:BDS44:WIND_SPEED                                 Wind speed
 CAT021:I250:BDS44:WIND_DIRECTION                             Wind direction (True)
-CAT021:I250:BDS44:STATUS_STATIC_AIR_TEMPERATURE              Status Static Air Temperature
 CAT021:I250:BDS44:STATIC_AIR_TEMPERATURE                     Static Air Temperature
-CAT021:I250:BDS44:STATUS_AVERAGE_STATIC_PRESSURE             Status Average Static Pressure
-CAT021:I250:BDS44:AVERAGE_STATIC_PRESSURE                    Status Average Static Pressure
-CAT021:I250:BDS44:STATUS_TURBULENCE                          Status Turbulence
+CAT021:I250:BDS44:AVERAGE_STATIC_PRESSURE_STATUS             Status Average Static Pressure
+CAT021:I250:BDS44:AVERAGE_STATIC_PRESSURE                    Average Static Pressure
+CAT021:I250:BDS44:TURBULENCE_STATUS                          Status Turbulence
 CAT021:I250:BDS44:TURBULENCE                                 Turbulence
-CAT021:I250:BDS44:STATUS_HUMIDITY                            Status Humidity
+CAT021:I250:BDS44:HUMIDITY_STATUS                            Status Humidity
 CAT021:I250:BDS44:HUMIDITY                                   Humidity
 CAT021:I250:BDS44:BDS                                        BDS register
-CAT021:I250:BDS45:STATUS_TURBULENCE                          Status Turbulence
+CAT021:I250:BDS45:TURBULENCE_STATUS                          Status Turbulence
 CAT021:I250:BDS45:TURBULENCE                                 Turbulence
-CAT021:I250:BDS45:STATUS_WIND_SHEAR                          Status Wind Shear
+CAT021:I250:BDS45:WIND_SHEAR_STATUS                          Status Wind Shear
 CAT021:I250:BDS45:WIND_SHEAR                                 Wind Shear
-CAT021:I250:BDS45:STATUS_MICROBURST                          Status Microburst
+CAT021:I250:BDS45:MICROBURST_STATUS                          Status Microburst
 CAT021:I250:BDS45:MICROBURST                                 Microburst
-CAT021:I250:BDS45:STATUS_ICING                               Status Icing
+CAT021:I250:BDS45:ICING_STATUS                               Status Icing
 CAT021:I250:BDS45:ICING                                      Icing
-CAT021:I250:BDS45:STATUS_WAKE_VORTEX                         Status Wake Vortex
+CAT021:I250:BDS45:WAKE_VORTEX_STATUS                         Status Wake Vortex
 CAT021:I250:BDS45:WAKE_VORTEX                                Wake Vortex
-CAT021:I250:BDS45:STATUS_STATIC_AIR_TEMPERATURE              Status Static Air Temperature
+CAT021:I250:BDS45:STATIC_AIR_TEMPERATURE_STATUS              Status Static Air Temperature
 CAT021:I250:BDS45:STATIC_AIR_TEMPERATURE                     Static Air Temperature
-CAT021:I250:BDS45:STATUS_AVERAGE_STATIC_PRESSURE             Status Average Static Pressure
+CAT021:I250:BDS45:AVERAGE_STATIC_PRESSURE_STATUS             Status Average Static Pressure
 CAT021:I250:BDS45:AVERAGE_STATIC_PRESSURE                    Status Average Static Pressure
-CAT021:I250:BDS45:STATUS_RADIO_HEIGHT                        Status Radio Height
+CAT021:I250:BDS45:RADIO_HEIGHT_STATUS                        Status Radio Height
 CAT021:I250:BDS45:RADIO_HEIGHT                               Radio Height
-CAT021:I250:BDS45:RESERVED                                   Reserved
+CAT021:I250:BDS45:res1                                       Reserved
 CAT021:I250:BDS45:BDS                                        BDS register
 CAT021:I250:BDS50:RA_STATUS                                  Roll Angle Status
 CAT021:I250:BDS50:RA                                         Roll Angle
@@ -1497,9 +1967,24 @@ CAT021:I250:BDS50:TAR                                        Track Angle Rate
 CAT021:I250:BDS50:TAS_STATUS                                 True Airspeed Status
 CAT021:I250:BDS50:TAS                                        True Airspeed
 CAT021:I250:BDS50:BDS                                        BDS register
+CAT021:I250:BDS51:STATUS                                     Status
+CAT021:I250:BDS51:LAT_SIGN                                   Latitude Sign
+CAT021:I250:BDS51:LAT                                        Latitude
+CAT021:I250:BDS51:LON_SIGN                                   Longitude Sign
+CAT021:I250:BDS51:LON                                        Longitude
+CAT021:I250:BDS51:ALT_SIGN                                   Altitude Sign
+CAT021:I250:BDS51:ALT                                        Pressure Altitude
+CAT021:I250:BDS51:BDS                                        BDS register
+CAT021:I250:BDS52:STATUS                                     Status
+CAT021:I250:BDS52:FOM                                        Figure of Merit and Source
+CAT021:I250:BDS52:LAT_FINE                                   Latitude Fine
+CAT021:I250:BDS52:LON_FINE                                   Longitude Fine
+CAT021:I250:BDS52:ALT_SIGN                                   Altitude Sign
+CAT021:I250:BDS52:ALT                                        Altitude
+CAT021:I250:BDS52:BDS                                        BDS register
 CAT021:I250:BDS60:HDG_STATUS                                 Heading Status
 CAT021:I250:BDS60:HDG                                        Magnetic Heading
-CAT021:I250:BDS60:IAS_STAT                                   Indicated Airspeed Status
+CAT021:I250:BDS60:IAS_STATUS                                 Indicated Airspeed Status
 CAT021:I250:BDS60:IAS                                        Indicated Airspeed
 CAT021:I250:BDS60:MACH_STATUS                                Mach Speed Status
 CAT021:I250:BDS60:MACH                                       Mach Speed
@@ -1508,6 +1993,45 @@ CAT021:I250:BDS60:BAR                                        Barometric Altitude
 CAT021:I250:BDS60:IVV_STATUS                                 Inertial Vertical Velocity Status
 CAT021:I250:BDS60:IVV                                        Inertial Vertical Velocity
 CAT021:I250:BDS60:BDS                                        BDS register
+CAT021:I250:BDS61:TC                                         Type Code
+CAT021:I250:BDS61:SUBTYPE                                    Subtype
+CAT021:I250:BDS61:STATUS_DATA                                Status Variant (Subtype 1: Emergency/Squawk; Subtype 2: ACAS RA broadcast)
+CAT021:I250:BDS61:BDS                                        BDS register
+CAT021:I250:BDS62:TC                                         Type Code
+CAT021:I250:BDS62:SUBTYPE                                    Subtype
+CAT021:I250:BDS62:SIL_SUP                                    SIL Supplement
+CAT021:I250:BDS62:SAL_SOURCE                                 Selected Altitude Source
+CAT021:I250:BDS62:SAL                                        Selected Altitude ((raw - 1) * 32 ft; 0 = N/A)
+CAT021:I250:BDS62:QNH                                        Barometric Pressure Setting (800 + (raw - 1) * 0.8 mb; 0 = N/A)
+CAT021:I250:BDS62:HDG_STATUS                                 Selected Heading Status
+CAT021:I250:BDS62:SEL_HDG                                    Selected Heading
+CAT021:I250:BDS62:NACP                                       NACp
+CAT021:I250:BDS62:NIC_BARO                                   NIC Baro
+CAT021:I250:BDS62:SIL                                        SIL
+CAT021:I250:BDS62:MODE_STATUS                                Mode Status
+CAT021:I250:BDS62:AUTOPILOT                                  Autopilot Engaged (valid when MODE_STATUS=1)
+CAT021:I250:BDS62:VNAV                                       VNAV Mode (valid when MODE_STATUS=1)
+CAT021:I250:BDS62:ALT_HOLD                                   Altitude Hold Mode (valid when MODE_STATUS=1)
+CAT021:I250:BDS62:res1                                       Reserved
+CAT021:I250:BDS62:APP                                        Approach Mode (valid when MODE_STATUS=1)
+CAT021:I250:BDS62:TCAS                                       TCAS Operational
+CAT021:I250:BDS62:LNAV                                       LNAV Mode (valid when MODE_STATUS=1)
+CAT021:I250:BDS62:res2                                       Reserved
+CAT021:I250:BDS62:BDS                                        BDS register
+CAT021:I250:BDS65:TC                                         Type Code
+CAT021:I250:BDS65:SUBTYPE                                    Subtype
+CAT021:I250:BDS65:CC                                         Capability Class Codes
+CAT021:I250:BDS65:OM                                         Operational Mode Codes
+CAT021:I250:BDS65:VERSION                                    ADS-B Version
+CAT021:I250:BDS65:NIC_A                                      NIC Supplement A
+CAT021:I250:BDS65:NACP                                       NACp
+CAT021:I250:BDS65:res1                                       Reserved
+CAT021:I250:BDS65:SIL                                        SIL
+CAT021:I250:BDS65:NIC_BARO                                   NIC Baro
+CAT021:I250:BDS65:HRD                                        Heading Reference Direction
+CAT021:I250:BDS65:SIL_SUP                                    SIL Supplement
+CAT021:I250:BDS65:res2                                       Reserved
+CAT021:I250:BDS65:BDS                                        BDS register
 CAT021:I250:BDS0:VAL                                         BDS value
 CAT021:I250:BDS0:BDS                                         BDS register
 CAT021:I260:TYP                                              Message Type
@@ -2182,6 +2706,84 @@ CAT048:I230:AIC                                              Aircraft identifica
 CAT048:I230:BDS16                                            BDS 1,0 bit 16
 CAT048:I230:BDS37                                            BDS 1,0 bits 37/40
 CAT048:I240:TId                                              Characters 1-8 (coded on 6 bits each) defining target identification
+CAT048:I250:BDS5:TC                                          Type Code
+CAT048:I250:BDS5:SS                                          Surveillance Status
+CAT048:I250:BDS5:NIC_B_SAF                                   NIC Supplement-B / Single Antenna Flag
+CAT048:I250:BDS5:AC                                          Altitude Code (baro altcode TC 9-18 / GNSS meters TC 20-22)
+CAT048:I250:BDS5:T                                           Time Sync Bit
+CAT048:I250:BDS5:F                                           CPR Format
+CAT048:I250:BDS5:CPR_LAT                                     CPR Latitude
+CAT048:I250:BDS5:CPR_LON                                     CPR Longitude
+CAT048:I250:BDS5:BDS                                         BDS register
+CAT048:I250:BDS6:TC                                          Type Code
+CAT048:I250:BDS6:MOV                                         Movement
+CAT048:I250:BDS6:TRACK_STATUS                                Track Status
+CAT048:I250:BDS6:TRACK                                       Track (valid when TRACK_STATUS=1)
+CAT048:I250:BDS6:T                                           Time Sync Bit
+CAT048:I250:BDS6:F                                           CPR Format
+CAT048:I250:BDS6:CPR_LAT                                     CPR Latitude
+CAT048:I250:BDS6:CPR_LON                                     CPR Longitude
+CAT048:I250:BDS6:BDS                                         BDS register
+CAT048:I250:BDS8:TC                                          Type Code
+CAT048:I250:BDS8:CAT                                         Aircraft Category
+CAT048:I250:BDS8:CS                                          Callsign
+CAT048:I250:BDS8:BDS                                         BDS register
+CAT048:I250:BDS9:TC                                          Type Code
+CAT048:I250:BDS9:SUBTYPE                                     Subtype
+CAT048:I250:BDS9:ICF                                         Intent Change Flag
+CAT048:I250:BDS9:IFR                                         IFR Capability Flag
+CAT048:I250:BDS9:NACV                                        NAC for Velocity
+CAT048:I250:BDS9:VEL_DATA                                    Velocity Variant (Subtypes 1-2: E-W/N-S velocity; Subtypes 3-4: Heading/Airspeed)
+CAT048:I250:BDS9:VR_SOURCE                                   Vertical Rate Source
+CAT048:I250:BDS9:VR_SIGN                                     Vertical Rate Sign
+CAT048:I250:BDS9:VR_MAG                                      Vertical Rate Magnitude ((raw - 1) * 64 ft/min)
+CAT048:I250:BDS9:res1                                        Reserved
+CAT048:I250:BDS9:DIFF_SIGN                                   GNSS-Baro Difference Sign
+CAT048:I250:BDS9:DIFF_MAG                                    GNSS-Baro Difference Magnitude ((raw - 1) * 25 ft)
+CAT048:I250:BDS9:BDS                                         BDS register
+CAT048:I250:BDS10:BDS_CODE                                   BDS Code
+CAT048:I250:BDS10:CONT                                       Continuation Flag
+CAT048:I250:BDS10:res1                                       Reserved
+CAT048:I250:BDS10:OVC                                        Overlay Command Capability
+CAT048:I250:BDS10:ACAS_OP                                    ACAS Operational
+CAT048:I250:BDS10:SUBNET                                     Mode S Subnetwork Version
+CAT048:I250:BDS10:LVL5                                       Transponder Level 5
+CAT048:I250:BDS10:MSS                                        Mode S Specific Services
+CAT048:I250:BDS10:ELM_UP                                     Uplink ELM Throughput
+CAT048:I250:BDS10:ELM_DOWN                                   Downlink ELM Throughput
+CAT048:I250:BDS10:AID_CAP                                    Aircraft Identification Capability
+CAT048:I250:BDS10:SQ_CAP                                     Squitter Capability
+CAT048:I250:BDS10:SI_CAP                                     Surveillance Identifier Code Capability
+CAT048:I250:BDS10:GICB_CAP                                   Common Usage GICB Capability
+CAT048:I250:BDS10:HYB                                        ACAS Hybrid Surveillance
+CAT048:I250:BDS10:RA                                         ACAS Resolution Advisory
+CAT048:I250:BDS10:RTCA_VER                                   ACAS RTCA Version
+CAT048:I250:BDS10:DTE                                        DTE Status
+CAT048:I250:BDS10:BDS                                        BDS register
+CAT048:I250:BDS17:CAP_MAP                                    Capability Map
+CAT048:I250:BDS17:res1                                       Reserved
+CAT048:I250:BDS17:BDS                                        BDS register
+CAT048:I250:BDS20:BDS_CODE                                   BDS Code
+CAT048:I250:BDS20:AIS                                        Aircraft Identification
+CAT048:I250:BDS20:BDS                                        BDS register
+CAT048:I250:BDS30:BDS_CODE                                   BDS Code
+CAT048:I250:BDS30:ARA0                                       RA Active
+CAT048:I250:BDS30:ARA1                                       Corrective RA
+CAT048:I250:BDS30:ARA2                                       Downward Sense
+CAT048:I250:BDS30:ARA3                                       Increased Rate
+CAT048:I250:BDS30:ARA4                                       Sense Reversal
+CAT048:I250:BDS30:ARA5                                       Altitude Crossing
+CAT048:I250:BDS30:ARA6                                       Positive RA
+CAT048:I250:BDS30:res1                                       Reserved
+CAT048:I250:BDS30:RAC0                                       No Below
+CAT048:I250:BDS30:RAC1                                       No Above
+CAT048:I250:BDS30:RAC2                                       No Left
+CAT048:I250:BDS30:RAC3                                       No Right
+CAT048:I250:BDS30:RA_TERM                                    RA Terminated
+CAT048:I250:BDS30:MULTI_THREAT                               Multiple Threat Encounter
+CAT048:I250:BDS30:TTI                                        Threat Type Indicator
+CAT048:I250:BDS30:TID                                        Threat Identity Data (TTI=1: ICAO address; TTI=2: Alt/Range/Bearing)
+CAT048:I250:BDS30:BDS                                        BDS register
 CAT048:I250:BDS40:MCP_ALT_STATUS                             MCP Altitude Status
 CAT048:I250:BDS40:MCP_ALT                                    MCP/FCU Selected Altitude
 CAT048:I250:BDS40:FMS_ALT_STATUS                             FMS Altitude Status
@@ -2197,36 +2799,35 @@ CAT048:I250:BDS40:res2                                       Reserved 2
 CAT048:I250:BDS40:TARGET_ALT_STATUS                          Status of Target ALT source bits
 CAT048:I250:BDS40:TARGET_ALT_SOURCE                          Target ALT source
 CAT048:I250:BDS40:BDS                                        BDS register
-CAT048:I250:BDS44:FOM_SOURCE                                 Figure of Merit
-CAT048:I250:BDS44:STATUS_WIND                                Status Wind speed and Direction
+CAT048:I250:BDS44:FOM                                        Figure of Merit
+CAT048:I250:BDS44:WIND_STATUS                                Status Wind speed and Direction
 CAT048:I250:BDS44:WIND_SPEED                                 Wind speed
 CAT048:I250:BDS44:WIND_DIRECTION                             Wind direction (True)
-CAT048:I250:BDS44:STATUS_STATIC_AIR_TEMPERATURE              Status Static Air Temperature
 CAT048:I250:BDS44:STATIC_AIR_TEMPERATURE                     Static Air Temperature
-CAT048:I250:BDS44:STATUS_AVERAGE_STATIC_PRESSURE             Status Average Static Pressure
-CAT048:I250:BDS44:AVERAGE_STATIC_PRESSURE                    Status Average Static Pressure
-CAT048:I250:BDS44:STATUS_TURBULENCE                          Status Turbulence
+CAT048:I250:BDS44:AVERAGE_STATIC_PRESSURE_STATUS             Status Average Static Pressure
+CAT048:I250:BDS44:AVERAGE_STATIC_PRESSURE                    Average Static Pressure
+CAT048:I250:BDS44:TURBULENCE_STATUS                          Status Turbulence
 CAT048:I250:BDS44:TURBULENCE                                 Turbulence
-CAT048:I250:BDS44:STATUS_HUMIDITY                            Status Humidity
+CAT048:I250:BDS44:HUMIDITY_STATUS                            Status Humidity
 CAT048:I250:BDS44:HUMIDITY                                   Humidity
 CAT048:I250:BDS44:BDS                                        BDS register
-CAT048:I250:BDS45:STATUS_TURBULENCE                          Status Turbulence
+CAT048:I250:BDS45:TURBULENCE_STATUS                          Status Turbulence
 CAT048:I250:BDS45:TURBULENCE                                 Turbulence
-CAT048:I250:BDS45:STATUS_WIND_SHEAR                          Status Wind Shear
+CAT048:I250:BDS45:WIND_SHEAR_STATUS                          Status Wind Shear
 CAT048:I250:BDS45:WIND_SHEAR                                 Wind Shear
-CAT048:I250:BDS45:STATUS_MICROBURST                          Status Microburst
+CAT048:I250:BDS45:MICROBURST_STATUS                          Status Microburst
 CAT048:I250:BDS45:MICROBURST                                 Microburst
-CAT048:I250:BDS45:STATUS_ICING                               Status Icing
+CAT048:I250:BDS45:ICING_STATUS                               Status Icing
 CAT048:I250:BDS45:ICING                                      Icing
-CAT048:I250:BDS45:STATUS_WAKE_VORTEX                         Status Wake Vortex
+CAT048:I250:BDS45:WAKE_VORTEX_STATUS                         Status Wake Vortex
 CAT048:I250:BDS45:WAKE_VORTEX                                Wake Vortex
-CAT048:I250:BDS45:STATUS_STATIC_AIR_TEMPERATURE              Status Static Air Temperature
+CAT048:I250:BDS45:STATIC_AIR_TEMPERATURE_STATUS              Status Static Air Temperature
 CAT048:I250:BDS45:STATIC_AIR_TEMPERATURE                     Static Air Temperature
-CAT048:I250:BDS45:STATUS_AVERAGE_STATIC_PRESSURE             Status Average Static Pressure
+CAT048:I250:BDS45:AVERAGE_STATIC_PRESSURE_STATUS             Status Average Static Pressure
 CAT048:I250:BDS45:AVERAGE_STATIC_PRESSURE                    Status Average Static Pressure
-CAT048:I250:BDS45:STATUS_RADIO_HEIGHT                        Status Radio Height
+CAT048:I250:BDS45:RADIO_HEIGHT_STATUS                        Status Radio Height
 CAT048:I250:BDS45:RADIO_HEIGHT                               Radio Height
-CAT048:I250:BDS45:RESERVED                                   Reserved
+CAT048:I250:BDS45:res1                                       Reserved
 CAT048:I250:BDS45:BDS                                        BDS register
 CAT048:I250:BDS50:RA_STATUS                                  Roll Angle Status
 CAT048:I250:BDS50:RA                                         Roll Angle
@@ -2239,9 +2840,24 @@ CAT048:I250:BDS50:TAR                                        Track Angle Rate
 CAT048:I250:BDS50:TAS_STATUS                                 True Airspeed Status
 CAT048:I250:BDS50:TAS                                        True Airspeed
 CAT048:I250:BDS50:BDS                                        BDS register
+CAT048:I250:BDS51:STATUS                                     Status
+CAT048:I250:BDS51:LAT_SIGN                                   Latitude Sign
+CAT048:I250:BDS51:LAT                                        Latitude
+CAT048:I250:BDS51:LON_SIGN                                   Longitude Sign
+CAT048:I250:BDS51:LON                                        Longitude
+CAT048:I250:BDS51:ALT_SIGN                                   Altitude Sign
+CAT048:I250:BDS51:ALT                                        Pressure Altitude
+CAT048:I250:BDS51:BDS                                        BDS register
+CAT048:I250:BDS52:STATUS                                     Status
+CAT048:I250:BDS52:FOM                                        Figure of Merit and Source
+CAT048:I250:BDS52:LAT_FINE                                   Latitude Fine
+CAT048:I250:BDS52:LON_FINE                                   Longitude Fine
+CAT048:I250:BDS52:ALT_SIGN                                   Altitude Sign
+CAT048:I250:BDS52:ALT                                        Altitude
+CAT048:I250:BDS52:BDS                                        BDS register
 CAT048:I250:BDS60:HDG_STATUS                                 Heading Status
 CAT048:I250:BDS60:HDG                                        Magnetic Heading
-CAT048:I250:BDS60:IAS_STAT                                   Indicated Airspeed Status
+CAT048:I250:BDS60:IAS_STATUS                                 Indicated Airspeed Status
 CAT048:I250:BDS60:IAS                                        Indicated Airspeed
 CAT048:I250:BDS60:MACH_STATUS                                Mach Speed Status
 CAT048:I250:BDS60:MACH                                       Mach Speed
@@ -2250,6 +2866,45 @@ CAT048:I250:BDS60:BAR                                        Barometric Altitude
 CAT048:I250:BDS60:IVV_STATUS                                 Inertial Vertical Velocity Status
 CAT048:I250:BDS60:IVV                                        Inertial Vertical Velocity
 CAT048:I250:BDS60:BDS                                        BDS register
+CAT048:I250:BDS61:TC                                         Type Code
+CAT048:I250:BDS61:SUBTYPE                                    Subtype
+CAT048:I250:BDS61:STATUS_DATA                                Status Variant (Subtype 1: Emergency/Squawk; Subtype 2: ACAS RA broadcast)
+CAT048:I250:BDS61:BDS                                        BDS register
+CAT048:I250:BDS62:TC                                         Type Code
+CAT048:I250:BDS62:SUBTYPE                                    Subtype
+CAT048:I250:BDS62:SIL_SUP                                    SIL Supplement
+CAT048:I250:BDS62:SAL_SOURCE                                 Selected Altitude Source
+CAT048:I250:BDS62:SAL                                        Selected Altitude ((raw - 1) * 32 ft; 0 = N/A)
+CAT048:I250:BDS62:QNH                                        Barometric Pressure Setting (800 + (raw - 1) * 0.8 mb; 0 = N/A)
+CAT048:I250:BDS62:HDG_STATUS                                 Selected Heading Status
+CAT048:I250:BDS62:SEL_HDG                                    Selected Heading
+CAT048:I250:BDS62:NACP                                       NACp
+CAT048:I250:BDS62:NIC_BARO                                   NIC Baro
+CAT048:I250:BDS62:SIL                                        SIL
+CAT048:I250:BDS62:MODE_STATUS                                Mode Status
+CAT048:I250:BDS62:AUTOPILOT                                  Autopilot Engaged (valid when MODE_STATUS=1)
+CAT048:I250:BDS62:VNAV                                       VNAV Mode (valid when MODE_STATUS=1)
+CAT048:I250:BDS62:ALT_HOLD                                   Altitude Hold Mode (valid when MODE_STATUS=1)
+CAT048:I250:BDS62:res1                                       Reserved
+CAT048:I250:BDS62:APP                                        Approach Mode (valid when MODE_STATUS=1)
+CAT048:I250:BDS62:TCAS                                       TCAS Operational
+CAT048:I250:BDS62:LNAV                                       LNAV Mode (valid when MODE_STATUS=1)
+CAT048:I250:BDS62:res2                                       Reserved
+CAT048:I250:BDS62:BDS                                        BDS register
+CAT048:I250:BDS65:TC                                         Type Code
+CAT048:I250:BDS65:SUBTYPE                                    Subtype
+CAT048:I250:BDS65:CC                                         Capability Class Codes
+CAT048:I250:BDS65:OM                                         Operational Mode Codes
+CAT048:I250:BDS65:VERSION                                    ADS-B Version
+CAT048:I250:BDS65:NIC_A                                      NIC Supplement A
+CAT048:I250:BDS65:NACP                                       NACp
+CAT048:I250:BDS65:res1                                       Reserved
+CAT048:I250:BDS65:SIL                                        SIL
+CAT048:I250:BDS65:NIC_BARO                                   NIC Baro
+CAT048:I250:BDS65:HRD                                        Heading Reference Direction
+CAT048:I250:BDS65:SIL_SUP                                    SIL Supplement
+CAT048:I250:BDS65:res2                                       Reserved
+CAT048:I250:BDS65:BDS                                        BDS register
 CAT048:I250:BDS0:VAL                                         BDS value
 CAT048:I250:BDS0:BDS                                         BDS register
 CAT048:I260:BDS30                                            BDS code 3,0
@@ -2678,6 +3333,84 @@ CAT062:I380:Lon                                              Longitude in WGS.84
 CAT062:I380:GAL                                              Geometric Altitude
 CAT062:I380:spare                                            Spare bits set to zero
 CAT062:I380:PUN                                              Position Uncertainty
+CAT062:I380:BDS5:TC                                          Type Code
+CAT062:I380:BDS5:SS                                          Surveillance Status
+CAT062:I380:BDS5:NIC_B_SAF                                   NIC Supplement-B / Single Antenna Flag
+CAT062:I380:BDS5:AC                                          Altitude Code (baro altcode TC 9-18 / GNSS meters TC 20-22)
+CAT062:I380:BDS5:T                                           Time Sync Bit
+CAT062:I380:BDS5:F                                           CPR Format
+CAT062:I380:BDS5:CPR_LAT                                     CPR Latitude
+CAT062:I380:BDS5:CPR_LON                                     CPR Longitude
+CAT062:I380:BDS5:BDS                                         BDS register
+CAT062:I380:BDS6:TC                                          Type Code
+CAT062:I380:BDS6:MOV                                         Movement
+CAT062:I380:BDS6:TRACK_STATUS                                Track Status
+CAT062:I380:BDS6:TRACK                                       Track (valid when TRACK_STATUS=1)
+CAT062:I380:BDS6:T                                           Time Sync Bit
+CAT062:I380:BDS6:F                                           CPR Format
+CAT062:I380:BDS6:CPR_LAT                                     CPR Latitude
+CAT062:I380:BDS6:CPR_LON                                     CPR Longitude
+CAT062:I380:BDS6:BDS                                         BDS register
+CAT062:I380:BDS8:TC                                          Type Code
+CAT062:I380:BDS8:CAT                                         Aircraft Category
+CAT062:I380:BDS8:CS                                          Callsign
+CAT062:I380:BDS8:BDS                                         BDS register
+CAT062:I380:BDS9:TC                                          Type Code
+CAT062:I380:BDS9:SUBTYPE                                     Subtype
+CAT062:I380:BDS9:ICF                                         Intent Change Flag
+CAT062:I380:BDS9:IFR                                         IFR Capability Flag
+CAT062:I380:BDS9:NACV                                        NAC for Velocity
+CAT062:I380:BDS9:VEL_DATA                                    Velocity Variant (Subtypes 1-2: E-W/N-S velocity; Subtypes 3-4: Heading/Airspeed)
+CAT062:I380:BDS9:VR_SOURCE                                   Vertical Rate Source
+CAT062:I380:BDS9:VR_SIGN                                     Vertical Rate Sign
+CAT062:I380:BDS9:VR_MAG                                      Vertical Rate Magnitude ((raw - 1) * 64 ft/min)
+CAT062:I380:BDS9:res1                                        Reserved
+CAT062:I380:BDS9:DIFF_SIGN                                   GNSS-Baro Difference Sign
+CAT062:I380:BDS9:DIFF_MAG                                    GNSS-Baro Difference Magnitude ((raw - 1) * 25 ft)
+CAT062:I380:BDS9:BDS                                         BDS register
+CAT062:I380:BDS10:BDS_CODE                                   BDS Code
+CAT062:I380:BDS10:CONT                                       Continuation Flag
+CAT062:I380:BDS10:res1                                       Reserved
+CAT062:I380:BDS10:OVC                                        Overlay Command Capability
+CAT062:I380:BDS10:ACAS_OP                                    ACAS Operational
+CAT062:I380:BDS10:SUBNET                                     Mode S Subnetwork Version
+CAT062:I380:BDS10:LVL5                                       Transponder Level 5
+CAT062:I380:BDS10:MSS                                        Mode S Specific Services
+CAT062:I380:BDS10:ELM_UP                                     Uplink ELM Throughput
+CAT062:I380:BDS10:ELM_DOWN                                   Downlink ELM Throughput
+CAT062:I380:BDS10:AID_CAP                                    Aircraft Identification Capability
+CAT062:I380:BDS10:SQ_CAP                                     Squitter Capability
+CAT062:I380:BDS10:SI_CAP                                     Surveillance Identifier Code Capability
+CAT062:I380:BDS10:GICB_CAP                                   Common Usage GICB Capability
+CAT062:I380:BDS10:HYB                                        ACAS Hybrid Surveillance
+CAT062:I380:BDS10:RA                                         ACAS Resolution Advisory
+CAT062:I380:BDS10:RTCA_VER                                   ACAS RTCA Version
+CAT062:I380:BDS10:DTE                                        DTE Status
+CAT062:I380:BDS10:BDS                                        BDS register
+CAT062:I380:BDS17:CAP_MAP                                    Capability Map
+CAT062:I380:BDS17:res1                                       Reserved
+CAT062:I380:BDS17:BDS                                        BDS register
+CAT062:I380:BDS20:BDS_CODE                                   BDS Code
+CAT062:I380:BDS20:AIS                                        Aircraft Identification
+CAT062:I380:BDS20:BDS                                        BDS register
+CAT062:I380:BDS30:BDS_CODE                                   BDS Code
+CAT062:I380:BDS30:ARA0                                       RA Active
+CAT062:I380:BDS30:ARA1                                       Corrective RA
+CAT062:I380:BDS30:ARA2                                       Downward Sense
+CAT062:I380:BDS30:ARA3                                       Increased Rate
+CAT062:I380:BDS30:ARA4                                       Sense Reversal
+CAT062:I380:BDS30:ARA5                                       Altitude Crossing
+CAT062:I380:BDS30:ARA6                                       Positive RA
+CAT062:I380:BDS30:res1                                       Reserved
+CAT062:I380:BDS30:RAC0                                       No Below
+CAT062:I380:BDS30:RAC1                                       No Above
+CAT062:I380:BDS30:RAC2                                       No Left
+CAT062:I380:BDS30:RAC3                                       No Right
+CAT062:I380:BDS30:RA_TERM                                    RA Terminated
+CAT062:I380:BDS30:MULTI_THREAT                               Multiple Threat Encounter
+CAT062:I380:BDS30:TTI                                        Threat Type Indicator
+CAT062:I380:BDS30:TID                                        Threat Identity Data (TTI=1: ICAO address; TTI=2: Alt/Range/Bearing)
+CAT062:I380:BDS30:BDS                                        BDS register
 CAT062:I380:BDS40:MCP_ALT_STATUS                             MCP Altitude Status
 CAT062:I380:BDS40:MCP_ALT                                    MCP/FCU Selected Altitude
 CAT062:I380:BDS40:FMS_ALT_STATUS                             FMS Altitude Status
@@ -2693,36 +3426,35 @@ CAT062:I380:BDS40:res2                                       Reserved 2
 CAT062:I380:BDS40:TARGET_ALT_STATUS                          Status of Target ALT source bits
 CAT062:I380:BDS40:TARGET_ALT_SOURCE                          Target ALT source
 CAT062:I380:BDS40:BDS                                        BDS register
-CAT062:I380:BDS44:FOM_SOURCE                                 Figure of Merit
-CAT062:I380:BDS44:STATUS_WIND                                Status Wind speed and Direction
+CAT062:I380:BDS44:FOM                                        Figure of Merit
+CAT062:I380:BDS44:WIND_STATUS                                Status Wind speed and Direction
 CAT062:I380:BDS44:WIND_SPEED                                 Wind speed
 CAT062:I380:BDS44:WIND_DIRECTION                             Wind direction (True)
-CAT062:I380:BDS44:STATUS_STATIC_AIR_TEMPERATURE              Status Static Air Temperature
 CAT062:I380:BDS44:STATIC_AIR_TEMPERATURE                     Static Air Temperature
-CAT062:I380:BDS44:STATUS_AVERAGE_STATIC_PRESSURE             Status Average Static Pressure
-CAT062:I380:BDS44:AVERAGE_STATIC_PRESSURE                    Status Average Static Pressure
-CAT062:I380:BDS44:STATUS_TURBULENCE                          Status Turbulence
+CAT062:I380:BDS44:AVERAGE_STATIC_PRESSURE_STATUS             Status Average Static Pressure
+CAT062:I380:BDS44:AVERAGE_STATIC_PRESSURE                    Average Static Pressure
+CAT062:I380:BDS44:TURBULENCE_STATUS                          Status Turbulence
 CAT062:I380:BDS44:TURBULENCE                                 Turbulence
-CAT062:I380:BDS44:STATUS_HUMIDITY                            Status Humidity
+CAT062:I380:BDS44:HUMIDITY_STATUS                            Status Humidity
 CAT062:I380:BDS44:HUMIDITY                                   Humidity
 CAT062:I380:BDS44:BDS                                        BDS register
-CAT062:I380:BDS45:STATUS_TURBULENCE                          Status Turbulence
+CAT062:I380:BDS45:TURBULENCE_STATUS                          Status Turbulence
 CAT062:I380:BDS45:TURBULENCE                                 Turbulence
-CAT062:I380:BDS45:STATUS_WIND_SHEAR                          Status Wind Shear
+CAT062:I380:BDS45:WIND_SHEAR_STATUS                          Status Wind Shear
 CAT062:I380:BDS45:WIND_SHEAR                                 Wind Shear
-CAT062:I380:BDS45:STATUS_MICROBURST                          Status Microburst
+CAT062:I380:BDS45:MICROBURST_STATUS                          Status Microburst
 CAT062:I380:BDS45:MICROBURST                                 Microburst
-CAT062:I380:BDS45:STATUS_ICING                               Status Icing
+CAT062:I380:BDS45:ICING_STATUS                               Status Icing
 CAT062:I380:BDS45:ICING                                      Icing
-CAT062:I380:BDS45:STATUS_WAKE_VORTEX                         Status Wake Vortex
+CAT062:I380:BDS45:WAKE_VORTEX_STATUS                         Status Wake Vortex
 CAT062:I380:BDS45:WAKE_VORTEX                                Wake Vortex
-CAT062:I380:BDS45:STATUS_STATIC_AIR_TEMPERATURE              Status Static Air Temperature
+CAT062:I380:BDS45:STATIC_AIR_TEMPERATURE_STATUS              Status Static Air Temperature
 CAT062:I380:BDS45:STATIC_AIR_TEMPERATURE                     Static Air Temperature
-CAT062:I380:BDS45:STATUS_AVERAGE_STATIC_PRESSURE             Status Average Static Pressure
+CAT062:I380:BDS45:AVERAGE_STATIC_PRESSURE_STATUS             Status Average Static Pressure
 CAT062:I380:BDS45:AVERAGE_STATIC_PRESSURE                    Status Average Static Pressure
-CAT062:I380:BDS45:STATUS_RADIO_HEIGHT                        Status Radio Height
+CAT062:I380:BDS45:RADIO_HEIGHT_STATUS                        Status Radio Height
 CAT062:I380:BDS45:RADIO_HEIGHT                               Radio Height
-CAT062:I380:BDS45:RESERVED                                   Reserved
+CAT062:I380:BDS45:res1                                       Reserved
 CAT062:I380:BDS45:BDS                                        BDS register
 CAT062:I380:BDS50:RA_STATUS                                  Roll Angle Status
 CAT062:I380:BDS50:RA                                         Roll Angle
@@ -2735,9 +3467,24 @@ CAT062:I380:BDS50:TAR                                        Track Angle Rate
 CAT062:I380:BDS50:TAS_STATUS                                 True Airspeed Status
 CAT062:I380:BDS50:TAS                                        True Airspeed
 CAT062:I380:BDS50:BDS                                        BDS register
+CAT062:I380:BDS51:STATUS                                     Status
+CAT062:I380:BDS51:LAT_SIGN                                   Latitude Sign
+CAT062:I380:BDS51:LAT                                        Latitude
+CAT062:I380:BDS51:LON_SIGN                                   Longitude Sign
+CAT062:I380:BDS51:LON                                        Longitude
+CAT062:I380:BDS51:ALT_SIGN                                   Altitude Sign
+CAT062:I380:BDS51:ALT                                        Pressure Altitude
+CAT062:I380:BDS51:BDS                                        BDS register
+CAT062:I380:BDS52:STATUS                                     Status
+CAT062:I380:BDS52:FOM                                        Figure of Merit and Source
+CAT062:I380:BDS52:LAT_FINE                                   Latitude Fine
+CAT062:I380:BDS52:LON_FINE                                   Longitude Fine
+CAT062:I380:BDS52:ALT_SIGN                                   Altitude Sign
+CAT062:I380:BDS52:ALT                                        Altitude
+CAT062:I380:BDS52:BDS                                        BDS register
 CAT062:I380:BDS60:HDG_STATUS                                 Heading Status
 CAT062:I380:BDS60:HDG                                        Magnetic Heading
-CAT062:I380:BDS60:IAS_STAT                                   Indicated Airspeed Status
+CAT062:I380:BDS60:IAS_STATUS                                 Indicated Airspeed Status
 CAT062:I380:BDS60:IAS                                        Indicated Airspeed
 CAT062:I380:BDS60:MACH_STATUS                                Mach Speed Status
 CAT062:I380:BDS60:MACH                                       Mach Speed
@@ -2746,6 +3493,45 @@ CAT062:I380:BDS60:BAR                                        Barometric Altitude
 CAT062:I380:BDS60:IVV_STATUS                                 Inertial Vertical Velocity Status
 CAT062:I380:BDS60:IVV                                        Inertial Vertical Velocity
 CAT062:I380:BDS60:BDS                                        BDS register
+CAT062:I380:BDS61:TC                                         Type Code
+CAT062:I380:BDS61:SUBTYPE                                    Subtype
+CAT062:I380:BDS61:STATUS_DATA                                Status Variant (Subtype 1: Emergency/Squawk; Subtype 2: ACAS RA broadcast)
+CAT062:I380:BDS61:BDS                                        BDS register
+CAT062:I380:BDS62:TC                                         Type Code
+CAT062:I380:BDS62:SUBTYPE                                    Subtype
+CAT062:I380:BDS62:SIL_SUP                                    SIL Supplement
+CAT062:I380:BDS62:SAL_SOURCE                                 Selected Altitude Source
+CAT062:I380:BDS62:SAL                                        Selected Altitude ((raw - 1) * 32 ft; 0 = N/A)
+CAT062:I380:BDS62:QNH                                        Barometric Pressure Setting (800 + (raw - 1) * 0.8 mb; 0 = N/A)
+CAT062:I380:BDS62:HDG_STATUS                                 Selected Heading Status
+CAT062:I380:BDS62:SEL_HDG                                    Selected Heading
+CAT062:I380:BDS62:NACP                                       NACp
+CAT062:I380:BDS62:NIC_BARO                                   NIC Baro
+CAT062:I380:BDS62:SIL                                        SIL
+CAT062:I380:BDS62:MODE_STATUS                                Mode Status
+CAT062:I380:BDS62:AUTOPILOT                                  Autopilot Engaged (valid when MODE_STATUS=1)
+CAT062:I380:BDS62:VNAV                                       VNAV Mode (valid when MODE_STATUS=1)
+CAT062:I380:BDS62:ALT_HOLD                                   Altitude Hold Mode (valid when MODE_STATUS=1)
+CAT062:I380:BDS62:res1                                       Reserved
+CAT062:I380:BDS62:APP                                        Approach Mode (valid when MODE_STATUS=1)
+CAT062:I380:BDS62:TCAS                                       TCAS Operational
+CAT062:I380:BDS62:LNAV                                       LNAV Mode (valid when MODE_STATUS=1)
+CAT062:I380:BDS62:res2                                       Reserved
+CAT062:I380:BDS62:BDS                                        BDS register
+CAT062:I380:BDS65:TC                                         Type Code
+CAT062:I380:BDS65:SUBTYPE                                    Subtype
+CAT062:I380:BDS65:CC                                         Capability Class Codes
+CAT062:I380:BDS65:OM                                         Operational Mode Codes
+CAT062:I380:BDS65:VERSION                                    ADS-B Version
+CAT062:I380:BDS65:NIC_A                                      NIC Supplement A
+CAT062:I380:BDS65:NACP                                       NACp
+CAT062:I380:BDS65:res1                                       Reserved
+CAT062:I380:BDS65:SIL                                        SIL
+CAT062:I380:BDS65:NIC_BARO                                   NIC Baro
+CAT062:I380:BDS65:HRD                                        Heading Reference Direction
+CAT062:I380:BDS65:SIL_SUP                                    SIL Supplement
+CAT062:I380:BDS65:res2                                       Reserved
+CAT062:I380:BDS65:BDS                                        BDS register
 CAT062:I380:BDS0:VAL                                         BDS value
 CAT062:I380:BDS0:BDS                                         BDS register
 CAT062:I380:IAS                                              Indicated Air Speed

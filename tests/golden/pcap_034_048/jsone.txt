@@ -481,7 +481,7 @@
 		"BDS":{"val"="40", "hex"="40", "name"="BDS register"}},{
 		"HDG_STATUS":{"val"=1, "hex"="F0", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=-45.0000000, "hex"="F009", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="09", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="09", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=251.0000000, "hex"="09F7", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="F7", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.7600000, "hex"="2FA0", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -649,7 +649,7 @@
 	"I250":[{
 		"HDG_STATUS":{"val"=1, "hex"="F1", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=-42.0117188, "hex"="F119", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="19", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="19", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=244.0000000, "hex"="19E9", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="E9", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.8040000, "hex"="3260", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -812,7 +812,7 @@
 		"BDS":{"val"="40", "hex"="40", "name"="BDS register"}},{
 		"HDG_STATUS":{"val"=1, "hex"="F0", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=-45.0000000, "hex"="F009", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="09", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="09", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=251.0000000, "hex"="09F7", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="F7", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.7600000, "hex"="2FA0", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -980,7 +980,7 @@
 	"I250":[{
 		"HDG_STATUS":{"val"=1, "hex"="F1", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=-42.0117188, "hex"="F119", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="19", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="19", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=244.0000000, "hex"="19E9", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="E9", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.8040000, "hex"="3260", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -1073,7 +1073,7 @@
 	"I250":[{
 		"HDG_STATUS":{"val"=1, "hex"="E6", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=-71.1914062, "hex"="E6B9", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="B9", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="B9", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=255.0000000, "hex"="B9FF", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="FF", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.8400000, "hex"="34BF", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -1169,7 +1169,7 @@
 	"I250":[{
 		"HDG_STATUS":{"val"=1, "hex"="E6", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=-71.1914062, "hex"="E6B9", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="B9", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="B9", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=255.0000000, "hex"="B9FF", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="FF", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.8400000, "hex"="34BF", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -1644,7 +1644,7 @@
 	"I250":[{
 		"HDG_STATUS":{"val"=1, "hex"="AC", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=124.6289062, "hex"="AC5A", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="5A", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="5A", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=260.0000000, "hex"="5A09", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="09", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.7680000, "hex"="3020", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -2334,7 +2334,7 @@
 	"I250":[{
 		"HDG_STATUS":{"val"=1, "hex"="AC", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=124.6289062, "hex"="AC5A", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="5A", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="5A", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=260.0000000, "hex"="5A09", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="09", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.7680000, "hex"="3020", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -2969,7 +2969,7 @@
 		"BDS":{"val"="40", "hex"="40", "name"="BDS register"}},{
 		"HDG_STATUS":{"val"=1, "hex"="A7", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=110.9179688, "hex"="A77A", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="7A", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="7A", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=272.0000000, "hex"="7A21", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="21", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.7680000, "hex"="303F", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -3084,7 +3084,7 @@
 		"BDS":{"val"="40", "hex"="40", "name"="BDS register"}},{
 		"HDG_STATUS":{"val"=1, "hex"="A7", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=110.9179688, "hex"="A77A", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="7A", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="7A", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=272.0000000, "hex"="7A21", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="21", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.7680000, "hex"="303F", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -3991,7 +3991,7 @@
 	"I250":[{
 		"HDG_STATUS":{"val"=1, "hex"="BE", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=176.3085938, "hex"="BEB9", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="B9", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="B9", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=250.0000000, "hex"="B9F5", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="F5", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.7720000, "hex"="3060", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -4087,7 +4087,7 @@
 	"I250":[{
 		"HDG_STATUS":{"val"=1, "hex"="BE", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=176.3085938, "hex"="BEB9", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="B9", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="B9", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=250.0000000, "hex"="B9F5", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="F5", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.7720000, "hex"="3060", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -4634,7 +4634,7 @@
 	"I250":[{
 		"HDG_STATUS":{"val"=1, "hex"="AF", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=132.7148438, "hex"="AF39", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="39", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="39", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=252.0000000, "hex"="39F9", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="F9", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.6200000, "hex"="26FE", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -4846,7 +4846,7 @@
 	"I250":[{
 		"HDG_STATUS":{"val"=1, "hex"="AF", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=132.7148438, "hex"="AF39", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="39", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="39", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=252.0000000, "hex"="39F9", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="F9", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.6200000, "hex"="26FE", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -5084,7 +5084,7 @@
 		"BDS":{"val"="50", "hex"="50", "name"="BDS register"}},{
 		"HDG_STATUS":{"val"=1, "hex"="D7", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=-113.7304688, "hex"="D799", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="99", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="99", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=250.0000000, "hex"="99F5", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="F5", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.7880000, "hex"="317F", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -5192,7 +5192,7 @@
 		"BDS":{"val"="50", "hex"="50", "name"="BDS register"}},{
 		"HDG_STATUS":{"val"=1, "hex"="D7", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=-113.7304688, "hex"="D799", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="99", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="99", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=250.0000000, "hex"="99F5", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="F5", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.7880000, "hex"="317F", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -5460,7 +5460,7 @@
 		"BDS":{"val"="50", "hex"="50", "name"="BDS register"}},{
 		"HDG_STATUS":{"val"=1, "hex"="ED", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=-52.9101562, "hex"="ED3A", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="3A", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="3A", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=284.0000000, "hex"="3A39", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="39", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.7360000, "hex"="2E21", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -5568,7 +5568,7 @@
 		"BDS":{"val"="50", "hex"="50", "name"="BDS register"}},{
 		"HDG_STATUS":{"val"=1, "hex"="ED", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=-52.9101562, "hex"="ED3A", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="3A", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="3A", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=284.0000000, "hex"="3A39", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="39", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.7360000, "hex"="2E21", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -5643,7 +5643,7 @@
 	"I250":[{
 		"HDG_STATUS":{"val"=1, "hex"="B3", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=144.8437500, "hex"="B389", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="89", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="89", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=248.0000000, "hex"="89F1", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="F1", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.7360000, "hex"="2E20", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -5739,7 +5739,7 @@
 	"I250":[{
 		"HDG_STATUS":{"val"=1, "hex"="B3", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=144.8437500, "hex"="B389", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="89", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="89", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=248.0000000, "hex"="89F1", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="F1", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.7360000, "hex"="2E20", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -6005,7 +6005,7 @@
 	"I250":[{
 		"HDG_STATUS":{"val"=1, "hex"="E5", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=-74.5312500, "hex"="E589", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="89", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="89", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=248.0000000, "hex"="89F1", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="F1", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.7840000, "hex"="3120", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -6101,7 +6101,7 @@
 	"I250":[{
 		"HDG_STATUS":{"val"=1, "hex"="E5", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=-74.5312500, "hex"="E589", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="89", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="89", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=248.0000000, "hex"="89F1", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="F1", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.7840000, "hex"="3120", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -6335,7 +6335,7 @@
 	"I250":[{
 		"HDG_STATUS":{"val"=1, "hex"="EA", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=-61.6992188, "hex"="EA1A", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="1A", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="1A", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=256.0000000, "hex"="1A01", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="01", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.8080000, "hex"="32BF", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -6431,7 +6431,7 @@
 	"I250":[{
 		"HDG_STATUS":{"val"=1, "hex"="EA", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=-61.6992188, "hex"="EA1A", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="1A", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="1A", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=256.0000000, "hex"="1A01", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="01", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.8080000, "hex"="32BF", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -6527,7 +6527,7 @@
 	"I250":[{
 		"HDG_STATUS":{"val"=1, "hex"="F3", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=-34.8046875, "hex"="F3AA", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="AA", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="AA", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=256.0000000, "hex"="AA01", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="01", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.7920000, "hex"="31A0", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -6623,7 +6623,7 @@
 	"I250":[{
 		"HDG_STATUS":{"val"=1, "hex"="F3", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=-34.8046875, "hex"="F3AA", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="AA", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="AA", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=256.0000000, "hex"="AA01", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="01", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.7920000, "hex"="31A0", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -7234,7 +7234,7 @@
 	"I250":[{
 		"HDG_STATUS":{"val"=1, "hex"="B2", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=142.5585938, "hex"="B2B9", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="B9", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="B9", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=243.0000000, "hex"="B9E7", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="E7", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.7680000, "hex"="303F", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -7334,7 +7334,7 @@
 	"I250":[{
 		"HDG_STATUS":{"val"=1, "hex"="B2", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=142.5585938, "hex"="B2B9", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="B9", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="B9", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=243.0000000, "hex"="B9E7", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="E7", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.7680000, "hex"="303F", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -7427,7 +7427,7 @@
 	"I250":[{
 		"HDG_STATUS":{"val"=1, "hex"="EE", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=-49.2187500, "hex"="EE89", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="89", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="89", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=249.0000000, "hex"="89F3", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="F3", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.7880000, "hex"="317F", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -7523,7 +7523,7 @@
 	"I250":[{
 		"HDG_STATUS":{"val"=1, "hex"="EE", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=-49.2187500, "hex"="EE89", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="89", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="89", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=249.0000000, "hex"="89F3", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="F3", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.7880000, "hex"="317F", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -7967,7 +7967,7 @@
 	"I250":[{
 		"HDG_STATUS":{"val"=1, "hex"="E8", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=-67.1484375, "hex"="E829", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="29", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="29", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=251.0000000, "hex"="29F7", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="F7", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.7920000, "hex"="31A0", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -8063,7 +8063,7 @@
 	"I250":[{
 		"HDG_STATUS":{"val"=1, "hex"="E8", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=-67.1484375, "hex"="E829", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="29", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="29", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=251.0000000, "hex"="29F7", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="F7", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.7920000, "hex"="31A0", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -8653,7 +8653,7 @@
 		"BDS":{"val"="40", "hex"="40", "name"="BDS register"}},{
 		"HDG_STATUS":{"val"=1, "hex"="CF", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=-135.7031250, "hex"="CFCA", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="CA", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="CA", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=261.0000000, "hex"="CA0B", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="0B", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.7680000, "hex"="3020", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -9250,7 +9250,7 @@
 		"BDS":{"val"="40", "hex"="40", "name"="BDS register"}},{
 		"HDG_STATUS":{"val"=1, "hex"="CF", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=-135.7031250, "hex"="CFCA", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="CA", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="CA", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=261.0000000, "hex"="CA0B", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="0B", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.7680000, "hex"="3020", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -10685,7 +10685,7 @@
 	"I250":[{
 		"HDG_STATUS":{"val"=1, "hex"="B9", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=161.3671875, "hex"="B969", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="69", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="69", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=251.0000000, "hex"="69F7", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="F7", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.7760000, "hex"="30A0", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -10781,7 +10781,7 @@
 	"I250":[{
 		"HDG_STATUS":{"val"=1, "hex"="B9", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=161.3671875, "hex"="B969", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="69", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="69", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=251.0000000, "hex"="69F7", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="F7", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.7760000, "hex"="30A0", "mask"="1111111111000000", "name"="Mach Speed"},

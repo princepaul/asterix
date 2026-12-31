@@ -161,10 +161,10 @@ TEST_CASE("sql: CAT048 BDS registers (one repeated, one without a definition) an
     CHECK(has(out, "VALUES (@asterix_rec,2,1,1,33008.0000000,")); // second BDS 4,0: reg_idx 1
     CHECK(has(out, "INSERT INTO `cat048_ISP` (`rec_id`,`rep_idx`,`SP`) VALUES (@asterix_rec,0,170);\n"
                    "INSERT INTO `cat048_ISP` (`rec_id`,`rep_idx`,`SP`) VALUES (@asterix_rec,1,187);\n"));
-    // register 2,0 has no definition of its own: table BDS0, with the register number in BDS; SP with one body
+    // register 2,0 now has a definition (added by the bds.xml changes): decoded into its own BDS20 table
     out = sql("3000148121010419C901112233445566772002CC");
-    CHECK(has(out, "INSERT INTO `cat048_I250_BDS0` (`rec_id`,`rep_idx`,`reg_idx`,`VAL`,`BDS`) "
-                   "VALUES (@asterix_rec,0,0,'11223344556677','20');\n"));
+    CHECK(has(out, "INSERT INTO `cat048_I250_BDS20` (`rec_id`,`rep_idx`,`reg_idx`,`BDS_CODE`,`AIS`,`BDS`) "
+                   "VALUES (@asterix_rec,0,0,'11','H MDUVY7','20');\n"));
     CHECK(has(out, "INSERT INTO `cat048_ISP` (`rec_id`,`rep_idx`,`SP`) VALUES (@asterix_rec,0,204);\n"));
 }
 

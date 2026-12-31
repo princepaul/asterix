@@ -61,7 +61,7 @@
 		"BDS":{"val"="40", "hex"="40", "name"="BDS register"}},{
 		"HDG_STATUS":{"val"=1, "hex"="CC", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=-145.7226562, "hex"="CC3A", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="3A", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="3A", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=303.0000000, "hex"="3A5F", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="5F", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.8280000, "hex"="33FF", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -321,7 +321,7 @@
 		"BDS":{"val"="40", "hex"="40", "name"="BDS register"}},{
 		"HDG_STATUS":{"val"=1, "hex"="CF", "mask"="10000000", "name"="Heading Status"},
 		"HDG":{"val"=-135.7031250, "hex"="CFCA", "mask"="0111111111110000", "name"="Magnetic Heading"},
-		"IAS_STAT":{"val"=1, "hex"="CA", "mask"="00001000", "name"="Indicated Airspeed Status"},
+		"IAS_STATUS":{"val"=1, "hex"="CA", "mask"="00001000", "name"="Indicated Airspeed Status"},
 		"IAS":{"val"=261.0000000, "hex"="CA0B", "mask"="0000011111111110", "name"="Indicated Airspeed"},
 		"MACH_STATUS":{"val"=1, "hex"="0B", "mask"="00000001", "name"="Mach Speed Status"},
 		"MACH":{"val"=0.4720000, "hex"="1DBF", "mask"="1111111111000000", "name"="Mach Speed"},
@@ -1119,7 +1119,24 @@
 	"I240":{
 		"TId":{"val"="RYR2WA  ", "hex"="4994B25C1820", "name"="Characters 1-8 (coded on 6 bits each) defining target identification"}},
 	"I250":[{
-		"VAL":{"val"="10010680ED0000", "hex"="10010680ED0000", "name"="BDS value"},
+		"BDS_CODE":{"val"="10", "hex"="10", "name"="BDS Code"},
+		"CONT":{"val"=0, "hex"="01", "mask"="10000000", "name"="Continuation Flag", "meaning"="No continuation"},
+		"res1":{"val"=0, "hex"="01", "mask"="01111100", "name"="Reserved"},
+		"OVC":{"val"=0, "hex"="01", "mask"="00000010", "name"="Overlay Command Capability", "meaning"="No overlay command capability"},
+		"ACAS_OP":{"val"=1, "hex"="01", "mask"="00000001", "name"="ACAS Operational", "meaning"="ACAS operational"},
+		"SUBNET":{"val"=3, "hex"="06", "mask"="11111110", "name"="Mode S Subnetwork Version"},
+		"LVL5":{"val"=0, "hex"="06", "mask"="00000001", "name"="Transponder Level 5", "meaning"="Not level 5 capable"},
+		"MSS":{"val"=1, "hex"="80", "mask"="10000000", "name"="Mode S Specific Services", "meaning"="Specific services capable"},
+		"ELM_UP":{"val"=0, "hex"="80", "mask"="01110000", "name"="Uplink ELM Throughput"},
+		"ELM_DOWN":{"val"=0, "hex"="80", "mask"="00001111", "name"="Downlink ELM Throughput"},
+		"AID_CAP":{"val"=1, "hex"="ED", "mask"="10000000", "name"="Aircraft Identification Capability", "meaning"="Capable"},
+		"SQ_CAP":{"val"=1, "hex"="ED", "mask"="01000000", "name"="Squitter Capability", "meaning"="Capable"},
+		"SI_CAP":{"val"=1, "hex"="ED", "mask"="00100000", "name"="Surveillance Identifier Code Capability", "meaning"="Capable"},
+		"GICB_CAP":{"val"=0, "hex"="ED", "mask"="00010000", "name"="Common Usage GICB Capability", "meaning"="No capability"},
+		"HYB":{"val"=1, "hex"="ED", "mask"="00001000", "name"="ACAS Hybrid Surveillance", "meaning"="Capable"},
+		"RA":{"val"=1, "hex"="ED", "mask"="00000100", "name"="ACAS Resolution Advisory", "meaning"="Capable"},
+		"RTCA_VER":{"val"=1, "hex"="ED", "mask"="00000011", "name"="ACAS RTCA Version"},
+		"DTE":{"val"="0000", "hex"="0000", "name"="DTE Status"},
 		"BDS":{"val"="10", "hex"="10", "name"="BDS register"}},{
 		"MCP_ALT_STATUS":{"val"=1, "hex"="84", "mask"="10000000", "name"="MCP Altitude Status"},
 		"MCP_ALT":{"val"=2304.0000000, "hex"="8480", "mask"="0111111111111000", "name"="MCP/FCU Selected Altitude"},
