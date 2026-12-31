@@ -126,7 +126,7 @@ std::string DataItemFormatBDS::printDescriptors(std::string header) {
 }
 
 bool DataItemFormatBDS::filterOutItem(const char *name) {
-    int item_id = 0;
+    unsigned int item_id = 0;
     char item_name[128] = "";
 
     if (sscanf(name, "BDS%x:%127s", &item_id, item_name) != 2)

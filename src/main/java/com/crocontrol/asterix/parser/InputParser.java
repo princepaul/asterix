@@ -103,7 +103,7 @@ public class InputParser {
                 if (itemLen < 0) itemLen = 0;
                 
                 // Limit length to remaining buffer space
-                long remaining = buffer.capacity() - dataOffset;
+                long remaining = (long) buffer.capacity() - dataOffset;
                 if (itemLen > remaining || itemLen < 0) {
                     itemLen = remaining;
                 }
@@ -111,12 +111,15 @@ public class InputParser {
                 if (itemLen <= 0) {
                     continue;
                 }
+                if (itemLen > Integer.MAX_VALUE - dataOffset) {
+                    continue;
+                }
 
                 ByteBuffer itemData = buffer.duplicate();
                 itemData.position(dataOffset);
                 
                 // Limit to item length or remaining
-                int limit = (int)(dataOffset + itemLen);
+                int limit = dataOffset + (int) itemLen;
                 if (limit > buffer.capacity()) limit = buffer.capacity();
                 itemData.limit(limit);
                 
@@ -125,7 +128,7 @@ public class InputParser {
                 
                 record.addDataItem(item);
                 
-                dataOffset += itemLen;
+                dataOffset += (int) itemLen;
             }
         }
         

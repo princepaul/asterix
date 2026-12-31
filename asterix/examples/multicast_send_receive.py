@@ -7,6 +7,7 @@ import time
 import socket
 import struct
 import asterix
+import os
 
 exitFlag = False
 
@@ -72,8 +73,9 @@ class ReceiverThread(threading.Thread):
         """
         print("Starting " + self.name)
 
-        self.sock.bind(('', 5000))
-        mreq = struct.pack("=4sl", socket.inet_aton("224.51.105.104"), socket.INADDR_ANY)
+        interface = os.environ.get("ASTERIX_MCAST_INTERFACE", "127.0.0.1")
+        self.sock.bind((interface, 5000))
+        mreq = struct.pack("=4s4s", socket.inet_aton("224.51.105.104"), socket.inet_aton(interface))
         self.sock.setsockopt(socket.IPPROTO_IP, socket.IP_ADD_MEMBERSHIP, mreq)
 
         while self.counter:

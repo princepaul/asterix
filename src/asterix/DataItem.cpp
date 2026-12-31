@@ -73,7 +73,7 @@ bool DataItem::getText(std::string &strResult, std::string &strHeader, const uns
                                   m_pDescription->m_strName.c_str());
             strNewResult += format("\n[ ");
             for (int i = 0; i < m_nLength; i++) {
-                strNewResult += format("%02X ", *(m_pData + i));
+                strNewResult += format("%02X ", (unsigned int) *(m_pData + i));
             }
             strNewResult += format("]");
             break;
