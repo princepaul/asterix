@@ -1516,7 +1516,24 @@ Item 240 : Aircraft Identification
 
 Item 250 : Mode S Comm B data
 [ 02 10 01 06 80 ED 00 00 10 84 80 00 31 6C 00 00 40 ]
-	BDS value: 10010680ED0000
+	BDS Code: 10
+	Continuation Flag: 0 (No continuation)
+	Reserved: 0
+	Overlay Command Capability: 0 (No overlay command capability)
+	ACAS Operational: 1 (ACAS operational)
+	Mode S Subnetwork Version: 3
+	Transponder Level 5: 0 (Not level 5 capable)
+	Mode S Specific Services: 1 (Specific services capable)
+	Uplink ELM Throughput: 0
+	Downlink ELM Throughput: 0
+	Aircraft Identification Capability: 1 (Capable)
+	Squitter Capability: 1 (Capable)
+	Surveillance Identifier Code Capability: 1 (Capable)
+	Common Usage GICB Capability: 0 (No capability)
+	ACAS Hybrid Surveillance: 1 (Capable)
+	ACAS Resolution Advisory: 1 (Capable)
+	ACAS RTCA Version: 1
+	DTE Status: 0000
 	BDS register: 10
 	MCP Altitude Status: 1
 	MCP/FCU Selected Altitude: 144 (2304.0000000 ft)
