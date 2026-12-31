@@ -412,7 +412,7 @@ New asterix-specs-converter/asterixexpansion2xml.py: converts a Reserved Expansi
 Tests: cat048_ire.ast sample (CAT048 record with RE) in install/test (json, text, valgrind; timestamps masked)
            and in tests/cases.txt (golden outputs of every format), CAT048:IRE:ERR in the -LF subset
 
-2.8.11-prince.2 (python_v0.7.11 unchanged)
+2.8.11-prince.1 (python_v0.7.11 unchanged)
 First release of the fork https://github.com/princepaul/asterix, based on the ifsnop fork
 2.8.11-ifsnop.8 (upstream CroatiaControlLtd/asterix 2.8.11) and including all ifsnop
 security fixes, output formats and tests listed above.
@@ -420,3 +420,30 @@ Fork versions are now numbered <upstream version>-prince.<n>.
 Added a Java implementation of the ASTERIX parser/CLI under src/main/java, built with Maven (pom.xml).
 The CAT048 Reserved Expansion definition is kept as asterix/config/asterix_cat048_1_21.xml
 for the Python package while install/config/asterix_cat048_1_21_RE_1_13.xml is loaded by asterix.ini.
+
+2.8.11-prince.2 (python_v0.7.11 unchanged)
+Second release of the fork https://github.com/princepaul/asterix, based on the ifsnop fork
+2.8.11-ifsnop.8 (upstream CroatiaControlLtd/asterix 2.8.11).
+
+BDS definitions (asterix/config/asterix_bds.xml, install/config/asterix_bds.xml):
+  - Added missing BDS registers from asterix-specs: 0,5 0,6 0,8 0,9 5,1 5,2 6,1 6,2 6,5
+    (all 18 registers plus the 00 fallback)
+  - Fixed ICAO Doc 9871 discrepancies: BDS 1,0 full bit-level layout, BDS 4,4
+    STATIC_AIR_TEMPERATURE as 11-bit signed, BDS 5,0 TAS unsigned; expanded BDS 1,7
+    and BDS 3,0; standardized field names to UPPER_SNAKE_CASE with a single trailing
+    BDS field (bits 8..1, hex) on every register; 64-bit non-overlapping coverage per
+    register; DTD compliant.
+Tests:
+  - New tests/unit/test_bds.cpp: 19 BDS registers load as fixed 8-octet items, end with
+    the BDS field at bits 8..1, cover every bit 1..64 exactly once; well-known fields
+    (TC, ACAS_OP, SUBNET, CAP_MAP, RAC0, TID, STATIC_AIR_TEMPERATURE, STATUS_DATA)
+    are at their documented bit positions; rendering matches the bit layout.
+  - Regenerated golden outputs (tests/golden), install/sample_output/filter.txt and
+    tests/golden/sql_schema for the new BDS fields; regenerated
+    install/sample_output/parsegps.txt.
+  - Updated tests/unit/test_sql.cpp: BDS 2,0 now decodes into its own cat048_I250_BDS20
+    table instead of the generic BDS0 fallback.
+CodeQL: removed the conflicting advanced-config .github/workflows/codeql-analysis.yml;
+  CodeQL default setup is enabled on the repo and runs successfully.
+
+Fork versions are numbered <upstream version>-prince.<n>.
