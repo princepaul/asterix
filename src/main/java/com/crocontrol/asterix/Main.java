@@ -4,7 +4,7 @@ import com.crocontrol.asterix.engine.ConverterEngine;
 import java.io.File;
 
 public class Main {
-    private static final String VERSION = "2.8.11-prince.1";
+    private static final String VERSION = "2.8.11-prince.2";
 
     public static void main(String[] args) {
         System.out.println("Asterix Java Implementation v" + VERSION);

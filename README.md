@@ -12,7 +12,7 @@ asterix
 > **This is a fork of [CroatiaControlLtd/asterix](https://github.com/CroatiaControlLtd/asterix), based on [ifsnop/asterix](https://github.com/ifsnop/asterix).**
 > The original project has not been updated since December 2025 (last commit for 2.8.11 on 2025-12-03, last release v2.8.10). Its decoder had memory-safety problems that needed to be fixed in the ifsnop fork, and they are fixed here too. ASTERIX data usually comes from the network, so malformed or truncated packets made the original code read past its buffers, which can crash it.
 >
-> Fork versions are numbered `<upstream version>-prince.<n>`. The current one is **2.8.11-prince.1**, based on upstream 2.8.11 (`asterix -V` shows both).
+> Fork versions are numbered `<upstream version>-prince.<n>`. The current one is **2.8.11-prince.2**, based on upstream 2.8.11 (`asterix -V` shows both).
 >
 > Changes in this fork (see [HISTORY](HISTORY)):
 > - **Java implementation**: a Java port of the ASTERIX parser/CLI is included under `src/main/java` (built with Maven: `mvn package`).
@@ -98,7 +98,7 @@ cmake -S . -B build -DASTERIX_TESTS=ON && cmake --build build && ctest --test-di
 To build and run the Java implementation (Maven):
 ```console
 mvn package
-java -jar target/asterix-2.8.11-prince.1.jar
+java -jar target/asterix-2.8.11-prince.2.jar
 ```
 
 If you are using Windows install it through Cygwin terminal.

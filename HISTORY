@@ -412,7 +412,7 @@ New asterix-specs-converter/asterixexpansion2xml.py: converts a Reserved Expansi
 Tests: cat048_ire.ast sample (CAT048 record with RE) in install/test (json, text, valgrind; timestamps masked)
            and in tests/cases.txt (golden outputs of every format), CAT048:IRE:ERR in the -LF subset
 
-2.8.11-prince.1 (python_v0.7.11 unchanged)
+2.8.11-prince.2 (python_v0.7.11 unchanged)
 First release of the fork https://github.com/princepaul/asterix, based on the ifsnop fork
 2.8.11-ifsnop.8 (upstream CroatiaControlLtd/asterix 2.8.11) and including all ifsnop
 security fixes, output formats and tests listed above.

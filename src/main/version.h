@@ -30,8 +30,8 @@
  * This is a fork of https://github.com/CroatiaControlLtd/asterix, based on the
  * ifsnop fork 2.8.11-ifsnop.8. Fork versions are "<upstream version>-prince.<fork revision>".
  */
-#define _VERSION        2.8.11-prince.1
-#define _VERSION_STR   "2.8.11-prince.1"
+#define _VERSION        2.8.11-prince.2
+#define _VERSION_STR   "2.8.11-prince.2"
 
 #define _UPSTREAM_VERSION_STR "2.8.11"
 #define _FORK_URL      "https://github.com/princepaul/asterix"

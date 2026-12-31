@@ -20,7 +20,7 @@ problems of the original project (out-of-bounds reads on malformed or truncated
 input, leaks, invalid casts). This fork also adds a Java implementation of the
 ASTERIX parser under src/main/java (built with Maven: mvn package).
 
-Fork versions are numbered <upstream version>-prince.<n>. This is 2.8.11-prince.1,
+Fork versions are numbered <upstream version>-prince.<n>. This is 2.8.11-prince.2,
 based on upstream 2.8.11. See HISTORY for the changes.
 
 This program comes with ABSOLUTELY NO WARRANTY. This is free software, and you are welcome to redistribute it under certain conditions. See COPYING file for details.
@@ -112,7 +112,7 @@ JAVA IMPLEMENTATION
 A Java port is under src/main/java and built with Maven:
 
 mvn package
-java -jar target/asterix-2.8.11-prince.1.jar
+java -jar target/asterix-2.8.11-prince.2.jar
 
 
 USAGE
